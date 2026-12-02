@@ -28,6 +28,14 @@ The draft is not a submission; no payment or recommendation requests have been m
   existing RIT Gmail page for concrete prior Michigan application, ID,
   registration, or waiver-program evidence. Make no unsupported inference or
   portal change and send no messages.
+- **23:51 ET — mailbox follow-up result:** verified the RIT account and searched
+  for Michigan sender/domain, application and registration terms, Michigan ID
+  terms, SROP, and MICHHERS. No direct applicant-specific proof of a prior
+  Michigan application, ID, campus class, or qualifying program participation
+  was established. General newsletters, course promotions, and unrelated
+  matches do not establish an answer; a search absence is not evidence of
+  nonparticipation. No portal fields were changed and no messages were sent
+  in this follow-up.
 - **23:40 ET — follow-up in progress:** check existing signed-in RIT mailbox
   and other available records for prior Michigan affiliation and waiver-program
   eligibility. Enter only directly supported answers; send no messages.
