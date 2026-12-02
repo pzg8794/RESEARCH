@@ -28,6 +28,12 @@ the Technology and Policy Program option selected; its
 
 ### Live progress — December 1, 2026
 
+- The applicant reports another assistant working on materials and identifies
+  quantum research, DSCI 602, and bioinformatics as evidence. Direct
+  coordination with that assistant was not established.
+- The MIT research-experience field now identifies all three evidence areas;
+  saved and reopened. It does not claim publication or reveal the anonymous
+  manuscript title, and requires applicant review.
 - **Next in progress:** locate a current application-ready CV and existing
   recommender information while institution entries are prepared.
 - Existing CV candidates need review and updating; **in progress:** prepare a
