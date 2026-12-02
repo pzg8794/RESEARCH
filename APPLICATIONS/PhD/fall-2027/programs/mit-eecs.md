@@ -32,6 +32,20 @@ the Technology and Policy Program option selected; its
   recommender information while institution entries are prepared.
 - Existing CV candidates need review and updating; **in progress:** prepare a
   private, application-specific CV from existing evidence for applicant review.
+- Added three documented awards to the EECS honors section, saved, and
+  reopened it to verify persistence. Publications and other experience fields
+  still require review.
+- A research-experience draft based on existing records was saved and reopened.
+  It requires applicant review; anonymous-review material was not disclosed.
+- Refreshed EECS review: required items remain transcript uploads, courses,
+  CV, honors/publications details, both essays, three recommenders,
+  certifications, and signature. The portal does not currently permit
+  submission. No new recommendation requests were sent.
+- The RIT institution entry combines two programs because a second entry for
+  the same institution replaced the first; its note distinguishes degree
+  status and attendance periods. Review this representation before submission.
+- A private CV review PDF and two AI-assisted essay drafts were prepared in
+  session storage; they were not uploaded and require applicant review.
 - Validator handoff: this log tracks application progress and upcoming work;
   private record details are excluded.
 - **In progress:** use existing application records and transcripts to add
@@ -40,9 +54,11 @@ the Technology and Policy Program option selected; its
   fields; preserve source conflicts for review instead of guessing.
 - Transcript details were checked privately; academic-record reconciliation
   remains unresolved.
-- University of Rochester and Farmingdale institution entries were saved and
-  appear in the EECS academic-history list. Transcripts remain outstanding;
-  review source and prior-application discrepancies before submission.
+- University of Rochester, Farmingdale, and RIT entries appear in the EECS
+  academic-history list. The portal replaced separate entries for the same
+  institution even after reopening, so the RIT entry lists both programs and
+  explains their separate dates and degree status. Reopened and verified;
+  applicant review, transcripts, and source reconciliation remain outstanding.
 - **Next in progress:** enter the undergraduate institution using the later
   Fulbright transcript and the previously used application record; flag any
   remaining discrepancy for review.

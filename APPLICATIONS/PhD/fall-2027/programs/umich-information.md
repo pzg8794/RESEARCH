@@ -24,6 +24,20 @@ The draft is not a submission; no payment or recommendation requests have been m
 
 ### Live progress — December 1, 2026
 
+- **23:49 ET — mailbox follow-up started:** inspect the user-identified
+  existing RIT Gmail page for concrete prior Michigan application, ID,
+  registration, or waiver-program evidence. Make no unsupported inference or
+  portal change and send no messages.
+- **23:40 ET — follow-up in progress:** check existing signed-in RIT mailbox
+  and other available records for prior Michigan affiliation and waiver-program
+  eligibility. Enter only directly supported answers; send no messages.
+- **23:43 ET — follow-up result:** searched available RESEARCH application
+  and Fulbright text records for Michigan affiliation, named Michigan
+  preparatory programs, and relevant aid evidence. No direct verification of
+  the requested answers was found; lack of a match is not proof of a negative.
+  The RIT Gmail page could not be independently identified without disturbing
+  a concurrently used browser window, so the mailbox search remains pending.
+  No Michigan answer was entered and no message was sent in this follow-up.
 - **23:33 ET — work log started before portal or record review:** will inspect
   the existing Michigan draft and verified local application records, then
   enter only fields directly supported by those records. I will not access the
