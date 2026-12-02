@@ -24,10 +24,36 @@ The draft is not a submission; no payment or recommendation requests have been m
 
 ### Live progress — December 1, 2026
 
+- **23:33 ET — work log started before portal or record review:** will inspect
+  the existing Michigan draft and verified local application records, then
+  enter only fields directly supported by those records. I will not access the
+  MIT page, submit the application, pay, sign certifications, or send
+  recommendations. Public-safe actions and blockers will be recorded here.
+- **23:36 ET — portal and source review:** reopened the provided Michigan page;
+  Information Ph.D. / Fall 2027 and the existing dual-degree answer “No” are
+  present. The draft is on page 3 of 12. A Next Page validation attempt
+  confirmed three required unanswered items: whether the applicant has a
+  University of Michigan ID, whether they have ever taken a class at the
+  Ann Arbor campus, and fee-waiver eligibility. No answers were entered.
+- Reviewed the local transcript source index and Fulbright records README.
+  Their stated record scope does not establish prior Michigan affiliation or
+  fee-waiver eligibility. The current Rackham criteria require applicable
+  U.S. citizenship/permanent-resident status and demonstrated need (Pell
+  eligibility or FAFSA SAI below $1,500), or an applicable separate program
+  waiver; those personal eligibility facts are not established in the
+  reviewed public-safe records. No financial or identity details were copied
+  here.
+- **Result/blocker:** no new portal data was entered because the remaining
+  required answers are not supported by verified records. The existing draft
+  remains unsubmitted on the same page; no materials were uploaded, no fee
+  was paid, no certification was signed, and no recommendation was sent. The
+  applicant must confirm prior Michigan ID/class history and fee-waiver
+  eligibility before the form can advance. The existing page is left open.
 - Validator handoff: this log tracks application progress and upcoming work;
   private record details are excluded.
-- **In progress:** check existing application records for the information needed
-  to unlock the Michigan application.
+- **Record review complete:** available records do not establish the required
+  prior-affiliation answers or fee-waiver eligibility; confirmation is still
+  needed to unlock the application.
 - A financial-aid source was checked; it does not by itself establish the
   answer to all waiver criteria. Prior affiliation remains unverified.
 - The saved program and term were reopened and verified. The dual-degree
