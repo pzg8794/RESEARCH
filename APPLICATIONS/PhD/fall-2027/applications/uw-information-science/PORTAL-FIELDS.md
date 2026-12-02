@@ -77,3 +77,5 @@ Follow-up: Application Materials rendered and the required résumé control show
 
 - A fresh authenticated UW Review tab displayed the Submit Application button and no required-error grid. A recommendation warning was still displayed.
 - Selected Submit Application at the applicant's direction. UW opened an applicant acknowledgment about application accuracy, completeness, and loss of edit access after submission. The acknowledgment was left open for the applicant. No submission confirmation or fee transaction was observed.
+
+- Follow-up: UW displayed the Applicant Status Portal with a $90 fee due and stated that review requires payment or an approved waiver. Opened the Financial waiver form. Annual income and family size are required and were left for the applicant. No waiver request or payment was verified.
