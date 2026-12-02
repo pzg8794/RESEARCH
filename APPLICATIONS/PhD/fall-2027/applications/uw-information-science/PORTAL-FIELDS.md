@@ -81,3 +81,5 @@ Follow-up: Application Materials rendered and the required résumé control show
 - Follow-up: UW displayed the Applicant Status Portal with a $90 fee due and stated that review requires payment or an approved waiver. Opened the Financial waiver form. Annual income and family size are required and were left for the applicant. No waiver request or payment was verified.
 
 - Later Applicant Status Portal readback confirmed Autumn 2027 Information Science and **Payment Waived: 90.00 USD**. Opened Schools → Add School for Rochester Institute of Technology. School Detail stalled at Loading and the retry after refresh timed out. No new RIT entry or transcript was verified saved.
+
+- Follow-up verified UW's submission confirmation and an existing Rochester Institute of Technology graduate entry. Its current program major differs from the official Data Science plan. The edit dialog briefly rendered, then returned to Loading before a correction could be saved. Refresh and reopening reproduced the stall. The combined RIT transcript upload and major correction remain unverified; no duplicate school was added.
