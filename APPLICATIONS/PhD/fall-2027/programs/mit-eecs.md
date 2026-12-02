@@ -37,9 +37,12 @@ the Technology and Policy Program option selected; its
 - Transcript details were checked privately; academic-record reconciliation
   remains unresolved.
 - EECS education fields were inspected. The portal asks for the undergraduate
-  institution first; no institution was added while its record is verified.
+  institution first. An institution form was populated but not saved; required
+  academic fields need reconciliation before the portal will accept it.
 - The scanned undergraduate transcript was checked locally. It does not show
   degree conferral, so that detail still requires verification.
+- **Next in progress:** check other application records for the required
+  academic fields and enter independently verified institutions where possible.
 - Created and reopened a separate EECS PhD draft. The portal saved research
   fields AI for Healthcare and AI for Social Good and Social Science, and
   selected Marzyeh Ghassemi as a noncommittal prospective adviser based on
