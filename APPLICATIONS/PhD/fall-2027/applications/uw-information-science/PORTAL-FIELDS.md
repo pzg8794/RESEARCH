@@ -79,3 +79,5 @@ Follow-up: Application Materials rendered and the required résumé control show
 - Selected Submit Application at the applicant's direction. UW opened an applicant acknowledgment about application accuracy, completeness, and loss of edit access after submission. The acknowledgment was left open for the applicant. No submission confirmation or fee transaction was observed.
 
 - Follow-up: UW displayed the Applicant Status Portal with a $90 fee due and stated that review requires payment or an approved waiver. Opened the Financial waiver form. Annual income and family size are required and were left for the applicant. No waiver request or payment was verified.
+
+- Later Applicant Status Portal readback confirmed Autumn 2027 Information Science and **Payment Waived: 90.00 USD**. Opened Schools → Add School for Rochester Institute of Technology. School Detail stalled at Loading and the retry after refresh timed out. No new RIT entry or transcript was verified saved.
