@@ -51,3 +51,5 @@ Complete the faculty and group map before deciding whether the final MIT applica
 - Entered source-backed scholarship, research and teaching details in Honors, Awards, and Publications and used Continue. The portal advanced to Additional Materials. Exact field persistence and the Review change still require readback. The browser switched focus during concurrent work and the direct browser tab bind timed out.
 - Research Activities and Goals v3 was rendered and checked in the private MIT folder after the research-scope correction. It supersedes research v2. Academic and Intellectual Journey v2 remains the companion. Both fit the live word limits. Verified both upload slots still empty before handoff. Native file chooser attempts failed, so no successful essay upload is claimed.
 - Submission, signature, certifications, payment and recommendation invitations remain under applicant control.
+
+December 2 live readback: the signed-in EECS draft showed **Deadline Passed**, and the portal instructed applicants to contact their department with questions. Submission was unavailable.

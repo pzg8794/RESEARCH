@@ -67,3 +67,7 @@ recovery step.
 The existing UW tab opened to UW Graduate Admissions Login from the saved Review URL. Authentication is required to inspect the current checklist or save new fields. The last authenticated checkpoint had already saved application statements, interests, potential faculty, the Warner academic record, citizenship, and addresses. Use the private checkpoint for the most recent known outstanding items and the locally prepared CV. No live field, upload, or submission was completed on December 1.
 
 Later the same day, the coordinator observed the existing tab titled **Review** after sign-in. The availability observation supersedes the earlier Login state. Review's exact checklist and new saves remain unverified.
+
+## 2026-12-02 live Review
+
+The signed-in Review page showed one required error, missing résumé, and a separate recommendation warning. Application Materials was opened; the browser controls did not render the upload form for verification. The CV is ready locally. No upload or submission was verified in this check.

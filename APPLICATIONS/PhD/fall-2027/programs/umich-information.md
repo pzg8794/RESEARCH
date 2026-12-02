@@ -18,6 +18,8 @@ fee-waiver eligibility could not be verified. The next validation flagged
 required address, address validity, SMS consent, and in-state tuition fields.
 No uploads, financial actions, or submission occurred in this pass.
 
+December 2 readback showed the draft at page 5 of 12. No submission control or receipt was verified.
+
 ## Official record
 
 - [Fall 2027 PhD in Information](https://www.si.umich.edu/programs/phd-information)
