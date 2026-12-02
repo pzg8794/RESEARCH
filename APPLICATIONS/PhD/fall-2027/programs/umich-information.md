@@ -5,8 +5,38 @@ Checked: 2026-08-06
 Portfolio role: high-fit national program for accessibility and equitable
 technology
 
-Application status: Fall 2027 application is currently closed; official
-deadline is December 1, 2026, at 11:59 PM Eastern Time
+Application status: authenticated Fall 2027 draft in progress; not submitted.
+
+## Emergency application placeholder — December 1, 2026
+
+Deadline: **December 1, 2026, 11:59 PM Eastern**.
+[Official instructions](https://www.si.umich.edu/admissions-aid/apply/how-do-i-apply-phd-information)
+and [application portal](https://www.applyweb.com/cgi-bin/app?s=umgrad).
+
+- [x] Verify access and the existing draft; Information Ph.D. / Fall 2027 was selected and saved.
+- [ ] Resolve the required dual-degree, prior Michigan ID and class, and fee-waiver questions to unlock subsequent pages. Do not guess.
+- [ ] Locate and review the program-specific statement of purpose, personal history statement, CV, and transcripts.
+- [ ] Verify three recommenders and the application fee or waiver status.
+- [ ] Review all entries and unresolved source conflicts with the applicant.
+- [ ] Obtain explicit submission approval; verify the portal receipt if submitted.
+
+The draft is not a submission; no payment or recommendation requests have been made.
+
+### Live progress — December 1, 2026
+
+- Validator handoff: this log tracks application progress and upcoming work;
+  private record details are excluded.
+- **In progress:** check existing application records for the information needed
+  to unlock the Michigan application.
+- A financial-aid source was checked; it does not by itself establish the
+  answer to all waiver criteria. Prior affiliation remains unverified.
+- The saved program and term were reopened and verified. The dual-degree
+  question was set to No; prior Michigan affiliation and fee-waiver eligibility
+  remain unresolved and block subsequent pages.
+- No CV, statements, transcripts, or recommendations were uploaded during
+  this session; later sections remain locked.
+- The Fulbright academic-record packet was located in restricted local storage;
+  verify the relevant records and conflicts before using it.
 
 ## Official record
 

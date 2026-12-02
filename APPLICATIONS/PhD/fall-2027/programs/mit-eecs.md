@@ -4,7 +4,58 @@ Checked: 2026-08-03
 
 Portfolio role: major reach
 
-Application status: pre-application
+Application status: separate EECS draft in progress; not submitted.
+
+## Emergency application placeholder — December 1, 2026
+
+The [official admissions page](https://www.eecs.mit.edu/academics/graduate-programs/admission-process/)
+lists December 1, 2026, but has inconsistent admission-year wording and does
+not specify a time. Verify the Fall 2027 cycle, cutoff time, and availability
+in the [application portal](https://apply.mit.edu/apply/) immediately.
+
+- [x] Verify access and create a separate EECS draft, preserving the existing IDSS draft.
+- [ ] Complete the required research adviser, academic history, courses, CV, two essays, and three recommendations.
+- [ ] Review the selected research fields (AI for Healthcare; AI for Social Good and Social Science) and resolve academic-record conflicts.
+- [ ] Verify three recommenders and the application fee or waiver status.
+- [ ] Review all entries and unresolved source conflicts with the applicant.
+- [ ] Obtain explicit submission approval; verify the portal receipt if submitted.
+
+The portal's EECS welcome page confirms the doctoral program, and the application
+instructions state a deadline cutoff of 11:59 PM Eastern. Neither MIT draft has
+been submitted. The existing IDSS Social and Engineering Systems draft also has
+the Technology and Policy Program option selected; its
+[official deadline](https://idss.mit.edu/academics/ses/app-faq/) is December 15.
+
+### Live progress — December 1, 2026
+
+- Validator handoff: this log tracks application progress and upcoming work;
+  private record details are excluded.
+- **In progress:** use existing application records and transcripts to add
+  verified institutions to the EECS academic history.
+- **In progress:** reconcile the Fulbright academic records with portal degree
+  fields; preserve source conflicts for review instead of guessing.
+- Transcript details were checked privately; academic-record reconciliation
+  remains unresolved.
+- EECS education fields were inspected. The portal asks for the undergraduate
+  institution first; no institution was added while its record is verified.
+- The scanned undergraduate transcript was checked locally. It does not show
+  degree conferral, so that detail still requires verification.
+- Created and reopened a separate EECS PhD draft. The portal saved research
+  fields AI for Healthcare and AI for Social Good and Social Science, and
+  selected Marzyeh Ghassemi as a noncommittal prospective adviser based on
+  [EECS research information](https://www.eecs.mit.edu/improving-health-one-machine-learning-system-at-a-time/).
+  Review these selections before submission.
+- EECS review identified missing undergraduate academic history, courses, CV,
+  honors/publications information, two essays, three recommenders,
+  certifications, and signature. AI-assisted essay drafts are in private session
+  storage for applicant review, not uploaded or submission-ready.
+- The existing IDSS draft remains in progress with TPP selected. Its review
+  identifies missing undergraduate history, CV, three SES statements, the TPP
+  supplemental response, and three recommenders. Academic history was updated
+  against the Fulbright RIT transcript; the same answer appeared when the EECS
+  draft was reopened and must be reviewed.
+- Neither MIT draft has uploaded materials or sent new recommendation requests
+  during this session. No fee or submission was made.
 
 ## Official record
 
