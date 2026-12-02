@@ -73,3 +73,7 @@ Later the same day, the coordinator observed the existing tab titled **Review** 
 The signed-in Review page showed one required error, missing résumé, and a separate recommendation warning. Application Materials was opened; the browser controls did not render the upload form for verification. The CV is ready locally. No upload or submission was verified in this check.
 
 Follow-up: Application Materials rendered and the required résumé control showed **No file chosen**. The prepared PDF was verified in the private UW application folder. Activating the chooser through browser accessibility did not open a picker, and the visual fallback timed out. The applicant authorized submission contingent on zero required Review errors. That condition had not been verified, and no submission was made.
+## December 2 submission checkpoint
+
+- A fresh authenticated UW Review tab displayed the Submit Application button and no required-error grid. A recommendation warning was still displayed.
+- Selected Submit Application at the applicant's direction. UW opened an applicant acknowledgment about application accuracy, completeness, and loss of edit access after submission. The acknowledgment was left open for the applicant. No submission confirmation or fee transaction was observed.
