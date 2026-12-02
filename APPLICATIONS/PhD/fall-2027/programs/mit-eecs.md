@@ -43,7 +43,8 @@ the Technology and Policy Program option selected; its
   submission. No new recommendation requests were sent.
 - The RIT institution entry combines two programs because a second entry for
   the same institution replaced the first; its note distinguishes degree
-  status and attendance periods. Review this representation before submission.
+  status and attendance periods. Review this representation before submission
+  and check whether these entries are shared with the IDSS draft.
 - A private CV review PDF and two AI-assisted essay drafts were prepared in
   session storage; they were not uploaded and require applicant review.
 - Validator handoff: this log tracks application progress and upcoming work;
