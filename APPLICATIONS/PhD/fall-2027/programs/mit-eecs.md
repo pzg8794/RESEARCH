@@ -39,3 +39,15 @@ Each candidate must be supported by an official current page and one recent work
 ## Next action
 
 Complete the faculty and group map before deciding whether the final MIT application leads with health ML, reliable sequential decision systems, or quantum networking. The statement can connect the domains, but it must name one primary methodological contribution.
+
+## December 1, 2026 live checkpoint
+
+- Signed-in existing Electrical Engineering and Computer Science draft opened. Application Management also showed a separate IDSS draft, which was left alone. The EECS Instructions acknowledgment was already checked.
+- Review showed outstanding undergraduate degree, course list, CV, honors/awards/publications, research goals statement, academic and intellectual journey statement, at least three recommenders, three certifications, and signature.
+- Academic History opened. The institution list was empty at readback and Add Institution had not yet produced an editable form. Existing answers were preserved. No institution, transcript, or other field was saved in this batch.
+- The current Fulbright set is the academic evidence source. The newer registrar-issued combined RIT transcript and the current Farmingdale and Rochester transcripts were located and matched to the private verification records. The recent thesis and quantum-network capstone sources are the basis for the private MIT essay updates.
+- Both MIT essay PDFs were prepared in the existing private application folder and visually verified. Their working versions use the applicant's Fulbright and recent capstone records. The CV prepared for the current portfolio is also available privately. None of these files was verified uploaded at this checkpoint.
+- The live EECS prompts allow 1,000 words for Research Activities and Goals and 500 words for Academic and Intellectual Journey. The December 1 research scope correction prioritizes the applicant's GA quantum paper, DSCI 602 paper and experiments, and bioinformatics research. Use Fulbright for factual and autobiographical context relevant to the journey prompt.
+- Entered source-backed scholarship, research and teaching details in Honors, Awards, and Publications and used Continue. The portal advanced to Additional Materials. Exact field persistence and the Review change still require readback. The browser switched focus during concurrent work and the direct browser tab bind timed out.
+- Research Activities and Goals v3 was rendered and checked in the private MIT folder after the research-scope correction. It supersedes research v2. Academic and Intellectual Journey v2 remains the companion. Both fit the live word limits. Verified both upload slots still empty before handoff. Native file chooser attempts failed, so no successful essay upload is claimed.
+- Submission, signature, certifications, payment and recommendation invitations remain under applicant control.

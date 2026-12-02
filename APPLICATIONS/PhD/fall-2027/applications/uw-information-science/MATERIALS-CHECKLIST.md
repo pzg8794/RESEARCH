@@ -7,16 +7,16 @@ Evidence states: `READY` means verified and upload-ready; `WORKING` means usable
 | Personal statement | FIRST DRAFT | Review the 326-word body for voice and intentional disclosure |
 | Diversity statement | FIRST DRAFT | Review the 313-word body for contribution/support balance |
 | Research statement | FIRST DRAFT | Review the 1,000–2,000-word draft; confirm agenda and faculty papers |
-| Academic CV | RED | Correct name and Dec. 2026 completion dates; verify every entry |
-| UofR transcript | WORKING | Obtain newest institutional PDF and verify UW-required display fields |
-| RIT transcript(s) | RED | Obtain newest institutional PDF(s); distinguish completed and current degrees |
-| Farmingdale transcript | WORKING | Secure source is indexed; verify completeness before upload |
+| Academic CV | READY FOR APPLICANT REVIEW | December 1 UW-specific PDF and editable version are in the private application folder. Expected dates and degree information use the current source record. Portal upload requires live verification. |
+| UofR transcript | VERIFIED SOURCE | October 2 issuer record. The last authenticated checkpoint verified it attached to the Warner row. |
+| RIT transcript(s) | VERIFIED SOURCE | October 6 registrar PDF covers the completed CS degree and current Data Science studies. Local file checksum matches the October 6 Fulbright checkpoint. |
+| Farmingdale transcript | VERIFIED SOURCE | August 21 issuer record and owner-approved Fall 2027 credential record. |
 | Three recommendations | PLANNING ONLY | Select academic set and prepare packets; do not invite yet |
 | Faculty ranking | WORKING | Review two current papers per candidate and confirm order |
 | Faculty rationales | RED | Write after paper review |
 | Optional work sample | OPEN DECISION | Compare thesis report, anonymous-safe quantum report, and public portfolio |
 | Optional additional information | OPEN DECISION | Use only if it explains material record context not covered elsewhere |
-| English requirement | WORKING | Confirm Farmingdale bachelor's transcript supports U.S. bachelor route |
+| English requirement | SOURCE-READY | Use the qualifying U.S. bachelor's route. The issuer transcript establishes the Farmingdale award, and Piter confirmed U.S. residency while studying there. Verify portal wording and saved state. |
 | Secure portal audit | PARTIAL / ACCESS RECOVERY | Draft exists; a password-recovery PIN was requested on 2026-09-09 after session expiry; complete login without paying/submitting |
 
 ## Recommendation strategy

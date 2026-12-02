@@ -5,8 +5,18 @@ Checked: 2026-08-06
 Portfolio role: high-fit national program for accessibility and equitable
 technology
 
-Application status: Fall 2027 application is currently closed; official
-deadline is December 1, 2026, at 11:59 PM Eastern Time
+Application status checked December 1, 2026: the existing signed-in ApplyWeb
+draft showed Information Ph.D., Fall 2027. The official deadline is
+December 1, 2026, at 11:59 p.m. Eastern.
+
+## December 1 live checkpoint
+
+Saved the single-degree route and advanced from Program Selection cont’d /
+Fee Waiver to Personal Information, page 4 of 12. The draft showed no prior
+U-M ID or Ann Arbor coursework. Selected the standard fee route because
+fee-waiver eligibility could not be verified. The next validation flagged
+required address, address validity, SMS consent, and in-state tuition fields.
+No uploads, financial actions, or submission occurred in this pass.
 
 ## Official record
 
