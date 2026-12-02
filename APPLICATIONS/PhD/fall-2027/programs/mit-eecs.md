@@ -28,6 +28,10 @@ the Technology and Policy Program option selected; its
 
 ### Live progress — December 1, 2026
 
+- **Next in progress:** locate a current application-ready CV and existing
+  recommender information while institution entries are prepared.
+- Existing CV candidates need review and updating; **in progress:** prepare a
+  private, application-specific CV from existing evidence for applicant review.
 - Validator handoff: this log tracks application progress and upcoming work;
   private record details are excluded.
 - **In progress:** use existing application records and transcripts to add
@@ -36,9 +40,14 @@ the Technology and Policy Program option selected; its
   fields; preserve source conflicts for review instead of guessing.
 - Transcript details were checked privately; academic-record reconciliation
   remains unresolved.
-- EECS education fields were inspected. The portal asks for the undergraduate
-  institution first. An institution form was populated but not saved; required
-  academic fields need reconciliation before the portal will accept it.
+- University of Rochester and Farmingdale institution entries were saved and
+  appear in the EECS academic-history list. Transcripts remain outstanding;
+  review source and prior-application discrepancies before submission.
+- **Next in progress:** enter the undergraduate institution using the later
+  Fulbright transcript and the previously used application record; flag any
+  remaining discrepancy for review.
+- **Next in progress:** add the RIT graduate records using Fulbright sources
+  and separately flag any prior-record discrepancies for review.
 - The scanned undergraduate transcript was checked locally. It does not show
   degree conferral, so that detail still requires verification.
 - **Next in progress:** check other application records for the required
