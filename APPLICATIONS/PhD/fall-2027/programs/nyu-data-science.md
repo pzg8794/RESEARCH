@@ -1,10 +1,10 @@
 # NYU Center for Data Science PhD
 
-Checked: 2026-08-03
+Checked: 2026-12-03 live draft and requirements
 
 Portfolio role: high-fit reach
 
-Application status: Fall 2027 application opens in late September 2026
+Application status: existing Fall 2027 Data Science PhD, New York draft updated, saved and reopened; **In Progress, not submitted**. See [portal checkpoint](../applications/nyu-data-science/PORTAL-FIELDS.md).
 
 ## Official record
 
@@ -36,4 +36,4 @@ Emily Black, Narges Razavian, and Rajesh Ranganath are alternates to assess agai
 
 ## Next action
 
-Prepare a CDS-versus-Courant decision memo using faculty fit and methodological needs. Unless that memo reveals a stronger Courant case, open CDS in late September and keep it as the only NYU GSAS application.
+Applicant review of uploaded statements (both two double-spaced pages), current CV/transcripts, working Stoyanovich/Fernandez-Granda faculty choices and expected completion dates. Resolve three recommendations or approved previous-letter reuse, applicant access waiver, $130 fee/waiver and final attestations. Review has one recommender-registration error; no invitation, fee payment or submission performed. Keep this as the only Fall 2027 GSAS application; do not submit without applicant authorization.
