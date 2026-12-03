@@ -16,4 +16,10 @@ Verified December 3, 2026. Public-safe status only; private prose, transcripts a
 
 December 3: the saved-state handoff was delivered once to the existing Viber planning chat and her response received after a quiet wait. She supported retaining both working statements and faculty selections, with targeted consistency checks and applicant decisions still pending. Exact correspondence/source identifiers remain in private local/Drive evidence. No portal fields, uploads, invitations, signatures, fees or submission changed during the handoff; no recurring monitor created.
 
+## Saved CV and date correction
+
+December 3: followed the repository CV process and restored its existing Format B LaTeX layout rather than the rejected plain one-page layout. The corrected academic CV was uploaded, reopened and downloaded from its preview; only the replacement CV remains attached. The current capstone title/classification was reconciled with its current source, with the historical clinical proposal kept distinct. The source-supported attendance-date correction was saved and reopened. Expected completion dates remain explicitly expected. Both essays are unchanged.
+
+Review still has one recommender-registration error; the program requires three letters. Save for Later completed, the existing application was reopened, and status remains In Progress, not submitted. No invitations, signature, fee or submission action occurred. Detailed facts, before/after evidence and hashes remain private. See the [public-safe packet status](../../../application-materials/2026-12-03-nyu-data-science-packet-status.md).
+
 Private evidence remains in the established Fall 2027 application workspace and restricted Drive area. No other application's state was changed; Rochester Statistics remains paused.
