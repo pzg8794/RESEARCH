@@ -22,4 +22,6 @@ December 3: followed the repository CV process and restored its existing Format 
 
 Review still has one recommender-registration error; the program requires three letters. Save for Later completed, the existing application was reopened, and status remains In Progress, not submitted. No invitations, signature, fee or submission action occurred. Detailed facts, before/after evidence and hashes remain private. See the [public-safe packet status](../../../application-materials/2026-12-03-nyu-data-science-packet-status.md).
 
+Viber follow-up received: targeted corrections accepted, no further CV/essay revision requested. Her review used extracted PDF content and the private receipt, not live-portal or visual rendering verification. The corrected draft is preserved; submission remains on hold for applicant-controlled gates.
+
 Private evidence remains in the established Fall 2027 application workspace and restricted Drive area. No other application's state was changed; Rochester Statistics remains paused.
