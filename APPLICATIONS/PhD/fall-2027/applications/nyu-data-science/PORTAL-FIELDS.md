@@ -12,4 +12,8 @@ Verified December 3, 2026. Public-safe status only; private prose, transcripts a
 - Remaining: applicant review of essays/faculty fit, expected dates and optional disclosures; three recommendations/reuse, access waiver, fee/waiver, final attestations and submission authorization.
 - **NEAR COMPLETE, NOT SUBMISSION-READY.**
 
+## Owner-requested Viber handoff
+
+December 3: the saved-state handoff was delivered once to the existing Viber planning chat and her response received after a quiet wait. She supported retaining both working statements and faculty selections, with targeted consistency checks and applicant decisions still pending. Exact correspondence/source identifiers remain in private local/Drive evidence. No portal fields, uploads, invitations, signatures, fees or submission changed during the handoff; no recurring monitor created.
+
 Private evidence remains in the established Fall 2027 application workspace and restricted Drive area. No other application's state was changed; Rochester Statistics remains paused.
