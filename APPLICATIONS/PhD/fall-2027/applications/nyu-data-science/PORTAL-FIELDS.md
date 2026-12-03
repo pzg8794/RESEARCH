@@ -35,3 +35,7 @@ Fee confirmed at $130. CDS PhD waiver form explicitly closed after November 16 a
 ### Owner-approved invitation drafts
 
 Later December 3 instruction resolves the access-rights/signature choice and explicitly requests **drafts**, not dispatch. All three complete private invitation payloads now include the approved waiver and registered-name signature text; drafts synchronized to restricted Drive. Zero invitations sent or recommender registrations persisted. NYU has no save-only recommender action, and the existing browser session now shows an expiry gate. No portal waiver/signature entry or application submission occurred. See the [public-safe draft pointer](../../../application-materials/2026-12-03-nyu-recommender-invitation-drafts-private.md).
+
+### Personal Part 2 correction
+
+Later December 3: owner reopened an authenticated NYU page and flagged two blank fields. Other Universities and Outside Influence are now completed from existing portfolio/adviser records; the latter uses the owner's explicitly authorized synthesis without inventing a NYU-specific endorsement. Continue navigation and reopened field readback verified both values persisted. Exact answers and provenance are private. Prior session-expiry note does not describe this current authenticated tab. No unrelated personal/self-report fields changed, no recommender invitation sent and no application submitted.
