@@ -25,3 +25,9 @@ Review still has one recommender-registration error; the program requires three 
 Viber follow-up received: targeted corrections accepted, no further CV/essay revision requested. Her review used extracted PDF content and the private receipt, not live-portal or visual rendering verification. The corrected draft is preserved; submission remains on hold for applicant-controlled gates.
 
 Private evidence remains in the established Fall 2027 application workspace and restricted Drive area. No other application's state was changed; Rochester Statistics remains paused.
+
+## Recommender and fee-waiver continuation
+
+December 3: current locked-pool recommender contact/relationship records recovered from RESEARCH and prior correspondence; faculty-title details checked against official directories. Three complete private registration payloads prepared. **Zero new registrations/invitations yet**: NYU has no save-only recommender control and requires a locked access-rights choice plus typed legal-name signature. One action-time confirmation requested; first form prepared but unsent. Do not mistake it for a persisted registration or received letter.
+
+Fee confirmed at $130. CDS PhD waiver form explicitly closed after November 16 at 5 p.m. New York time, with no exceptions; only MS remains selectable. [General GSAS policy](https://gsas.nyu.edu/admissions/gsas-application-resource-center/nyu-gsas-general-application-policies.html#2) has eligibility prerequisites and a ten-day advance-request rule. Current complete eligibility/approval is not established. An older waiver was found for a different NYU school/cycle and was not reused. No waiver form, external email, payment, signature or application submission performed. Detailed sources and prepared fields are saved privately; existing CV/essays and academic fields unchanged.
