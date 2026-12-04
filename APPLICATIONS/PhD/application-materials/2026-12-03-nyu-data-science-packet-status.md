@@ -1,5 +1,7 @@
 # NYU Data Science PhD — private packet status
 
+December 3 latest: current academic statement updated during applicant review. One verified two-page SOP in NYU; full versioned files remain private. Application unsubmitted.
+
 Applicant read-through, December 3: the revised two-page academic statement is now the sole SOP attachment; previous versions are retained privately. All other materials unchanged; application unsubmitted.
 
 Updated December 3, 2026. Public-safe pointer only.
