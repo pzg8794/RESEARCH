@@ -2,6 +2,8 @@
 
 Updated December 3, 2026. Public-safe pointer only.
 
+**Latest verified state:** All three recommendation invitations were sent and verified separately in NYU. No letters marked received. The registration error cleared on Review; no application submission or payment. Earlier draft-only references below are historical. Detailed dispatch evidence remains restricted.
+
 - Existing Fall 2027 draft saved and reopened; not submitted.
 - Used the established RESEARCH Format B CV layout from `2026-06-17-kth-machine-learning-cv.tex`, with current, evidence-supported NYU content. The canonical template was not overwritten.
 - Corrected CV title/classification and the supported attendance date; preserved both uploaded essays without changes.

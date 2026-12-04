@@ -2,6 +2,8 @@
 
 Verified December 3, 2026. Public-safe status only; private prose, transcripts and detailed evidence remain restricted.
 
+**Current recommendation status — December 3:** Three invitations were sent through NYU. The live portal showed one dated sent row for each of three distinct recommenders; none was marked received. Review no longer showed the registration error. Application not submitted; no fee paid. Earlier zero-registration and draft-only entries below are historical.
+
 - Existing Fall 2027 Data Science PhD, New York draft updated, saved with Save for Later and reopened. **In Progress; not submitted.** No duplicate created.
 - Source-supported contact, academic/research, education, course/grade and faculty-interest fields saved and read back. Existing applicant self-reports preserved.
 - Current registrar transcripts attached to four degree records; each reopened/downloaded and checked. Portal regeneration changes PDF bytes, so source-byte equality is not claimed.
