@@ -1,5 +1,7 @@
 # NYU Data Science PhD portal checkpoint
 
+Final writing read-through: Personal History v13, the Academic/Research description, and the one-page Additional Information v2 were polished without changing underlying facts. The Academic Purpose essay and CV were retained. Verified each changed section after reopening. Final Review showed no required errors and offered Submit Application; no submission or payment.
+
 Current NYU Personal History: v12 supersedes v10 and v11 after applicant review of the conclusion. Reopened with only v12 attached. Review displayed no required errors and offered Submit Application. No submission or payment; the academic SOP is unchanged.
 
 Personal History v10 supersedes v8 after two further applicant-directed edits. Reopened NYU and verified v10 as the sole two-page attachment. Academic Purpose and submission status unchanged.
