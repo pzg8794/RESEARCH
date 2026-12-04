@@ -1,5 +1,7 @@
 # NYU Data Science PhD portal checkpoint
 
+December 3 — applicant read-through: three small wording edits to the academic statement only. Verified the replacement against the approved edits; saved and reopened the NYU section with one two-page statement. Original preserved privately. Application not submitted.
+
 Verified December 3, 2026. Public-safe status only; private prose, transcripts and detailed evidence remain restricted.
 
 **Current recommendation status — December 3:** Three invitations were sent through NYU. The live portal showed one dated sent row for each of three distinct recommenders; none was marked received. Review no longer showed the registration error. Application not submitted; no fee paid. Earlier zero-registration and draft-only entries below are historical.
