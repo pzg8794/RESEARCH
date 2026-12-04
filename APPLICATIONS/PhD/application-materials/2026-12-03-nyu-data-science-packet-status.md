@@ -11,3 +11,5 @@ Updated December 3, 2026. Public-safe pointer only.
 - [Live-state checkpoint](../fall-2027/applications/nyu-data-science/PORTAL-FIELDS.md).
 
 Latest remaining-fields pass: every live section and four degree editors checked; the established academic honors expanded and exact saved readback verified. Both approved essays and current CV preserved. Still one recommender-registration error and three letters academically required; invitations remain draft-only. Conditional English-medium supporting documentation was not located and remains a separate compliance gap. Other genuine applicant review items and complete field evidence are recorded privately. Save for Later/Home In Progress and reopened Review verified; nothing submitted.
+
+Subsequent owner-requested addition: Additional Information now contains a saved one-page supplement, grounded in verified technical-portfolio and academic records. Complete portal preview visually checked; private exact text and implementation receipt preserved. This supersedes the earlier decision to leave the optional section blank. Essays/CV unchanged; one recommender-registration error remains and nothing submitted.
