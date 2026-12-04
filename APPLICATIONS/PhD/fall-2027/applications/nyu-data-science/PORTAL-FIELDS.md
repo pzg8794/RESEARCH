@@ -1,5 +1,7 @@
 # NYU Data Science PhD portal checkpoint
 
+Personal History v5 supersedes v4. Revised using earlier doctoral application statements and the current Personal History prompt. Reopened NYU and verified one two-page file; academic SOP unchanged. Not submitted.
+
 Current Personal History: v4 supersedes v3 after another applicant-directed paragraph edit. Reopened the NYU draft and confirmed v4 is the sole Personal History attachment (two pages). No other field changed; not submitted.
 
 Personal History v3: three applicant-directed wording edits saved. Reopened NYU and verified one two-page attachment. Prior version retained privately. No other field changed; not submitted.

@@ -1,5 +1,7 @@
 # NYU Data Science PhD — private packet status
 
+Current Personal History: `2026-12-03-NYU-Personal-History-Statement-v5.pdf`, verified as the sole two-page attachment in the existing draft. Historical doctoral statements informed the revision; source details stay in the private checkpoint. No change to Academic Purpose or submission status.
+
 Current Personal History: v4 supersedes v3 after another applicant-directed paragraph edit. Reopened the NYU draft and confirmed v4 is the sole Personal History attachment (two pages). No other field changed; not submitted.
 
 Personal History v3 is the current portal attachment after applicant review. Three wording edits only; the saved section reopened with one two-page PDF. Prior version retained privately; no submission.
