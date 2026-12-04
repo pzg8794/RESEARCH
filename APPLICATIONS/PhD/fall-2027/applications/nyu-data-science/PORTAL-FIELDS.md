@@ -1,5 +1,7 @@
 # NYU Data Science PhD portal checkpoint
 
+December 3 — applicant clarification saved in the Personal History Statement. Reopened and verified one two-page replacement in that section. Academic statement unchanged; no submission.
+
 December 3 — latest applicant wording revision saved and reopened. One updated two-page academic statement in the portal. Earlier versions retained privately; no other application change or submission.
 
 December 3 — applicant read-through: three small wording edits to the academic statement only. Verified the replacement against the approved edits; saved and reopened the NYU section with one two-page statement. Original preserved privately. Application not submitted.
