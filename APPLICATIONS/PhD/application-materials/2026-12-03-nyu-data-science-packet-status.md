@@ -1,5 +1,7 @@
 # NYU Data Science PhD — private packet status
 
+**Current status — verified December 4, 2026: SUBMITTED**, dated December 3 by NYU. Statements, CV and four transcript records received. Fee and three letters awaiting. The submitted proof and exact version checks are private. [Submission verification](./2026-12-04-nyu-submission-verified.md). All earlier “not submitted” notes below are historical.
+
 Final writing read-through: Personal History v13, the Academic/Research description, and the one-page Additional Information v2 were polished without changing underlying facts. The Academic Purpose essay and CV were retained. Verified each changed section after reopening. Final Review showed no required errors and offered Submit Application; no submission or payment.
 
 Current NYU Personal History: v12 supersedes v10 and v11 after applicant review of the conclusion. Reopened with only v12 attached. Review displayed no required errors and offered Submit Application. No submission or payment; the academic SOP is unchanged.

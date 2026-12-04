@@ -1,10 +1,10 @@
 # NYU Center for Data Science PhD
 
-Checked: 2026-12-03 live draft and requirements
+Checked: 2026-12-04 live submission status; requirements retain their earlier verification date.
 
 Portfolio role: high-fit reach
 
-Application status: existing Fall 2027 Data Science PhD, New York draft updated, saved and reopened; **In Progress, not submitted**. See [portal checkpoint](../applications/nyu-data-science/PORTAL-FIELDS.md).
+Application status: Fall 2027 Data Science PhD, New York **SUBMITTED**, with NYU’s submission date December 3, 2026. Statements, CV and four transcript records received; fee and three recommendation letters awaiting. See [submission verification](../../application-materials/2026-12-04-nyu-submission-verified.md) and [portal checkpoint](../applications/nyu-data-science/PORTAL-FIELDS.md). Earlier draft-only notes are historical.
 
 ## Official record
 

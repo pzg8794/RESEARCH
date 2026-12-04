@@ -1,5 +1,7 @@
 # Fall 2027 PhD application status — 2026-10-04
 
+**December 4, 2026 NYU override:** NYU Data Science PhD Fall 2027 is now verified **submitted**, dated December 3 by NYU; materials received, fee and three letters awaiting. [Current submission verification](../application-materials/2026-12-04-nyu-submission-verified.md). The October 4 table below remains a dated snapshot, not current evidence of NYU’s submission state. Other programs were not rechecked in this update.
+
 This is the current public-safe deadline/status snapshot. Its Drive mirror is link-readable (`anyone` reader), so it contains no private applicant materials. Program deadlines were checked against official pages on 2026-10-04. The portal column distinguishes October 4 authenticated readbacks from account-access gaps; it does not certify submission readiness. Recommender invitations were not sent in this execution pass.
 
 The October 4 [execution checkpoint](./2026-10-04-APPLICATION-EXECUTION-CHECKPOINT.md) records the live-portal progress and remaining gates. Private applicant text and identity evidence remain outside this public repository.
