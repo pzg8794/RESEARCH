@@ -39,3 +39,13 @@ Later December 3 instruction resolves the access-rights/signature choice and exp
 ### Personal Part 2 correction
 
 Later December 3: owner reopened an authenticated NYU page and flagged two blank fields. Other Universities and Outside Influence are now completed from existing portfolio/adviser records; the latter uses the owner's explicitly authorized synthesis without inventing a NYU-specific endorsement. Continue navigation and reopened field readback verified both values persisted. Exact answers and provenance are private. Prior session-expiry note does not describe this current authenticated tab. No unrelated personal/self-report fields changed, no recommender invitation sent and no application submitted.
+
+### Remaining-fields completion pass
+
+Latest December 3: all live sections and the four saved institution editors checked for omissions. Academic honors expanded from one item to the three established scholarship/award entries; Continue and exact reopened readback verified. No unsupported dates, funding amounts or publication claims added. Current essays, established Format B CV, transcript attachments, research/faculty/course responses and applicant self-reports preserved.
+
+Save for Later completed; Home showed In Progress and no submitted date; the same application reopened and Review still shows **one recommender-registration error**. Three letters are required academically. Latest owner instruction remains draft-only; no invitation sent/imported. Fee unpaid, no approved waiver established, no certification or submission action.
+
+Remaining review: original program-discovery channel; applicable laboratory-month count; one inherited optional identity selection; recommendation dispatch; fee/waiver decision; final applicant review/certification. Conditional/optional blanks are distinguished from required errors in the restricted section-by-section completion receipt. Full text, exact field values, evidence and final source-parity verification remain in the established private application workspace and restricted Drive area. NYU Review left open; no new tabs/downloads or temporary debris created. No other application changed.
+
+Additional document-compliance gap identified from the Education instructions: institutional English-medium supporting evidence was not located in the mapped transcript records. Existing English-instruction checkboxes do not prove that the supporting-document condition or institutional exemption approval is satisfied. This remains separate from the single displayed Review error; no fabricated document or external request made.
