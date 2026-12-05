@@ -1,37 +1,18 @@
 # RIT Computing and Information Sciences PhD
 
-Checked: 2026-08-03
+Checked December 5, 2026. Anchor/strong fit; preparation cycle only.
 
-Portfolio role: anchor / strong fit
+## Current verified package
+Viber original preserved (9/9 source entries). Current private **review v3**: research SOP **640 words/two pages**, Format B photo CV **three pages**; compiled, rendered and visually inspected. Actual Viber KEEP plus narrow corrections: extend the existing framework, qualify matched experiments, distinguish implemented demand measurement from further service-access evidence. Original personal voice, current registrar facts and canonical writing entries retained.
 
-Application status: pre-application; Fall 2027 portal not yet recorded as open
+[Restricted workspace](https://drive.google.com/drive/folders/10DmL8ofKiq7TDnG61PaPPjDZGsk6P30J); local `PRIVATE-APPLICATIONS/fall-2027/rit-cis/2026-12-05-soleh-review-v3/`. Current Drive ZIP checksum/parent/owner-only permissions verified. [Editable Overleaf](https://www.overleaf.com/project/6b13e8651e515351788f1453): compiled; source export all11 entries passed, owner-only access. V2/originals preserved.
 
-## Official record
+## Current requirements and fit
+- [Degree requirements](https://www.rit.edu/study/computing-and-information-sciences-phd): **December 31 working cutoff**, research SOP/CV/transcripts/two professional recommendations/**GRE required**. Current university table calls this standard; departmental language says before January 1 receives stronger attention. Do not assume later grace.
+- [Departmental CIS page](https://www.rit.edu/computing/phd-computing-and-information-sciences) explicitly eliminates the $65 **Fall 2027 application fee**. This is not a personally awarded waiver.
+- [Fall 2027 funded recruiting](https://www.rit.edu/computing/funded-phd-studentship-2027-fall): Krutz primary quantum continuity, Chen primary network/adversarial methods, Rui Li complementary bioinformatics. Chen's KDD2025 Network Interdiction Goes Neural supplies a specific bounded connection, not applicant-implemented GNN work. No individual funding offer/security-clearance eligibility claimed.
+- Current quantum capstone preferred optional technical sample, subject to final version/authorship/disclosure. GA anonymous manuscript not automatically releasable.
+- Desell/Krutz possible technical references; Borys backup. Existing invitation/letter state and commitments not freshly verified; none dispatched this cycle.
 
-- [Program and admissions page](https://www.rit.edu/study/computing-and-information-sciences-phd)
-- Priority deadline: December 31; applications are considered on a rolling basis afterward.
-- The current page says Fall 2026 is closed, so the Fall 2027 cycle must be confirmed when it opens.
-- Listed materials: transcripts, CV, research statement of purpose, two recommendations, and GRE scores.
-- Funding: students typically receive full tuition plus an RA stipend or TA salary.
-
-## Why it fits
-
-RIT can support the combined AI, data science, systems, accessibility, and health-computing parts of the Puzzle Plan. Existing RIT coursework, advisers, quantum research, DSCI601 thesis work, and institutional knowledge create a credible research transition without requiring the application to retell an entire biography.
-
-## Faculty fit under review
-
-- Linwei Wang: biomedical AI, computational modeling, and digital-twin work provide a possible clinical-methods connection.
-- Add two more faculty from official RIT pages before drafting the final statement. At least one should support sequential decision systems or reliable AI, and one should support accessibility, health, or human-centered computing.
-
-No faculty name should appear in the statement until the person's current appointment and active research are verified.
-
-## School-specific packet
-
-- Research SOP centered on the next PhD contribution, with RIT evidence used as preparation rather than as the entire story.
-- Academic CV corrected to Piter Garcia and December 2026 completion dates.
-- Two recommendations selected after the faculty and methodological emphasis are fixed.
-- Exact transcripts entered only in the secure portal.
-
-## Blocker and next action
-
-The GRE is the immediate blocker. Search the private archive for a valid score report; if none exists or it is no longer accepted, schedule the test with enough time for official reporting. In parallel, complete the three-faculty shortlist.
+## Remaining status
+**Ready for Piter's document review; not submission-ready.** Existing Chrome account tab currently shows login, not missing draft. Preserve existing application; no duplicate. Reconcile live saved fields/uploads/required items and locate existing valid GRE score or written exception before suggesting a new test. Current sample and actual funding/letter state remain gates. No submission/payment/invitation/certification.

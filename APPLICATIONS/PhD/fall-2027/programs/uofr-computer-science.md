@@ -1,43 +1,18 @@
 # University of Rochester Computer Science PhD
 
-Checked: 2026-09-09
+Checked December 5, 2026. Strong local fit; preparation cycle only.
 
-Portfolio role: strong local fit
+## Current verified package
+Original Viber archive retained (9/9 source entries). Current private **review v3**: SOP **609 words/two pages**, Format B photo CV **three pages**. Compiled/rendered/visually inspected; all canonical academic/writing entries retained. Viber independently returned KEEP with narrow precision/private-method refinements. Challenging-project paragraph explicitly preserves applicant contribution. Matched-experiment and existing-demand-measurement precision incorporated without invented implementation details.
 
-Application status: official Fall 2027 cycle published; public portal supports account creation/login; authenticated program/term selector not yet captured
+[Restricted workspace](https://drive.google.com/drive/folders/1bsYGEsBY-Mo-Ej-ugmNNsqfppCSEYzKg); local `PRIVATE-APPLICATIONS/fall-2027/uofr-computer-science/2026-12-05-soleh-review-v3/`. Drive current checksum/parent/owner-only metadata match; [editable Overleaf](https://www.overleaf.com/project/6b13e86cf4373863ee1b411c) compiled/export all11 entries pass, owner-only access. V2 preserved.
 
-## Official record
+## Requirements and research fit
+- [Official CS application instructions](https://www.cs.rochester.edu/graduate/how-to-apply.html): all materials and **$70 fee due January 5, 2027**; SOP/research preparation/areas/faculty/why Rochester, transcripts, **three letters**. Unofficial review transcripts accepted; **GRE optional/encouraged**. CV/sample slots must be read in actual portal.
+- Limited **partial PhD fee waivers**: complete application then contact department under published process. Do not substitute MS full-waiver route. No waiver awarded/requested here.
+- Primary Nargesian: PLUTUS (SIGMOD Companion 2024 demo), cost-aware data acquisition/model debugging. Complementary Hoque: Beyond Accuracy (AIiH 2025), uncertainty evaluation/deferral; complementary Bai: child-centered AI co-design. No routing guarantee/clinical validity/advising availability inferred from those papers.
+- Private plan: value of acquiring evidence under fixed budgets; separate utility, uncertainty quality, acquisition cost and defined access outcomes. Existing capstone is preparation, not demonstrated clinical service equity.
+- Desell/Krutz/Borys strategy retained; actual commitments/invitations/letters remain live-verification gates. Funding is program-level support in good standing, not personal offer.
 
-- [Computer Science application instructions](https://cs.rochester.edu/graduate/how-to-apply.html)
-- [University graduate deadline list](https://www.rochester.edu/college/gradstudies/admissions/apply.html)
-- Deadline: January 5, 2027, explicitly labeled for the current PhD cycle.
-- Listed materials: statement of purpose, transcripts, and three recommendations. The GRE is optional but encouraged.
-- Application fee: $70 on the current program page.
-- Funding: full tuition, stipend, and health insurance for PhD students in good standing.
-
-## Why it fits
-
-This route supports AI, machine learning, human-computer interaction, biomedical applications, and systems work. It can connect fairness-aware decision systems with assistive technology and learning while building on Piter's current University of Rochester teaching, disability, and inclusion work.
-
-## Preliminary faculty shortlist
-
-1. Zhen Bai: HCI, assistive technology, technology-enhanced learning, machine learning for HCI, and users with diverse abilities.
-2. Ehsan Hoque: HCI, artificial intelligence, interactive machine learning, health and wellbeing, and future skills.
-3. Mujdat Cetin: probabilistic methods, biomedical imaging, brain-computer interfaces, and alternative communication.
-
-Alternates to assess: Jiebo Luo, Christopher Kanan, and Gonzalo Mateos. Every final claim must link to an official current faculty page.
-
-## School-specific packet
-
-- SOP that defines the technical research question first and then shows how the clinical, quantum, and educational settings test it.
-- Three short faculty-fit paragraphs grounded in current work.
-- Academic CV and research sample list.
-- Three recommendations chosen after deciding whether the application leads with AI/HCI, probabilistic methods, or systems.
-
-## Active workspace
-
-[Fall 2027 application workspace](../applications/uofr-computer-science/README.md)
-
-## Next action
-
-Read recent work from the three preliminary faculty members and build a one-page fit matrix: current project, method, connection to Piter's work, and the concrete question Piter could pursue in that group.
+## Remaining status
+**Ready for Piter's document review; not submission-ready.** Current Chrome tab shows login, not authenticated saved draft. Do not duplicate existing Fall 2027 application. Reopen/read current fields/uploads/letters/fee and exact optional document slots. Piter may select one supported implementation example for final challenging-project refinement; no new fact invented. No submission/payment/invitation/certification. Statistics paused.

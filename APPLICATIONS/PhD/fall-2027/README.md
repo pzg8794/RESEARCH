@@ -1,10 +1,22 @@
 # Fall 2027 US PhD Application Dashboard
 
-Updated: 2026-12-05 collaborative package recovery and CMU Viber review/correction; other dated entries retain their own verification scope.
+Updated: 2026-12-05 collaborative five-package review, supported corrections and source synchronization; older dated entries retain their verification scope.
 
-**Latest checkpoint:** CMU v3 incorporates the actual independent Viber KEEP/CHANGE findings; compiled, visually checked, synchronized to private Drive and Overleaf with source/checksum readback. Ready for Piter's document review, **not submission-ready**: authenticated portal/admin verification and final expression remain. All five original Viber packages are recovered to private local application directories; provider ZIP hashes and all **51** manifest entries match. MIT IDSS/SES requirements/three essay limits are checked, existing essays retained for the next substantive review. Warner remains planning; Statistics paused. Recovery alone is not review or portal completion. See [current CMU record](./programs/cmu-hcii.md).
+**Latest checkpoint:** all five packages received actual independent Viber KEEP with narrow corrections, now incorporated in preserved v3 derivatives. Five Format B CVs/seven statements (12 PDFs) compiled and visually checked; private Drive checksums/owner-only permissions and Overleaf source exports/access verified. CMU/MIT correction closure accepted; remaining three corrections documented without another broad review. **Ready for Piter's document/planning review, not submission-ready:** live fields/uploads/letters/fee/test controls and final applicant expression remain separate gates. Originals are intact (all five ZIP hashes and 51 source entries). Warner planning only; Statistics paused.
 
-**Current preparation cycle — December 5:** owner-authorized SolEH/Viber review proceeds CMU HCII → MIT IDSS/SES → Warner Teaching and Curriculum (**planning only**) → RIT CIS → Rochester CS. This is a preparation/review/synchronization cycle, **no submissions, payments, recommender dispatch or certifications**. Rochester Statistics stays paused. Historical portfolio rows below are not fresh portal evidence. [CMU current checkpoint](./programs/cmu-hcii.md) records compiled review v2 and unresolved authenticated-portal/independent-review gates; [common dossier](./COMMON_DOSSIER.md) now records current academic and quantum-capstone precedence. Do not transfer prior NYU submission language or old deadline/account blockers to another program.
+## Current December 5 review board
+
+| Program | Working deadline | Document review | Remaining consequential gate |
+|---|---|---|---|
+| [CMU HCII](./programs/cmu-hcii.md) | Dec 9, 2026, 3 p.m. ET | v3; independent correction closure accepted | Final expression; current portal, English-rule applicability, exact accessibility sample, letters/fee |
+| [MIT IDSS/SES](./programs/mit-idss-ses.md) | Dec 15, 2026, 11:59 p.m. ET | v3; independent correction closure accepted | Concrete societal problem; current SES/TPP prompt, optional sample placement, authorship, letters/fee |
+| [Warner Teaching and Curriculum](./programs/warner-teaching-curriculum.md) | Dec 15, 2026 | v3 planning package; independent KEEP/corrections | Separate activation decision; signed service/funding feasibility; eligible sole-author sample |
+| [RIT CIS](./programs/rit-cis.md) | Dec 31, 2026 working cutoff | v3; independent KEEP/corrections | Existing valid GRE report/written exception; current saved draft/docs/letters; no Fall 2027 application fee |
+| [Rochester CS](./programs/uofr-computer-science.md) | Jan 5, 2027, materials and fee | v3; independent KEEP/corrections | Current saved draft/docs/letters; partial PhD-waiver route; final expression |
+
+This board supersedes historical preparation labels below, not receipt evidence. No application submission, payment, invitation dispatch, certification or Warner activation in this cycle. Private handoffs carry exact file versions/digests, sources and review limitations.
+
+**Current preparation cycle — December 5:** owner-authorized SolEH/Viber work proceeds CMU HCII → MIT IDSS/SES → Warner Teaching and Curriculum (**planning only**) → RIT CIS → Rochester CS. This is a preparation/review/synchronization cycle, **no submissions, payments, recommender dispatch or certifications**. Rochester Statistics stays paused. Historical portfolio rows below are not fresh portal evidence. [CMU checkpoint](./programs/cmu-hcii.md) records current v3, actual independent-review closure and remaining applicant/portal/admin gates; [common dossier](./COMMON_DOSSIER.md) records current academic and quantum-capstone precedence. Do not transfer prior NYU submission language or old account blockers to another program.
 
 **Current NYU state:** Fall 2027 Data Science PhD online form transmitted December 3, but **official completion is fee-gated** under NYU’s unpaid-fee notice. Waiver/exception and requirements inquiry sent and verified December 5; no approval, payment or extension. [Current follow-up](../application-materials/2026-12-05-nyu-fee-follow-up-private.md). The earlier unqualified submitted label is superseded; older inventories below retain historical scope.
 
@@ -37,7 +49,7 @@ is a major reach worth attempting with a sharply focused research case. Cornell
 Information Science and Northwestern Learning Sciences are ordered alternates,
 not additional active applications.
 
-## Canonical program board
+## Historical program board — dated rows, not current portal evidence
 
 | Priority | Program | Portfolio role | Official deadline | Funding summary | Verification | Application status | Immediate next action |
 | --- | --- | --- | --- | --- | --- | --- | --- |
