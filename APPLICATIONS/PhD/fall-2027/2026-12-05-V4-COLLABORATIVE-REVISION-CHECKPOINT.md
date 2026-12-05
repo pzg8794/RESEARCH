@@ -22,6 +22,8 @@ Historical P159 replay-audit completion is not overall scientific progress. The 
 
 Two actual Viber passes read all seven texts. First pass required substantive research positioning/method corrections; second pass retained the baseline and requested targeted study-validity/constraint/attribution refinements, then Piter review. Those refinements are incorporated. This is not a claim of maximum competitiveness, applicant approval, authorship certification or live application completeness. CV format was not redesigned; no new experiments or scientific-repository repairs were run.
 
+Final corrected actual texts, comparisons, evidence register, handoff and12-page PDF returned to Viber. Actual final acknowledgement **KEEP**: no remaining scientific/substantive issue warranting another revision cycle. One optional Warner presentation improvement is documented for eventual use; planning status unchanged. Viber did not independently repeat the operator's remote readbacks. Candidate editorial review and synchronization evidence remain separate claims.
+
 ## Synchronization and boundaries
 
 Final reconciled private Drive archives and separate editable Overleaf derivatives are linked in each program record. Local compilation and every statement page were inspected; downloaded Overleaf source archives match every expected entry (CMU18, MIT36, Warner20, RIT20, Rochester20). Provider Drive checksum/parent/owner-only readbacks are recorded privately. Historical v4 Overleaf round-2 derivatives are intentionally retained as review-version evidence; final links explicitly say `v4-reconciled`.

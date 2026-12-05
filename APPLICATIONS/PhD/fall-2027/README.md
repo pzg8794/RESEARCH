@@ -4,6 +4,8 @@ Updated: 2026-12-05 resumed substantive v4 collaboration; historical v3/earlier 
 
 **Latest checkpoint:** [seven substantively improved v4 statements](./2026-12-05-V4-COLLABORATIVE-REVISION-CHECKPOINT.md) across all five programs, developed through two actual-text Viber review passes and supported corrections. Research contributions, distinctive preparation, proposed methods and program fit strengthened; historical P159 replay status corrected without mixing completed studies. Five Format B CVs unchanged; all original/enhanced/previous-round sources preserved. Current PDFs compile and every page was visually inspected; private Drive checksum/parent/owner-only readbacks and all114 final Overleaf source entries match. **For Piter's document/planning review, not maximum-competitiveness certification or submission readiness.** Current portal/letters/fee/test state remains separate. Warner planning only; Statistics paused.
 
+Final Viber actual-artifact acknowledgement: **KEEP**, with no remaining scientific/substantive writing issue requiring another revision cycle. Optional Warner page-balance suggestion is recorded privately and does not block review. This is editorial acceptance of the candidates, not owner approval or independent re-verification of SolEH's remote synchronization receipts.
+
 ## Current December 5 review board
 
 | Program | Working deadline | Document review | Remaining consequential gate |
