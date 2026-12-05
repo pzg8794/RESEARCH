@@ -1,5 +1,11 @@
 # Warner — Teaching and Curriculum PhD
 
+## Current December 5 collaborative v4 planning checkpoint
+
+**PLANNING ONLY; not activated.** Current candidate **706 words / three double-spaced pages**; teacher-learning case design and an established teaching example substantively strengthened through two actual-text Viber passes. [Editable reconciled v4](https://www.overleaf.com/project/6b1487c5d56ae13ef9aa1334); [restricted source/PDF/comparison package](https://drive.google.com/file/d/1zwIbrNVt5XpSTMTPjLlYUbPIR4ybBrNV/view). Format B unchanged; historical versions retained. [Portfolio revision receipt](../2026-12-05-V4-COLLABORATIVE-REVISION-CHECKPOINT.md).
+
+Teacher cases, embedded enactments, evidence sources and actual participation are now distinguished. Candidate for Piter's planning review, not maximum-competitiveness certification or an activated application. Existing sample-integrity, funding/service and activation gates remain separate. Historical v3 material below is preserved, not a limit on further drafting.
+
 December 5, 2026. **PLANNING ONLY, not an activated application.** Statistics remains paused.
 
 ## Current review package

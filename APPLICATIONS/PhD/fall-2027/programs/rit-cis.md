@@ -1,5 +1,11 @@
 # RIT Computing and Information Sciences PhD
 
+## Current December 5 collaborative v4 checkpoint
+
+Current candidate **528 words / two pages**; two actual-text Viber passes and supported corrections incorporated. [Editable reconciled v4](https://www.overleaf.com/project/6b1487cc8395b9cba6c40265); [restricted source/PDF/comparison package](https://drive.google.com/file/d/1AGb_jLGCKKhHqZ-SnaUZ_qsOo16EYWp6/view). CV unchanged; v3/enhanced/earlier v4 retained. [Portfolio revision receipt](../2026-12-05-V4-COLLABORATIVE-REVISION-CHECKPOINT.md).
+
+Distinct completed studies now support a focused cost-aware information-acquisition/routing proposal with explicit feasible observation and resource costs. Historical P159 replay status is not used as overall research completion. Shared achievements and individual infrastructure contributions remain separately attributed. Candidate for Piter review, not maximum-competitiveness certification or portal readiness. Existing GRE/portal/admin checks remain; no reserved actions.
+
 Checked December 5, 2026. Anchor/strong fit; preparation cycle only.
 
 ## Current verified package

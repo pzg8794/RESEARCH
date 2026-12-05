@@ -1,5 +1,11 @@
 # Carnegie Mellon Human-Computer Interaction PhD
 
+## Current December 5 collaborative v4 checkpoint
+
+The owner explicitly reopened substantive development after the historical v3 closure below. Current candidate: **670 words / two pages**, with two actual-text Viber review passes and supported corrections incorporated. [Editable reconciled v4](https://www.overleaf.com/project/6b14878c008295e5998aabc5); [restricted source/PDF/comparison package](https://drive.google.com/file/d/1T1AD7Q7YDZZ96zGWLQG1Sg2xBSZbcL-k/view). Format B CV unchanged; v3/enhanced/earlier v4 preserved. [Portfolio revision receipt](../2026-12-05-V4-COLLABORATIVE-REVISION-CHECKPOINT.md).
+
+The new HCI candidate has a concrete accessibility/programming-feedback study, expert-reviewed task criteria, randomized disclosure/action controls and justified-response measurement. This is a candidate for Piter's review, not maximum-competitiveness certification or authenticated application readiness. Prior portal/admin gates remain unverified; no reserved actions. The v3 sections below are retained historical evidence, not a ceiling on writing assistance.
+
 Checked: 2026-12-05
 
 Portfolio role: high-fit reach

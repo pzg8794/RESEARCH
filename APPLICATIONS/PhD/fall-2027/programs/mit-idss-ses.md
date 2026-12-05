@@ -1,5 +1,11 @@
 # MIT — Social and Engineering Systems PhD (IDSS)
 
+## Current December 5 collaborative v4 checkpoint
+
+Owner-directed substantive development supersedes the historical v3 package state below. Current Background **242/300**, Research **448/500**, Purpose **237/300**, each one page. Two actual-text Viber passes; supported corrections incorporated. [Editable reconciled v4](https://www.overleaf.com/project/6b1487941e51535178de5682); [restricted source/PDF/comparison package](https://drive.google.com/file/d/1Vp0jf8oDnGecFqLqP7vfwJ48DehMqvH3/view). CV unchanged; all earlier versions preserved. [Portfolio revision receipt](../2026-12-05-V4-COLLABORATIVE-REVISION-CHECKPOINT.md).
+
+A complete proposed societal allocation setting, institution/decision/data requirements and methodological agenda are now drafted for owner review; the older request that Piter supply the drafting example is superseded. Current Jadbabaie connection uses the independently verified belief-samples/social-learning paper. Actual conditional TPP prompt and portal/admin state remain separate unverified items. No submission, payment, invitation or certification; not the old EECS application.
+
 Checked December 5, 2026. Preparation only, not MIT EECS. No submission, payment, recommender dispatch or certification.
 
 ## Current verified package

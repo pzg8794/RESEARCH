@@ -1,5 +1,11 @@
 # University of Rochester Computer Science PhD
 
+## Current December 5 collaborative v4 checkpoint
+
+Current candidate **656 words / two pages**; two actual-text Viber passes and supported corrections incorporated. [Editable reconciled v4](https://www.overleaf.com/project/6b1487d31e51535178de6bcd); [restricted source/PDF/comparison package](https://drive.google.com/file/d/1mNNo8-_Vb6DZmDEa1QzCHkqehALhul1A/view). CV unchanged; all earlier sources preserved. [Portfolio revision receipt](../2026-12-05-V4-COLLABORATIVE-REVISION-CHECKPOINT.md).
+
+The challenging implementation example is fully drafted from existing evidence; the older request that Piter supply it is superseded. Proposed algorithmic research distinguishes joint action/information learning under selective feedback from PLUTUS's existing sequential acquisition. Candidate for Piter's review, not portal readiness or maximum-competitiveness certification. No reserved actions; Rochester Statistics paused.
+
 Checked December 5, 2026. Strong local fit; preparation cycle only.
 
 ## Current verified package
