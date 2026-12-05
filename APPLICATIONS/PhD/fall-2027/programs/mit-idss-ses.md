@@ -10,7 +10,7 @@ Counts: Background **214/300**, Research Interests **405/500**, Purpose **199/30
 ## Requirements and fit
 - [SES FAQ](https://idss.mit.edu/academics/ses/app-faq/), [OGE](https://oge.mit.edu/programs/institute-for-data-systems-and-society/): **December 15, 2026, 11:59 p.m. Eastern**, three essays/CV/all-institution transcripts/three letters (preferably two faculty), $90. GRE optional; English applicability actual form dependent.
 - Ozdaglar coupled belief/strategy learning: decision-dependent evidence; Jadbabaie COLT 2025: sequential execution beyond offline fit, not a discrete-routing guarantee; Ghassemi NeurIPS 2025 aggregation/OOD subsets: distribution-sensitive evaluation. No advising availability inferred.
-- Optional sample guidance differs between OGE and FAQ; use appropriately shareable links unless actual portal offers an applicable slot. Capstone/IDAI700 candidates require version/contribution/anonymity checks.
+- Optional sample guidance differs between OGE and FAQ; use appropriately shareable links unless actual portal offers an applicable slot. Current capstone candidate requires version/contribution/anonymity checks. IDAI700 is now HOLD for cover/bibliography integrity, not an approved sample.
 - Historical SES draft/TPP selection retained. Exact conditional TPP prompt/limit not recovered; do not substitute standalone TPP requirements or create another application.
 - OGE applicant-authorship affirmation matters even without a separate located SES AI policy. Final expression/certification belongs to Piter.
 

@@ -1,5 +1,13 @@
 # IDAI700 Writing Sample Review
 
+## December 5, 2026 integrity override — HOLD
+
+The earlier staged twelve-page PDF (cover + eleven-page paper) is **not upload-ready**. Its cover incorrectly labels the applicant a Ph.D. Candidate and names an unsupported formal department. A separate private cover-only derivative corrects those labels; original manuscript/PDF are preserved and body text is unchanged.
+
+Actual targeted Viber primary-publisher review also found inaccurate Marko/Sagona bibliographic identities, including a Sagona article identifier belonging to another paper. Correct metadata alone would not establish support for associated in-text claims. The private receipt records primary identities and the conflict. Do not silently substitute papers or remove the existing AI Reflection.
+
+IDAI700 stays HOLD pending intended-source/claim verification and applicant review. The current quantum capstone is the preferred technical candidate where allowed, with version/authorship/disclosure checks; Warner's eligible sole-author educational sample still requires actual artifact verification. This overrides the older default-use recommendation below, not historical evidence. See the [current application dashboard](./fall-2027/README.md).
+
 Updated: 2026-05-30
 
 This note compares the two main IDAI700 Overleaf projects that were previously treated as possibly overlapping artifacts.
