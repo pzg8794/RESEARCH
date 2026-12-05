@@ -1,5 +1,7 @@
 # NYU Data Science PhD — private packet status
 
+**December 5 correction:** form transmitted, but official completion remains **FEE-GATED**. A waiver/exception and requirements inquiry was sent once to admissions and verified in Sent. No waiver approval, payment or extension; owner requested waiver first. [Follow-up record](./2026-12-05-nyu-fee-follow-up-private.md). Earlier unqualified SUBMITTED interpretations are superseded; private proof unchanged.
+
 **Current status — verified December 4, 2026: SUBMITTED**, dated December 3 by NYU. Statements, CV and four transcript records received. Fee and three letters awaiting. The submitted proof and exact version checks are private. [Submission verification](./2026-12-04-nyu-submission-verified.md). All earlier “not submitted” notes below are historical.
 
 Final writing read-through: Personal History v13, the Academic/Research description, and the one-page Additional Information v2 were polished without changing underlying facts. The Academic Purpose essay and CV were retained. Verified each changed section after reopening. Final Review showed no required errors and offered Submit Application; no submission or payment.

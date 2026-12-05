@@ -1,5 +1,7 @@
 # NYU Data Science PhD — submission verified
 
+**Superseded interpretation — December 5:** the portal submission-date observation below is genuine, but NYU subsequently warned the application is not fully submitted until the fee is paid or waived. Current state: **ONLINE FORM TRANSMITTED; FEE-GATED**. Waiver request sent; no approval or payment. [Current follow-up](2026-12-05-nyu-fee-follow-up-private.md).
+
 Checked December 4, 2026 against the authenticated NYU status page.
 
 - Fall 2027 application **SUBMITTED**, with NYU’s submission date December 3, 2026.

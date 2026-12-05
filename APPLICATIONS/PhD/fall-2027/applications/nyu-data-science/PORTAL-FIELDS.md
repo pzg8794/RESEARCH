@@ -1,5 +1,7 @@
 # NYU Data Science PhD portal checkpoint
 
+**Current status — December 5:** online form transmitted December 3; **official completion is fee-gated**, not confirmed fully submitted. Official unpaid-fee notice supersedes the portal submission-date label. Authorized waiver/exception and requirements inquiry sent once and verified in Sent; no approval or extension yet. Owner directed waiver first; no payment made. Three letters were awaiting at last verification. [Current follow-up](../../../application-materials/2026-12-05-nyu-fee-follow-up-private.md). Earlier SUBMITTED statements below are historical and incomplete.
+
 **Current status — verified December 4, 2026:** Fall 2027 NYU Data Science PhD **submitted**; NYU displays December 3, 2026 as the submission date. Statements, CV and four transcript records received; fee and three letters remain awaiting. [Submission verification](../../../application-materials/2026-12-04-nyu-submission-verified.md). Earlier draft/unsubmitted entries below are historical.
 
 Final writing read-through: Personal History v13, the Academic/Research description, and the one-page Additional Information v2 were polished without changing underlying facts. The Academic Purpose essay and CV were retained. Verified each changed section after reopening. Final Review showed no required errors and offered Submit Application; no submission or payment.
