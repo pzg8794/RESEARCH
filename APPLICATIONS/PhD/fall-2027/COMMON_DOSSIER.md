@@ -1,6 +1,6 @@
 # Fall 2027 Common Applicant Dossier
 
-Updated: 2026-08-03
+Updated: 2026-12-05 — current academic/capstone correction; earlier history preserved in Git.
 
 Purpose: reusable, public-safe source of truth for PhD application drafting
 
@@ -20,12 +20,12 @@ This dossier prevents repeated searching and inconsistent answers. It is not a s
 
 | Institution | Degree | Completion | GPA presentation | Verification note |
 | --- | --- | --- | --- | --- |
-| University of Rochester, Warner School of Education | M.S. in Teaching Computer Science K-12; Advanced Certificate in Leadership in Disability and Inclusive Practices | Expected Dec 2026 | 4.0 current program record | Verify against the latest Warner transcript before portal entry |
-| Rochester Institute of Technology | M.S. in Data Science | Expected Dec 2026 | 3.9+ for current Data Science coursework | Keep distinct from RIT's combined graduate-career cumulative calculation |
-| Rochester Institute of Technology | M.S. in Computer Science; concentrations in AI, big-data analytics, and computer graphics | 2015 | Enter from official transcript | Completed degree |
-| Farmingdale State College | B.S. in Computer Engineering; CV records a dual degree in Electrical Engineering and Computer Engineering Technology | 2012 | Enter from official transcript | Use exact registrar degree titles in each secure portal |
+| University of Rochester, Warner School of Education | M.S., Teaching Computer Science K-12; Advanced Certificates in Digitally-Rich Teaching in K-12 Schools and Teaching Students with Disabilities, All Grades (in progress) | Expected Dec 2026 | 4.00 current cumulative | Registrar-backed December 3 NYU correction receipt; program start May 2025 |
+| Rochester Institute of Technology | M.S. in Data Science (in progress) | Expected Dec 2026 | 3.45 institution-reported graduate-career cumulative, **not DS-only** | Current October 6 registrar set and corrected NYU Format B record |
+| Rochester Institute of Technology | M.S. in Computer Science | May 2015 | 3.14 | Completed degree; use exact transcript wording for any additional concentration question |
+| Farmingdale State College | **One B.S.**; majors Computer Engineering Technology and Electrical Engineering Technology | May 2012 | Overall 3.10 | August 21 issuer transcript and owner-approved Fall 2027 correction |
 
-Critical correction: the current CV source still says August 2026 for the two in-progress master's degrees and uses a longer name in its header. The Fall 2027 academic CV must change both dates to December 2026 and use Piter Garcia.
+Current precedence: the corrected December 3 NYU Format B CV and its private date/academic correction receipt supersede the older template's dual-B.S., 3.3, DS-only 3.9+, August 2026, and obsolete certificate wording for **new Fall 2027 work**. Expected completion is not degree conferral. Preserve historical submitted records and canonical layout/photo/writing entries; do not copy stale facts from older AGENTS/CV-rule tables. Current private records are linked through the [source map](../LOCAL_SOURCE_MAP.md) and [December 5 CMU checkpoint](./programs/cmu-hcii.md).
 
 ## Current research direction
 
@@ -37,9 +37,9 @@ Piter studies decision-making under uncertainty: how artificial-intelligence sys
 
 ### Current thesis
 
-**Fairness-Aware Bandits for Network Routing in Quantum and Clinical Settings**
+**Fairness-Aware Bandits for Network Routing in Quantum Settings** — current quantum-focused graduate capstone.
 
-The thesis compares bandit algorithms that repeatedly choose among possible actions, observe the result, and use that feedback to improve later choices. A shared simulation and evaluation framework is applied to quantum-network routing and clinical decision settings. It tests whether useful context improves decisions and whether adjusting decisions to account for fairness can reduce differences across patient groups or network flows while preserving useful performance. Evaluation includes utility, reliability, latency, and group-level disparities, including cases where context is missing, delayed, noisy, or systematically weaker.
+The current capstone compares routing policies under incomplete contextual evidence and separates routing reward, route-selection balance and reward balance across disruptions. Its saved-history mediation results are **replay**, not an executed online fairness intervention. Demand-normalized service access requires offered and served requests and remains further validation work. The earlier clinical proposal and broader clinical research agenda remain separate; do not present clinical experiments, patient-equity outcomes or a deployed clinical system as completed capstone results. Current source: [DSCI602 capstone repository](https://github.com/pzg8794/DSCI602-Capstone_Report/tree/28089ebe7c3f0493a2134c6329a20383034f78b9) (access-controlled) and [editable Overleaf report](https://www.overleaf.com/project/6b103205dd5983c2ed023e0c). No accepted-publication status is implied.
 
 ### Puzzle Plan
 
