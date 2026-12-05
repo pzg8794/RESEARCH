@@ -4,7 +4,7 @@ Checked: 2026-12-05
 
 Portfolio role: high-fit reach
 
-Application status: **compiled private review package v2; independent Viber and applicant review pending. Live draft not authenticated this run. Not submission-ready.**
+Application status: **compiled private review package v3; Viber's v2 KEEP and targeted corrections incorporated. Ready for Piter's document review; administrative/portal verification outstanding. Not submission-ready.**
 
 ## Official record
 
@@ -22,7 +22,7 @@ HCII is a strong home for the part of the Puzzle Plan connecting AI, disability,
 
 ## Faculty fit and source checks
 
-Proposed connections are Jeffrey Bigham (ASSETS 2024 **Tab to Autocomplete**, accessibility of AI-assisted development), Jodi Forlizzi (FAccT 2024 **Transparency in the Wild**, stakeholder need-finding), and Kenneth Koedinger (2025 tutor-feedback data-augmentation preprint, complementary model-versus-human evaluation). Primary profiles/papers and bounded proposed methods are in the restricted package. No faculty availability, endorsement or contact is claimed.
+Proposed connections are Jeffrey Bigham (ASSETS 2024 **Tab to Autocomplete**, accessibility of AI-assisted development), Jodi Forlizzi (FAccT 2024 **Transparency in the Wild**, stakeholder need-finding), and Kenneth Koedinger (**LLM-Generated Feedback Supports Learning If Learners Choose to Use It**, 2025 author version; EC-TEL 2025 acceptance noted by the authors). Primary profiles/papers and bounded proposed methods are in the restricted package. No faculty availability, endorsement or contact is claimed.
 
 The current quantum capstone and its saved-history replay were inspected through Git and Overleaf. Route balance, service access, proposed online intervention and completed replay remain distinct. Current academic facts come from the owner-approved NYU correction record, not obsolete template GPA/degree locks; see [common dossier](../COMMON_DOSSIER.md).
 
@@ -35,8 +35,10 @@ The current quantum capstone and its saved-history replay were inspected through
 
 ## December 5 package and next gate
 
-- [Restricted CMU workspace](https://drive.google.com/drive/folders/14LL-WqEEGfViDwX05lIqSTEG92vc0ust): original Viber archive retained, all nine manifest entries verified. Review v2 retains Format B/photo/section order and canonical writing entries; SOP is 627 words / two pages, CV three pages, all five pages visually inspected. Exact source/changes/checksums remain private.
-- Local workspace: `PRIVATE-APPLICATIONS/fall-2027/cmu-hcii/2026-12-05-soleh-review-v2/`, with existing application handoff carrying synchronization/review receipts. A packet is not portal completion.
+- [Restricted CMU workspace](https://drive.google.com/drive/folders/14LL-WqEEGfViDwX05lIqSTEG92vc0ust): original Viber archive retained, all nine manifest entries verified. Current v3 SOP is 630 words / two pages. Format B CV is three pages and byte-identical to v2; photo, section order and canonical writing entries preserved. All five pages visually inspected, corrected SOP rerendered. Exact source/changes/checksums remain private.
+- Local workspace: `PRIVATE-APPLICATIONS/fall-2027/cmu-hcii/2026-12-05-soleh-review-v3/`, with existing application handoff carrying synchronization/review receipts. A packet is not portal completion.
 - Access check: existing Chrome tab could not be controlled due a connection/focus timeout; temporary in-app page was logged out with no saved autofill. Original session preserved. No duplicate account/application or reset created. Current field/upload/letter/fee state remains unverified.
-- Next: consolidate source-backed package synchronization; Viber reviews exact v2, then implement supported corrections; restore authenticated current draft readback to map only actual outstanding fields. Piter retains final prose, sample, certification and submission choices.
+- Actual independent review received in the existing [Viber chat](https://chatgpt.com/g/g-p-67e834295fa0819197f61bb0452356ba-phd/c/6b11c726-3e24-83ea-8850-1fadfde25559): KEEP core research/CV/primary fit; CHANGE complementary paper; VERIFY portal, English applicability and samples; PITER DECISION final expression. Supported narrow corrections incorporated without a repeat broad review or invented blanket v3 acceptance.
+- [Current editable Overleaf](https://www.overleaf.com/project/6b13e0983f9a1d7d1b70a9d2) compiled; downloaded source passes all eleven v3 manifest entries. Private Drive current ZIP/SOP checksums match local and owner-only metadata is verified. v2 is preserved.
+- Next: Piter document review and authenticated portal/admin readback; resolve English policy applicability and select the exact accessibility artifact. An administrative inquiry is drafted privately, not sent. Piter retains final prose, sample, certification and submission choices.
 - No application submission, payment, recommendation dispatch or certification in this preparation cycle. Warner planning only; Rochester Statistics paused.

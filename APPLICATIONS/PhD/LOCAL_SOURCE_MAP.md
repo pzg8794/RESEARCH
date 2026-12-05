@@ -2,6 +2,8 @@
 
 Updated: 2026-05-28
 
+Current Fall 2027 review lane (December 5, 2026): use the [existing dashboard](./fall-2027/README.md), [current common dossier](./fall-2027/COMMON_DOSSIER.md) and [CMU collaborative checkpoint](./fall-2027/programs/cmu-hcii.md) before the historical maps below. The [restricted five-package master folder](https://drive.google.com/drive/folders/1cG0q6pqnWbXf5s_U_9zpKpz13qqZpP80) is mirrored without modification under `/Users/pitergarcia/DataScience/PHD/Scholarship/PRIVATE-APPLICATIONS/fall-2027/{cmu-hcii,mit-idss-ses,warner-teaching-curriculum,rit-cis,uofr-computer-science}/2026-12-05-viber-original/`. Provider ZIP digests and all 51 original manifest entries matched. Current CMU v3 is a separate reviewed derivative with restricted Drive/Overleaf/source readback; the other four are recovered originals, not independently completed reviews. MIT IDSS/SES is not the old EECS application. Warner stays planning only and Rochester Statistics paused. No portal completion/submission or broad private-content publication is implied.
+
 This file links the application-related documentation spread across the two local DataScience spaces into this repository. It is a navigation map, not a bulk upload. Copy only public-safe or sanitized derivatives into GitHub.
 
 ## Retrieval order for formal and research documents

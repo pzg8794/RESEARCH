@@ -1,6 +1,8 @@
 # Fall 2027 US PhD Application Dashboard
 
-Updated: 2026-12-05 NYU fee-gate correction and authorized admissions follow-up; other dated entries retain their own verification scope.
+Updated: 2026-12-05 collaborative package recovery and CMU Viber review/correction; other dated entries retain their own verification scope.
+
+**Latest checkpoint:** CMU v3 incorporates the actual independent Viber KEEP/CHANGE findings; compiled, visually checked, synchronized to private Drive and Overleaf with source/checksum readback. Ready for Piter's document review, **not submission-ready**: authenticated portal/admin verification and final expression remain. All five original Viber packages are recovered to private local application directories; provider ZIP hashes and all **51** manifest entries match. MIT IDSS/SES requirements/three essay limits are checked, existing essays retained for the next substantive review. Warner remains planning; Statistics paused. Recovery alone is not review or portal completion. See [current CMU record](./programs/cmu-hcii.md).
 
 **Current preparation cycle — December 5:** owner-authorized SolEH/Viber review proceeds CMU HCII → MIT IDSS/SES → Warner Teaching and Curriculum (**planning only**) → RIT CIS → Rochester CS. This is a preparation/review/synchronization cycle, **no submissions, payments, recommender dispatch or certifications**. Rochester Statistics stays paused. Historical portfolio rows below are not fresh portal evidence. [CMU current checkpoint](./programs/cmu-hcii.md) records compiled review v2 and unresolved authenticated-portal/independent-review gates; [common dossier](./COMMON_DOSSIER.md) now records current academic and quantum-capstone precedence. Do not transfer prior NYU submission language or old deadline/account blockers to another program.
 
