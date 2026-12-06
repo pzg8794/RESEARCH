@@ -1,6 +1,8 @@
 # Fall 2027 US PhD Application Dashboard
 
-**Current review:** [2026-12-05 — Independent five-program review (v5).](2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md) Seven revised statements and five Format B CVs; no change to any application's submission or portal state.
+**Current applicant review set:** [Final five-program revision (v6)](2026-12-05-FINAL-V6-REVIEW.md). Seven statements, five Format B CVs. Document preparation only; no portal status changes.
+
+**Prior review:** [2026-12-05 — Independent five-program review (v5).](2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md) Seven revised statements and five Format B CVs; no change to any application's submission or portal state.
 
 Updated: 2026-12-05 resumed substantive v4 collaboration; historical v3/earlier entries retain their original verification scope.
 

@@ -1,5 +1,7 @@
 # University of Rochester Computer Science PhD
 
+**December 5, final v6 review:** An attributed course reflection on representation grounds a separate research question; it does not replace or clear the held writing sample. [Final review record](../2026-12-05-FINAL-V6-REVIEW.md). This is a preparation milestone, not a new portal verification.
+
 **December 5, independent v5 review:** A validation example motivates testing observation choices under limited historical coverage. [Portfolio review record](../2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md). New private review materials; live status below has not been reverified in this pass.
 
 ## Current December 5 collaborative v4 checkpoint

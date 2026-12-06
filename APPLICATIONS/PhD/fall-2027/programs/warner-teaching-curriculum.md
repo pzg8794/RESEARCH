@@ -1,5 +1,7 @@
 # Warner — Teaching and Curriculum PhD
 
+**December 5, final v6 review:** The debugging lesson Piter designed asks for revised code and a bug explanation, two different kinds of evidence of reasoning. Planning only. [Final review record](../2026-12-05-FINAL-V6-REVIEW.md). This is a preparation milestone, not a new portal verification.
+
 **December 5, independent v5 review:** Planning only: a placement-grounded question about how teachers interpret student reasoning. [Portfolio review record](../2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md). New private review materials; live status below has not been reverified in this pass.
 
 ## Current December 5 collaborative v4 planning checkpoint
