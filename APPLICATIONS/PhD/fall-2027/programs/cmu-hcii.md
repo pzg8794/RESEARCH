@@ -1,5 +1,7 @@
 # Carnegie Mellon Human-Computer Interaction PhD
 
+**December 5, independent v5 review:** Accessibility judgments when an assistant lacks context; distinguishes requesting evidence from acting on it. [Portfolio review record](../2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md). New private review materials; live status below has not been reverified in this pass.
+
 ## Current December 5 collaborative v4 checkpoint
 
 The owner explicitly reopened substantive development after the historical v3 closure below. Current candidate: **670 words / two pages**, with two actual-text Viber review passes and supported corrections incorporated. [Editable reconciled v4](https://www.overleaf.com/project/6b14878c008295e5998aabc5); [restricted source/PDF/comparison package](https://drive.google.com/file/d/1T1AD7Q7YDZZ96zGWLQG1Sg2xBSZbcL-k/view). Format B CV unchanged; v3/enhanced/earlier v4 preserved. [Portfolio revision receipt](../2026-12-05-V4-COLLABORATIVE-REVISION-CHECKPOINT.md).

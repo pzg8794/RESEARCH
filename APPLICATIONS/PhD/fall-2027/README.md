@@ -1,5 +1,7 @@
 # Fall 2027 US PhD Application Dashboard
 
+**Current review:** [2026-12-05 — Independent five-program review (v5).](2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md) Seven revised statements and five Format B CVs; no change to any application's submission or portal state.
+
 Updated: 2026-12-05 resumed substantive v4 collaboration; historical v3/earlier entries retain their original verification scope.
 
 **Latest checkpoint:** [seven substantively improved v4 statements](./2026-12-05-V4-COLLABORATIVE-REVISION-CHECKPOINT.md) across all five programs, developed through two actual-text Viber review passes and supported corrections. Research contributions, distinctive preparation, proposed methods and program fit strengthened; historical P159 replay status corrected without mixing completed studies. Five Format B CVs unchanged; all original/enhanced/previous-round sources preserved. Current PDFs compile and every page was visually inspected; private Drive checksum/parent/owner-only readbacks and all114 final Overleaf source entries match. **For Piter's document/planning review, not maximum-competitiveness certification or submission readiness.** Current portal/letters/fee/test state remains separate. Warner planning only; Statistics paused.

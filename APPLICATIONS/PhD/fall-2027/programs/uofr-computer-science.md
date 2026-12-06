@@ -1,5 +1,7 @@
 # University of Rochester Computer Science PhD
 
+**December 5, independent v5 review:** A validation example motivates testing observation choices under limited historical coverage. [Portfolio review record](../2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md). New private review materials; live status below has not been reverified in this pass.
+
 ## Current December 5 collaborative v4 checkpoint
 
 Current candidate **656 words / two pages**; two actual-text Viber passes and supported corrections incorporated. [Editable reconciled v4](https://www.overleaf.com/project/6b1487d31e51535178de6bcd); [restricted source/PDF/comparison package](https://drive.google.com/file/d/1mNNo8-_Vb6DZmDEa1QzCHkqehALhul1A/view). CV unchanged; all earlier sources preserved. [Portfolio revision receipt](../2026-12-05-V4-COLLABORATIVE-REVISION-CHECKPOINT.md).

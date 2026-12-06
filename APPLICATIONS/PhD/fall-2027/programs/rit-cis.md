@@ -1,5 +1,7 @@
 # RIT Computing and Information Sciences PhD
 
+**December 5, independent v5 review:** A controlled comparison asks when the cost of an updated link report is justified. [Portfolio review record](../2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md). New private review materials; live status below has not been reverified in this pass.
+
 ## Current December 5 collaborative v4 checkpoint
 
 Current candidate **528 words / two pages**; two actual-text Viber passes and supported corrections incorporated. [Editable reconciled v4](https://www.overleaf.com/project/6b1487cc8395b9cba6c40265); [restricted source/PDF/comparison package](https://drive.google.com/file/d/1AGb_jLGCKKhHqZ-SnaUZ_qsOo16EYWp6/view). CV unchanged; v3/enhanced/earlier v4 retained. [Portfolio revision receipt](../2026-12-05-V4-COLLABORATIVE-REVISION-CHECKPOINT.md).

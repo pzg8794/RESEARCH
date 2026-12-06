@@ -1,5 +1,7 @@
 # Warner — Teaching and Curriculum PhD
 
+**December 5, independent v5 review:** Planning only: a placement-grounded question about how teachers interpret student reasoning. [Portfolio review record](../2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md). New private review materials; live status below has not been reverified in this pass.
+
 ## Current December 5 collaborative v4 planning checkpoint
 
 **PLANNING ONLY; not activated.** Current candidate **706 words / three double-spaced pages**; teacher-learning case design and an established teaching example substantively strengthened through two actual-text Viber passes. [Editable reconciled v4](https://www.overleaf.com/project/6b1487c5d56ae13ef9aa1334); [restricted source/PDF/comparison package](https://drive.google.com/file/d/1zwIbrNVt5XpSTMTPjLlYUbPIR4ybBrNV/view). Format B unchanged; historical versions retained. [Portfolio revision receipt](../2026-12-05-V4-COLLABORATIVE-REVISION-CHECKPOINT.md).

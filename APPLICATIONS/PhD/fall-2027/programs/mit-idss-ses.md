@@ -1,5 +1,7 @@
 # MIT — Social and Engineering Systems PhD (IDSS)
 
+**December 5, independent v5 review:** Three prompt-specific essays distinguish prior prediction work from proposed constrained follow-up allocation. [Portfolio review record](../2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md). New private review materials; live status below has not been reverified in this pass.
+
 ## Current December 5 collaborative v4 checkpoint
 
 Owner-directed substantive development supersedes the historical v3 package state below. Current Background **242/300**, Research **448/500**, Purpose **237/300**, each one page. Two actual-text Viber passes; supported corrections incorporated. [Editable reconciled v4](https://www.overleaf.com/project/6b1487941e51535178de5682); [restricted source/PDF/comparison package](https://drive.google.com/file/d/1Vp0jf8oDnGecFqLqP7vfwJ48DehMqvH3/view). CV unchanged; all earlier versions preserved. [Portfolio revision receipt](../2026-12-05-V4-COLLABORATIVE-REVISION-CHECKPOINT.md).
