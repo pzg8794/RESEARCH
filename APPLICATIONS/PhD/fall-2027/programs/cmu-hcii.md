@@ -1,5 +1,7 @@
 # Carnegie Mellon Human-Computer Interaction PhD
 
+**December 7:** [Read-only research exhibit](../2026-12-07-QUANTUM-EXHIBIT.md) linked in the versioned Format B CV. The statement and admissions portal are unchanged.
+
 **December 5, final v6 review:** The interface leaves a paired comparison unavailable when one result is missing, rather than displaying a misleading zero. [Final review record](../2026-12-05-FINAL-V6-REVIEW.md). This is a preparation milestone, not a new portal verification.
 
 **December 5, independent v5 review:** Accessibility judgments when an assistant lacks context; distinguishes requesting evidence from acting on it. [Portfolio review record](../2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md). New private review materials; live status below has not been reverified in this pass.

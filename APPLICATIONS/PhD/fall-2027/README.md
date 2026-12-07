@@ -1,5 +1,7 @@
 # Fall 2027 US PhD Application Dashboard
 
+**December 7 portfolio update:** [Quantum Experiments exhibit and CV link record](2026-12-07-QUANTUM-EXHIBIT.md). A signed-out-tested public exhibit is now included in four versioned CVs. No live application changed.
+
 **Current applicant review set:** [Final five-program revision (v6)](2026-12-05-FINAL-V6-REVIEW.md). Seven statements, five Format B CVs. Document preparation only; no portal status changes.
 
 **Prior review:** [2026-12-05 — Independent five-program review (v5).](2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md) Seven revised statements and five Format B CVs; no change to any application's submission or portal state.

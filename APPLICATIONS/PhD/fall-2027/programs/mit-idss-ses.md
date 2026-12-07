@@ -1,5 +1,7 @@
 # MIT — Social and Engineering Systems PhD (IDSS)
 
+**December 7:** [Read-only research exhibit](../2026-12-07-QUANTUM-EXHIBIT.md) linked in the versioned Format B CV. The statement and admissions portal are unchanged.
+
 **December 5, final v6 review:** Research Interests now separates prior clinical-testing allocation scenarios from observed patient outcomes; Background and Purpose are unchanged. [Final review record](../2026-12-05-FINAL-V6-REVIEW.md). This is a preparation milestone, not a new portal verification.
 
 **December 5, independent v5 review:** Three prompt-specific essays distinguish prior prediction work from proposed constrained follow-up allocation. [Portfolio review record](../2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md). New private review materials; live status below has not been reverified in this pass.
