@@ -1,5 +1,7 @@
 # Carnegie Mellon Human-Computer Interaction PhD
 
+**December 7, recommendations:** Three distinct recommendation requests verified in the portal; no letters marked submitted. The recommendation-count error cleared. Review still lists the required video, program-waiver evidence, and separate applicant certification. The application remains unsubmitted and unpaid.
+
 **December 7, live draft:** Authenticated existing Fall 2027 HCI PhD application remains In Progress. Saved and reopened the current CV and SOP, statement text, public portfolio URL, and three institution/transcript records. Review went from seven required errors to three: recommendations, the required applicant-recorded video, and support for the selected program waiver. No recommender requests, certification, fee payment, or submission occurred. Existing faculty and fellowship responses need applicant review. Private implementation evidence is in the established application workspace, not Git.
 
 **December 7:** The [latest GitHub Pages evidence link](../2026-12-07-GITHUB-EXHIBIT-LINK.md) is in the `v6-github-exhibit` Format B CV. The statement and admissions portal are unchanged.
