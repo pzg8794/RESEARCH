@@ -1,5 +1,9 @@
 # Portal Fields — UW Information Science
 
+## December 8 dedicated transcript and research supplement — latest
+
+The dedicated undergraduate-transcript uploader now separately lists the document received on December 8, after the earlier school-form consolidated supplement. The checklist still says Awaiting and allows 2-3 hours; no claim of cleared checklist or late-material acceptance. A two-page Quantum and AI research supplement and exhibit link were sent to the existing iSchool admissions contact, with SENT and attachment readback. The status page exposes no suitable research-update category, so none was misused. Incorporation is pending admissions confirmation. [Portfolio placement record](../../2026-12-08-RESEARCH-SUPPLEMENT-COVERAGE.md).
+
 ## December 8 recommendation dispatch — latest
 
 Owner-authorized invitations sent once each to Desell, Krutz and Borys. UW Status explicitly shows “Sent to recommender on 12/08/2026” for all three. Each saved record was reopened and its institutional recipient and access waiver verified. The final list has exactly three records; letters remain Awaiting / Submitted: No. UW has no separate invitation-signature field; no overall applicant certification was entered. No new application submission or payment. The Farmingdale transcript checklist remains Awaiting despite the preceding saved consolidated supplement; late-material acceptance remains unconfirmed.
