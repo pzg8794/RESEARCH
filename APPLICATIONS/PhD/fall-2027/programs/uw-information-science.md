@@ -1,5 +1,7 @@
 # University of Washington Information Science PhD
 
+**December 8 current live checkpoint:** Existing submitted application verified; missing undergraduate school added/reopened and consolidated transcript supplement saved. Three letters remain Awaiting; the live recommender list is empty. Late-material consideration requested after the iSchool cutoff; no acceptance/extension is inferred. Some school-update controls do not persist and were reported to admissions. [Exact verification boundaries](../applications/uw-information-science/PORTAL-FIELDS.md). No new application, payment, certification or recommendation dispatch.
+
 Checked: 2026-09-09
 
 Portfolio role: high-fit reach

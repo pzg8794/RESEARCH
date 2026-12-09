@@ -1,5 +1,9 @@
 # Portal Fields — UW Information Science
 
+## December 8 verified correction — current
+
+The existing submitted Autumn 2027 application was authenticated. The missing undergraduate institution was added and reopened, and a consolidated transcript supplement was saved and listed on reopening. The update form does not retain its GPA, city/state or extra day-level degree-date controls after two save/reopen checks; no claim is made those fields are complete. An admissions reply reports the correction and technical issue and requests late-material consideration; no extension has been granted. The live recommendations page contains zero recommender records. Adding records immediately sends invitations, so dispatch remains pending specific owner authorization. Existing fee waiver/submission state preserved; no new application, certification or payment.
+
 Status: **DRAFT CREATED; LIVE PORTAL INSPECTED; ACCESS RECOVERY REQUESTED AFTER SESSION EXPIRY; NOT SUBMITTED**
 
 Live verification: 2026-09-09 (America/New_York), in Piter's existing g.rit.edu Chrome profile.

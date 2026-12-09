@@ -1,5 +1,7 @@
 # Fall 2027 US PhD Application Dashboard
 
+**December 8 live administrative checkpoint:** CMU video is received and participant-program waiver evidence saved; the portal says the waiver will apply upon submission, with only applicant signature remaining on Review. UW's existing submitted application now includes the missing undergraduate school and a verified transcript supplement; three letters remain missing, no recommenders are registered, and late-material consideration has been requested. Some school-update controls do not persist; admissions was notified. NYU's fee waiver was approved/processed per its December 8 email. No application submission, certification or payment in this pass. See [CMU](programs/cmu-hcii.md) and [UW](applications/uw-information-science/PORTAL-FIELDS.md) for verification boundaries; historical entries below retain their original scope.
+
 **December 7 portfolio update:** [Current GitHub Pages exhibit and CV link record](2026-12-07-GITHUB-EXHIBIT-LINK.md). Use the four CVs labeled `v6-github-exhibit`; the [earlier standalone exhibit record](2026-12-07-QUANTUM-EXHIBIT.md) is retained for history.
 
 **Current applicant review set:** [Final five-program revision (v6)](2026-12-05-FINAL-V6-REVIEW.md). Seven statements, five Format B CVs. Document preparation only; no portal status changes.
