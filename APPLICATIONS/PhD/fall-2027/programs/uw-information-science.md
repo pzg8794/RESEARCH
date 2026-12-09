@@ -1,12 +1,12 @@
 # University of Washington Information Science PhD
 
-**December 8 current live checkpoint:** Existing submitted application verified; missing undergraduate school added/reopened and consolidated transcript supplement saved. Three letters remain Awaiting; the live recommender list is empty. Late-material consideration requested after the iSchool cutoff; no acceptance/extension is inferred. Some school-update controls do not persist and were reported to admissions. [Exact verification boundaries](../applications/uw-information-science/PORTAL-FIELDS.md). No new application, payment, certification or recommendation dispatch.
+**December 8 current live checkpoint:** Existing submitted application verified; missing undergraduate school added/reopened and consolidated transcript supplement saved. Owner-authorized requests to Desell, Krutz and Borys now all show Sent on December 8; waived access and institutional recipients reopened/verified. Letters remain Awaiting. Farmingdale transcript checklist has not yet changed to Received. Late-material consideration requested after the iSchool cutoff; no acceptance/extension is inferred. Some school-update controls do not persist and were reported to admissions. [Exact verification boundaries](../applications/uw-information-science/PORTAL-FIELDS.md). No new application, payment or overall applicant certification.
 
-Checked: 2026-09-09
+Historical baseline checked: 2026-09-09
 
 Portfolio role: high-fit reach
 
-Application status: open; account activation started, not submitted
+Historical baseline status: open; account activation started, not submitted. Current live state is in the December 8 checkpoint above.
 
 ## Official record
 

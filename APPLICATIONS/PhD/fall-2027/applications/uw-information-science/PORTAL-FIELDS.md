@@ -1,10 +1,14 @@
 # Portal Fields — UW Information Science
 
-## December 8 verified correction — current
+## December 8 recommendation dispatch — latest
+
+Owner-authorized invitations sent once each to Desell, Krutz and Borys. UW Status explicitly shows “Sent to recommender on 12/08/2026” for all three. Each saved record was reopened and its institutional recipient and access waiver verified. The final list has exactly three records; letters remain Awaiting / Submitted: No. UW has no separate invitation-signature field; no overall applicant certification was entered. No new application submission or payment. The Farmingdale transcript checklist remains Awaiting despite the preceding saved consolidated supplement; late-material acceptance remains unconfirmed.
+
+## December 8 verified correction — earlier checkpoint
 
 The existing submitted Autumn 2027 application was authenticated. The missing undergraduate institution was added and reopened, and a consolidated transcript supplement was saved and listed on reopening. The update form does not retain its GPA, city/state or extra day-level degree-date controls after two save/reopen checks; no claim is made those fields are complete. An admissions reply reports the correction and technical issue and requests late-material consideration; no extension has been granted. The live recommendations page contains zero recommender records. Adding records immediately sends invitations, so dispatch remains pending specific owner authorization. Existing fee waiver/submission state preserved; no new application, certification or payment.
 
-Status: **DRAFT CREATED; LIVE PORTAL INSPECTED; ACCESS RECOVERY REQUESTED AFTER SESSION EXPIRY; NOT SUBMITTED**
+Historical September 9 status: **DRAFT CREATED; LIVE PORTAL INSPECTED; ACCESS RECOVERY REQUESTED AFTER SESSION EXPIRY; NOT SUBMITTED**. Superseded by the dated December submission and update receipts.
 
 Live verification: 2026-09-09 (America/New_York), in Piter's existing g.rit.edu Chrome profile.
 
