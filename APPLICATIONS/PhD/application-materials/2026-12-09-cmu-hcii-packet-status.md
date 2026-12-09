@@ -1,5 +1,7 @@
 # CMU HCII Fall 2027 — December 9 materials checkpoint
 
+**Later the same morning:** [Submission confirmed](../fall-2027/programs/cmu-hcii.md) by the portal and SCS receipt email. Waiver posting was pending at the initial check. Evidence of the earlier unsubmitted state below is historical. No fee paid.
+
 Owner-approved final supplement set for the existing unsubmitted CMU HCII draft:
 
 | Saved attachment | Source and classification | Portal verification |

@@ -1,5 +1,7 @@
 # Fall 2027 US PhD Application Dashboard
 
+**December 9 CMU submission:** [Confirmed filed](programs/cmu-hcii.md) on December 9 by the SCS portal and the admissions receipt email. The portal still showed **Awaiting Payment** on the initial post-submission check; the participant-program waiver had not yet posted. No payment was made. Do not resubmit.
+
 **December 9 CMU materials:** [Saved and verified](programs/cmu-hcii.md) the ASL project poster, ISTE780 fairness report, and capstone poster in the existing draft. BIO614 and the Quantum & AI report remain in the private portfolio; the public exhibit link is unchanged. CMU remains unsubmitted.
 
 **December 8 additional CMU evidence:** The [CMU draft](programs/cmu-hcii.md) now has three saved and verified supplements: the BIO614 bioinformatics paper, capstone poster, and Quantum & AI technical report. Submission remains paused. [MIT SES](programs/mit-idss-ses.md) is the next applicant review; no edits to the other portals.
