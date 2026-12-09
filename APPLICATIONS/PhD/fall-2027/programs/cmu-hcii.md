@@ -1,5 +1,7 @@
 # Carnegie Mellon Human-Computer Interaction PhD
 
+**December 8 owner-directed statement revision:** [Research-centered candidate](../2026-12-08-CMU-RESEARCH-CENTERED-OWNER-REVIEW.md), 752 words, prepared for Piter's review around actual Quantum and AI work and framework. The alternative-text introduction and novice-programming centerpiece are removed from this candidate. Portal statement remains unchanged pending owner review; earlier v5/v6 review endorsements do not override this new direction.
+
 **December 8 live update:** Final applicant-recorded video received. Participant-program waiver evidence saved, reopened and preview-verified; the portal says the waiver will apply upon submission. Review now lists only the applicant signature. Post-submission fee processing is not yet verified; no payment, certification or application submission occurred. Private receipt retained in the established CMU workspace.
 
 **December 7, recommendations:** Three distinct recommendation requests verified in the portal; no letters marked submitted. The recommendation-count error cleared. Review still lists the required video, program-waiver evidence, and separate applicant certification. The application remains unsubmitted and unpaid.
