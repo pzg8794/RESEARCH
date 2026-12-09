@@ -1,5 +1,7 @@
 # Carnegie Mellon Human-Computer Interaction PhD
 
+**December 8 supplemental evidence:** Added the authored RIT capstone research poster as a course research artifact, not a publication or conference acceptance. The one-page portrait reading copy matches the original artwork, excludes private-source hyperlinks, and was saved, reopened and visually checked in Application Materials. Its restricted Drive copy matched the local checksum. The existing research supplement, statement, CV and portfolio link remain in place. Submission remains paused.
+
 **December 8 live statement update:** Piter approved [research-centered v8](../2026-12-08-CMU-RESEARCH-CENTERED-OWNER-REVIEW.md). Both the text field (785 words) and the two-page PDF were replaced in Application Materials, saved, reopened, and matched to the approved version. The CV and research supplement were left in place. The application was not signed, paid, or submitted in this pass.
 
 **December 8 live update:** Final applicant-recorded video received. Participant-program waiver evidence saved, reopened and preview-verified; the portal says the waiver will apply upon submission. Review now lists only the applicant signature. Post-submission fee processing is not yet verified; no payment, certification or application submission occurred. Private receipt retained in the established CMU workspace.

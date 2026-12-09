@@ -1,5 +1,7 @@
 # MIT — Social and Engineering Systems PhD (IDSS)
 
+**December 8 — next applicant review:** The existing Research Interests draft remains unchanged. Its capstone sentence puts the 13 route-balance results inside the 18 reward-gain settings; the verified counts use the same 20-setting denominator separately. Correct that wording before approval. Keep referral allocation framed as proposed, not a clinical intervention. The official OGE page directs applicants to links for supplementary materials; the SES FAQ describes an optional work-sample slot. Use the exhibit link already in the CV unless the current authenticated SES form expressly offers a dedicated sample slot. No portal edits.
+
 **December 7:** The [latest GitHub Pages evidence link](../2026-12-07-GITHUB-EXHIBIT-LINK.md) is in the `v6-github-exhibit` Format B CV. The statement and admissions portal are unchanged.
 
 **December 5, final v6 review:** Research Interests now separates prior clinical-testing allocation scenarios from observed patient outcomes; Background and Purpose are unchanged. [Final review record](../2026-12-05-FINAL-V6-REVIEW.md). This is a preparation milestone, not a new portal verification.
