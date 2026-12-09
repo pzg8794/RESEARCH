@@ -1,5 +1,7 @@
 # MIT — Social and Engineering Systems PhD (IDSS)
 
+**December 9 — Research Interests v9, writing closed:** Final review text preserved privately (474 words); local and restricted Drive checksums match. The [paired capstone data](https://github.com/pzg8794/DSCI602-Capstone_Report/blob/955a64de9a71a2582a6fc5098429528bf3dfa3ad/results/routing-balance-contrasts.csv) resolve the earlier overlap question: all 13 less-even settings were among the 18 with higher reward (20 matched settings). Restored the limit on observational policy comparisons. Earlier versions preserved; exhibit remains in the Format B CV. No portal edit or submission.
+
 **December 9 — Research Interests v8 for applicant review:** Preserved the clinic opening and the separate capstone denominators. Elevated the experiment pipelines and Quantum & AI evidence dashboard, then connected observed routing choices to decision-dependent evidence in proposed referral scheduling. No clinical results or partnership claimed. The earlier review copies are preserved. Text only; no portal edit or submission.
 
 **December 9 — Research Interests v7 text for applicant review:** The capstone comparison now reports reward per frame (18 of 20 matched settings) and less-even route selection (13 of the same 20 settings) separately, without implying that one set is a subset of the other. All other statement text is unchanged. The v6 package and CV are preserved; no portal edits or submission.
