@@ -4,6 +4,8 @@ This is the canonical, version-controlled index of all research and application 
 
 The companion planning document lives in Google Drive. This file tracks public-safe artifact references, GitHub paths, categories, and status.
 
+For application writing samples, start with the [Overleaf paper and journal index](APPLICATIONS/PhD/OVERLEAF_PAPER_INDEX.md) for project IDs and staged PDFs, then use the [local and Drive source map](APPLICATIONS/PhD/LOCAL_SOURCE_MAP.md) for course folders. Confirm sharing, authorship, findings and exact artifact version before attaching; use the [Fall 2027 dashboard](APPLICATIONS/PhD/fall-2027/README.md) for actual placements.
+
 ---
 
 ## Entry Template

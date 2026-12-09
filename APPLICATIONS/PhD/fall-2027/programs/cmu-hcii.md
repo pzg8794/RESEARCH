@@ -1,5 +1,7 @@
 # Carnegie Mellon Human-Computer Interaction PhD
 
+**December 8 cross-disciplinary evidence:** Added the 12-page, sole-authored BIO614 RNA secondary-structure prediction and visualization paper as an unpublished RIT coursework report. Matched Git, local and Drive source bytes; saved and verified all 12 pages against the portal copy. CMU now has three supplemental items: the BIO614 paper, RIT capstone poster, and Quantum & AI technical supplement. IDAI700 remains on citation hold; ISTE780 needs fairness-claim review before reuse. Statement and application status unchanged, not submitted.
+
 **December 8 supplemental evidence:** Added the authored RIT capstone research poster as a course research artifact, not a publication or conference acceptance. The one-page portrait reading copy matches the original artwork, excludes private-source hyperlinks, and was saved, reopened and visually checked in Application Materials. Its restricted Drive copy matched the local checksum. The existing research supplement, statement, CV and portfolio link remain in place. Submission remains paused.
 
 **December 8 live statement update:** Piter approved [research-centered v8](../2026-12-08-CMU-RESEARCH-CENTERED-OWNER-REVIEW.md). Both the text field (785 words) and the two-page PDF were replaced in Application Materials, saved, reopened, and matched to the approved version. The CV and research supplement were left in place. The application was not signed, paid, or submitted in this pass.
