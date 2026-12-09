@@ -1,5 +1,9 @@
 # MIT — Social and Engineering Systems PhD (IDSS)
 
+**December 9 — Approved Background saved; live Review checked:** Saved only Background, reopened Statement of Objectives, and verified all four paragraphs against the approved 289/300-word text. Purpose (256/300) and Research Interests v9 (474/500) matched their saved versions and were unchanged. Approved Background is preserved locally in the private workspace; no essay text was committed. Application remains unsubmitted; nothing paid or certified, and no recommendation requests sent.
+
+Live Review flags four items: transcript copies for all schools (RIT, University of Rochester, and Farmingdale State College slots checked and empty); CV required; TPP supplemental response required under the current selection (500 words maximum, addressed to a decision-maker); and at least three recommenders (none listed). The Fee page states $90 or an approved waiver is required to complete the application. MIT Graduate Admissions' general waiver window has closed for IDSS; the portal lists **December 10, 2026** for the departmental waiver request. No waiver approval was observed. Review left open; no other fields changed.
+
 **December 9 — Approved Purpose saved in the live draft:** Saved only Purpose under Statement of Objectives – IDSS. Reopened the section and verified an exact match to the approved text, all three paragraphs, and the live 256/300-word count. Research Interests v9 and all other essay fields are unchanged. Background remains pending applicant review. Approved Purpose preserved in the private local workspace; no private prose committed. Nothing submitted or paid.
 
 **December 9 — Research Interests v9 saved in the live draft:** Saved only the Research Interests field under Statement of Objectives – IDSS. Reopened and fully reloaded the section; all five paragraphs match the approved local v9, and the live counter confirms 474/500 words. Purpose and the other essay fields are unchanged. No submission or payment. The identical approved text remains in its restricted Drive copy.
@@ -38,5 +42,5 @@ Counts: Background **214/300**, Research Interests **405/500**, Purpose **199/30
 - Historical SES draft/TPP selection retained. Exact conditional TPP prompt/limit not recovered; do not substitute standalone TPP requirements or create another application.
 - OGE applicant-authorship affirmation matters even without a separate located SES AI policy. Final expression/certification belongs to Piter.
 
-## Remaining status
+## December 5 remaining status (historical)
 **Ready for Piter's document review, not submission-ready.** Piter selects/refines a concrete societal/institutional allocation problem. Live SES draft/fields/uploads/letters/fee/waiver remain unverified this cycle; no current authenticated application tab found. Independent review and correction receipt is in the private handoff, not a claim of portal completeness. Warner planning only; Statistics paused.
