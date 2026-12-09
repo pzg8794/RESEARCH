@@ -146,7 +146,7 @@ These are in the root of the Portafolio Drive folder: `https://drive.google.com/
 | `Copy of Portfolio Content` | Google Doc | Jun 6, 2019 | Portfolio text backup |
 | `My Persona` | Google Doc | Mar 3, 2019 | Personal brand/persona document |
 | `Cover Letter` | Google Doc | May 8, 2019 | Template/base cover letter |
-| `PosterFinalVersion.pdf` | PDF | May 28, 2019 | 5.2 MB — research/conference poster |
+| `PosterFinalVersion.pdf` | PDF | Spring 2015 project; May 28, 2019 archive entry | *Integration of Kinect and Leap Motion for Applications in ASL Recognition* — RIT M.S. Computer Science project poster, not a verified conference publication. [CMU packet record](../APPLICATIONS/PhD/application-materials/2026-12-09-cmu-hcii-packet-status.md). |
 | `Services Offered Ad` | Google Doc | May 9, 2021 | Freelance/consulting services ad |
 | `Work References` | Google Sheets | Apr 30, 2024 | Professional references list |
 

@@ -1,5 +1,7 @@
 # Fall 2027 US PhD Application Dashboard
 
+**December 9 CMU materials:** [Saved and verified](programs/cmu-hcii.md) the ASL project poster, ISTE780 fairness report, and capstone poster in the existing draft. BIO614 and the Quantum & AI report remain in the private portfolio; the public exhibit link is unchanged. CMU remains unsubmitted.
+
 **December 8 additional CMU evidence:** The [CMU draft](programs/cmu-hcii.md) now has three saved and verified supplements: the BIO614 bioinformatics paper, capstone poster, and Quantum & AI technical report. Submission remains paused. [MIT SES](programs/mit-idss-ses.md) is the next applicant review; no edits to the other portals.
 
 **December 8 research supplement:** [Verified placement matrix](2026-12-08-RESEARCH-SUPPLEMENT-COVERAGE.md). Two-page report saved and previewed in CMU; sent to NYU/UW admissions for possible incorporation, not yet accepted; all seven private program/planning packages synchronized with checksum/owner-only readback. MIT SES/RIT/Rochester portal copies remain pending authenticated access. Current CVs include the personal website except UW's older submitted CV. UW now has a dedicated undergraduate-transcript upload receipt; checklist processing remains Awaiting.
