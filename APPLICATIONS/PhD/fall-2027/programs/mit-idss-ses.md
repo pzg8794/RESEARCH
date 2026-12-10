@@ -1,5 +1,7 @@
 # MIT — Social and Engineering Systems PhD (IDSS)
 
+**December 10 — Departmental fee-waiver request filed; receipt verified:** Submitted only the separate, applicant-approved IDSS waiver request. The portal acknowledged receipt and said IDSS would notify the applicant after review. **Waiver decision pending.** No fee paid, recommendations sent, or graduate application submitted. Private budget and receipt details are retained outside Git.
+
 **December 9 — Departmental waiver draft partially filled:** Retained the applicant's existing household selection and already-checked waiver attestation. Entered the supported hardship explanation and support-share estimate. Nine required monthly budget estimates remain unfilled pending applicant confirmation. Draft held open; waiver not filed, no receipt or approval. Private prose and finances remain outside Git. No payment, invitations, or application submission.
 
 **December 9 — IDSS confirmed the departmental waiver route is open for this applicant:** Verified the direct reply to the closed-OGE-window inquiry. IDSS instructed the applicant to file the separate waiver request through the application by December 10 and aims to release decisions December 11 if possible. Reopened the form; the required household self-report and applicant attestation are outstanding. Request not filed; no receipt or approval. No private financial details committed, no payment, invitations, or application submission.
