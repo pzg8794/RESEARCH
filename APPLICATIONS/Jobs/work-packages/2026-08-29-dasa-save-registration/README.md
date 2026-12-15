@@ -8,6 +8,9 @@
 - Located a September report of 12/12 placement GCN tutorials completed. Asked Warner whether the completion records can satisfy DASA or SAVE before repeating training. No equivalency assumed.
 - Private follow-up scheduled December 17, 2:00–2:30 PM Eastern, after current deadlines and rest. Exact provider deadlines await enrollment; the current provider says four weeks from receipt of access, replacing the historical 30-day shorthand below.
 - Evidence, correspondence links, calendar readback and next steps retained in the existing private teaching-placement records. No new course completion or certification claimed.
+- Provider replied December 15 that the registration form is still required; email alone did not enroll the applicant. Provider explicitly confirmed Purchase Order and the comment “I am a current Warner School Student.” Prepared form updated accordingly; identity/CAPTCHA handoff remains.
+- District HR's original September completion acknowledgment was forwarded to Warner for an equivalency decision; Sent-folder readback verified. This was written confirmation, not the still-unlocated consolidated GCN certificate PDF. No DASA/SAVE acceptance claimed.
+- Search coverage is partial: local Downloads PDF text and school-domain correspondence checked; additional Drive-account discovery remains incomplete. Do not claim that every Drive was searched or the certificate does not exist.
 
 ## Historical August checkpoint (preserved)
 
