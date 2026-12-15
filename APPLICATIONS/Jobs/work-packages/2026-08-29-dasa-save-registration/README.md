@@ -1,5 +1,16 @@
 # DASA and SAVE Registration — Secure Handoff
 
+## December 15 continuation — current
+
+- Warner confirmed sponsorship of both courses; Child Abuse Prevention proof acknowledged.
+- Earlier BOCES registrations were cancelled. A new sponsored-enrollment request was sent to the provider, copying Warner's responsible staff; sent-folder readback verified. Enrollment and login access are not yet confirmed.
+- Current form is prepared with Purchase Order, not “SSS Center Use.” Identity/CAPTCHA fields remain secure handoffs; no personal payment.
+- Located a September report of 12/12 placement GCN tutorials completed. Asked Warner whether the completion records can satisfy DASA or SAVE before repeating training. No equivalency assumed.
+- Private follow-up scheduled December 17, 2:00–2:30 PM Eastern, after current deadlines and rest. Exact provider deadlines await enrollment; the current provider says four weeks from receipt of access, replacing the historical 30-day shorthand below.
+- Evidence, correspondence links, calendar readback and next steps retained in the existing private teaching-placement records. No new course completion or certification claimed.
+
+## Historical August checkpoint (preserved)
+
 ## Verified status
 
 - **Courses:** DASA and SAVE
