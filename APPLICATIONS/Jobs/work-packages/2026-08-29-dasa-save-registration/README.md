@@ -1,6 +1,14 @@
 # DASA and SAVE Registration — Secure Handoff
 
-## December 15 continuation — current
+## December 15, 12:29 PM — registration form submitted and acknowledged
+
+- Piter completed the secure identity/verification steps and submitted the existing two-course form. The last pre-submission view had **DASA and SAVE selected**, with the provider-approved **Purchase Order** payment route and Warner sponsorship comment.
+- SchoolStream displayed successful submission, and the provider emailed a matching registration acknowledgment at **12:29 PM Eastern**. Exact receipt identifiers and source links are preserved in the existing private teaching-placement records.
+- **Current state: submitted; provider processing/enrollment pending.** The acknowledgment states that payment processing and enrollment are manual, may take several business days, and that login information follows enrollment. It does not itemize individual courses; both-course scope is supported by the verified prepared form, not an invented itemized receipt.
+- No personal credit-card payment, completed enrollment, login credentials, workshop completion or NYSED certification is claimed. Await the provider's Warner-sponsored processing and course-access email; do not submit another registration.
+- Private checkpoint and separate receipt record maintained in the established local/Drive destination. Historical preparation states below are superseded, not deleted.
+
+## Earlier December 15 preparation — historical
 
 - Warner confirmed sponsorship of both courses; Child Abuse Prevention proof acknowledged.
 - Earlier BOCES registrations were cancelled. A new sponsored-enrollment request was sent to the provider, copying Warner's responsible staff; sent-folder readback verified. Enrollment and login access are not yet confirmed.
