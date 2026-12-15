@@ -1,5 +1,7 @@
 # Fall 2027 US PhD Application Dashboard
 
+**December 15 — [Warner submitted](programs/warner-teaching-curriculum.md), verified by the status portal and official confirmation email.** No payment. Admissions’ approved waiver awaits manual posting; post-submission notice sent and verified as instructed. Four transcript entries Received; three recommendations Awaiting. Electronic submission is confirmed, not yet a complete admissions file. Historical draft entries below are preserved.
+
 **December 10 — [Warner Teaching and Curriculum PhD](programs/warner-teaching-curriculum.md) live draft in progress.** Fall 2027 Warner draft, Warner v6 statement and Format B CV verified. Dedicated $70 waiver request filed and acknowledged; Warner applies it manually after later final submission. Account email unchanged. No final submission, invitations, or payment. December 15 deadline and $0 out-of-pocket limit remain.
 
 **December 9 CMU submission:** [Confirmed filed](programs/cmu-hcii.md) on December 9 by the SCS portal and the admissions receipt email. The portal still showed **Awaiting Payment** on the initial post-submission check; the participant-program waiver had not yet posted. No payment was made. Do not resubmit.
