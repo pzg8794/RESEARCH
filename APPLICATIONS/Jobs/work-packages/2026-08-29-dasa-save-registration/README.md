@@ -7,6 +7,7 @@
 - **Current state: submitted; provider processing/enrollment pending.** The acknowledgment states that payment processing and enrollment are manual, may take several business days, and that login information follows enrollment. It does not itemize individual courses; both-course scope is supported by the verified prepared form, not an invented itemized receipt.
 - No personal credit-card payment, completed enrollment, login credentials, workshop completion or NYSED certification is claimed. Await the provider's Warner-sponsored processing and course-access email; do not submit another registration.
 - Private checkpoint and separate receipt record maintained in the established local/Drive destination. Historical preparation states below are superseded, not deleted.
+- At the applicant's request, forwarded the original receipt to Warner's responsible staff at 12:37 PM and asked them to confirm institutional purchase-order/payment processing. Sent-message readback verified. Confirmation, enrollment and access remain pending; no personal payment made.
 
 ## Earlier December 15 preparation — historical
 
