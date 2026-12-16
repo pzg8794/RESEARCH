@@ -1,6 +1,10 @@
 # DASA and SAVE Registration — Secure Handoff
 
-## December 15, 12:29 PM — registration form submitted and acknowledged
+## December 16, 2026 — canceled; replacement required
+
+Warner staff offered to check payment and enrollment at 9:59 AM ET. At 10:50 AM the provider canceled the December 15 registration and explicitly requested a new form for DASA and SAVE. This supersedes the instruction to wait below. Use the Warner purchase-order route; payment processing is unconfirmed. No login email found for either course. No personal payment or new registration made during this check.
+
+## Historical: December 15, 12:29 PM — registration form submitted and acknowledged
 
 - Piter completed the secure identity/verification steps and submitted the existing two-course form. The last pre-submission view had **DASA and SAVE selected**, with the provider-approved **Purchase Order** payment route and Warner sponsorship comment.
 - SchoolStream displayed successful submission, and the provider emailed a matching registration acknowledgment at **12:29 PM Eastern**. Exact receipt identifiers and source links are preserved in the existing private teaching-placement records.
