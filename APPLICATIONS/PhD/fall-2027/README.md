@@ -1,5 +1,8 @@
 # Fall 2027 US PhD Application Dashboard
 
+**December 16 — Late-letter inquiries.** UW exception requested (automatic acknowledgment only); CMU exception and NYU consideration inquiries verified in Sent. Direct reminder delivered. No approvals assumed. Existing requests preserved; no new invitations.
+
+
 **December 16 — Recommendation follow-up.** Five submitted doctoral checklists (CMU HCII, MIT SES, NYU CDS, UW Information Science, Warner) showed one common outstanding reference. One consolidated reminder and one additional-reference availability inquiry verified in Sent. NYU and CMU exposed additional forms; late consideration unconfirmed. No new portal invitations or exclusions. [MIT](https://oge.mit.edu/graduate-admissions/applications/procedures/) disallows post-submission replacement; [UW](https://grad.uw.edu/prospective-students/how-to-apply/apply-now/application-help-and-faqs/) limits designations to the program deadline. TPP shares IDSS materials. Private receipt: 2026-12-16-RECOMMENDATION-FOLLOW-UP.md.
 
 **December 15 — [Warner submitted](programs/warner-teaching-curriculum.md), verified by the status portal and official confirmation email.** No payment. Admissions’ approved waiver awaits manual posting; post-submission notice sent and verified as instructed. Four transcript entries Received; three recommendations Awaiting. Electronic submission is confirmed, not yet a complete admissions file. Historical draft entries below are preserved.
