@@ -1,5 +1,7 @@
 # Fall 2027 US PhD Application Dashboard
 
+**December 16 — Recommender response.** Checklist acknowledged; December 17 is the tentative target, not a submission receipt. Thank-you delivered. Keep existing requests active and alternate in reserve pending program responses.
+
 **December 16 — Late-letter inquiries.** UW exception requested (automatic acknowledgment only); CMU exception and NYU consideration inquiries verified in Sent. Direct reminder delivered. No approvals assumed. Existing requests preserved; no new invitations.
 
 
