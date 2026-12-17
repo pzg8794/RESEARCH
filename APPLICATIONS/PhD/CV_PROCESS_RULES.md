@@ -1,5 +1,16 @@
 # CV Process Rules — PhD Application Packets
 
+## Recommender packets
+
+For each application and each intended recommender, prepare these four items together before outreach:
+
+1. Reuse the current, verified program-specific CV PDF (Format B for PhD applications). Preserve submitted versions and flag outdated copies.
+2. Write a concise first-person research interests brief matching the program, approved statement, question and method. Separate completed evidence from proposed studies.
+3. Prepare an unsigned, editable letter template specific to the program and professor. Use only supported firsthand examples; distinguish the applicant’s plans from observed work. Faculty own wording, judgment, signature and submission. Where templates are prohibited provide factual supporting notes only.
+4. Draft a warm personal note recalling the relationship, thanking the recipient and explaining the fit. Match the current stage: request, follow-up or thanks. Verify deadline and delivery route before outreach. Do not repeat requests for completed letters.
+
+Keep each pairing separate and private. Record sources, status and versions in existing checkpoints, verify attachments, and refresh affected packets when changes occur. Never circulate another writer’s materials. Reuse completed work, keep backups inactive, and obtain approval before sending messages or invitations.
+
 > **This IS the process.** Whenever a new PhD application CV is created or an existing one is updated, follow every rule in this document. Do not improvise — check here first.
 
 ---

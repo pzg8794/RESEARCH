@@ -115,6 +115,8 @@ or "correction." These are the values the applicant uses in all applications.
 
 ## Application Artifact Rules
 
+- Standing owner instruction (2026-12-17): for every application requiring references, prepare the four-part packet for **each** intended recommender, including designated backups. Follow [the packet rule](APPLICATIONS/PhD/CV_PROCESS_RULES.md#recommender-packets) before outreach. Preparation is not permission to send.
+
 - For PhD/fellowship packet building, follow the lookup order in
   `APPLICATIONS/PhD/OVERLEAF_DISCOVERY_PLAYBOOK.md`.
 - Canonical CV source files are in `APPLICATIONS/PhD/application-materials/`.

@@ -1,5 +1,7 @@
 # Fall 2027 US PhD Application Dashboard
 
+**December 17 — Standing [recommender packet rule](../CV_PROCESS_RULES.md#recommender-packets).** Private v3 review set: 23 program–writer combinations across RIT CIS, Rochester CS, CMU HCII, NYU CDS, MIT SES, UW Information Science and Warner. Each includes the program CV, research interests, unsigned template and personal note. UW retains its historical CV; refresh before new outreach. Planning, reserve and existing-request statuses are distinct. No invitations or letters dispatched by this preparation pass.
+
 **December 17 — CMU HCII and NYU CDS recommendation support.** Verified a single reply in Sent with both program-specific CVs and distinct research summaries. The earlier template was for Warner only. This is not a portal receipt. Keep existing requests active; check receipt and late-letter eligibility before any additional invitation.
 
 **December 16 — Recommender response.** Checklist acknowledged; December 17 is the tentative target, not a submission receipt. Thank-you delivered. Keep existing requests active and alternate in reserve pending program responses.
