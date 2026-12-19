@@ -54,6 +54,16 @@ I need to distinguish what I observed from what I inferred. “They were joking�
 - Confirm for yourself before marking **#1** trust-building language, **#2** modeling respect, **#4** setting expectations with students and communicating them to families, **#5** building student and family relationships, **#6** addressing and escalating offensive behavior, and **#8** knowing the placement school's reporting procedures. Leave any item that doesn't describe your current practice unchecked as a reflection point.
 - After the worksheet, return to Topic 1, Lesson 1 and watch the full video before the quiz. No worksheet responses were entered or submitted.
 
+#### My Lesson 2 notes — Historical Perspectives
+
+Sources: [Lesson 2 course page](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=7) and the opening slides of the [presentation](https://gvboces.adobeconnect.com/topic1lesson2html5/). The narration and any later slides are not covered here.
+
+My main takeaway is that DASA gives me a reason to examine what the school already does and strengthen it where students are still falling through the cracks. The slide places DASA alongside federal civil rights laws (referencing the Office for Civil Rights), New York's SAVE law, the Children's Mental Health Act of 2006, voluntary social and emotional development and learning guidelines, and the district's own mission and goals. I want to distinguish legal duties from voluntary guidance and local priorities while seeing where they support the same students.
+
+**My classroom example:** If peers target a student in a class coding chat, I would check what our existing procedures say about reporting, who follows up with the student, and what support is available. I would also ask whether students know a private way to report something and whether our classroom norms cover online interactions. A policy can exist on paper and still leave students unsure what to do.
+
+**Next step:** Watch the full video (about eight minutes), then return to the course page for the Lesson 2 quiz.
+
 ## SAVE — 2 instructional hours
 
 
@@ -75,7 +85,7 @@ Use this index to find the source lesson when reviewing. An outline or a verifie
 | [DASA self-assessment](https://gvboces.adobeconnect.com/selfassessment/) | All eight reflection areas and worksheet instructions | Personal responses stay with the learner |
 | [Topic 1 overview](https://ecampus.edutech.org/mod/lesson/view.php?id=1) | Objectives and three-lesson sequence | Lesson-by-lesson video notes |
 | [Topic 1, Lesson 1](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=2) | Slide notes: purpose, timeline, protections and rights | Brochure and narration-only details |
-| [Topic 1, Lesson 2](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=7) | Link verified in the lesson menu | Lesson material and video takeaways |
+| [Topic 1, Lesson 2](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=7) | Opening slides: how DASA builds on existing school policies and supports | Narration and any later slides |
 | [Topic 1, Lesson 3](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=11) | Link verified in the lesson menu | Lesson material and video takeaways |
 | [Topic 2](https://ecampus.edutech.org/mod/lesson/view.php?id=2) | Course outline: climate, culture, achievement, and behavior | Individual lessons and examples |
 | [Topic 3](https://ecampus.edutech.org/mod/lesson/view.php?id=3) | Course outline: indicators and early warning signs | Individual lessons and examples |
