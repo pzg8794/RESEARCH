@@ -23,7 +23,19 @@ Start with the linked self-assessment on the [course page](https://ecampus.edute
 
 #### My Lesson 1 notes — The Dignity Act
 
-Source: [Topic 1 introduction](https://ecampus.edutech.org/mod/lesson/view.php?id=1) and the course self-assessment. These notes do not cover the full [video](https://gvboces.adobeconnect.com/topic1lesson1html5/).
+Sources: [Topic 1 introduction](https://ecampus.edutech.org/mod/lesson/view.php?id=1), self-assessment, and visible [Lesson 1 slides](https://gvboces.adobeconnect.com/topic1lesson1html5/). These notes summarize the slides, not the narration.
+
+**What I took from the slides**
+
+The closing slide frames school safety as a student right. That changes the question I ask: even if nobody has filed a complaint, can every student participate without being intimidated, taunted, harassed, bullied or discriminated against? The lesson applies this standard to all New York public school students, including when bullying happens electronically.
+
+**Timeline I want to remember:** The lesson places DASA in Article 2 of New York’s Education Law. It was signed in September 2010 and took effect July 1, 2012. The July 2012 amendment took effect July 1, 2013. Those are two different effective dates.
+
+**Actual or perceived matters.** The lesson lists race, color, ethnicity, national origin, weight, disability, religion and religious practice, sexual orientation, gender and sex. These are examples, not an exhaustive list. A student can be targeted because of what classmates assume about them, even when the assumption is wrong.
+
+**How I would apply this:** If classmates mock a student for using text-to-speech because they assume the student has a disability, I can address the mockery without asking the student to disclose a diagnosis. I would check in privately and make sure the student can keep using the tool without being singled out.
+
+- [ ] Download and review the informational brochure linked inside the presentation before moving on.
 
 The question I want to carry into my classroom is simple: **Who gets to participate, and what might I miss if I only look at the finished work?**
 
@@ -62,7 +74,7 @@ Use this index to find the source lesson when reviewing. An outline or a verifie
 | --- | --- | --- |
 | [DASA self-assessment](https://gvboces.adobeconnect.com/selfassessment/) | All eight reflection areas and worksheet instructions | Personal responses stay with the learner |
 | [Topic 1 overview](https://ecampus.edutech.org/mod/lesson/view.php?id=1) | Objectives and three-lesson sequence | Lesson-by-lesson video notes |
-| [Topic 1, Lesson 1](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=2) | Opening slide, video instructions, and viewing guide | Full video takeaways |
+| [Topic 1, Lesson 1](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=2) | Slide notes: purpose, timeline, protections and rights | Brochure and narration-only details |
 | [Topic 1, Lesson 2](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=7) | Link verified in the lesson menu | Lesson material and video takeaways |
 | [Topic 1, Lesson 3](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=11) | Link verified in the lesson menu | Lesson material and video takeaways |
 | [Topic 2](https://ecampus.edutech.org/mod/lesson/view.php?id=2) | Course outline: climate, culture, achievement, and behavior | Individual lessons and examples |
