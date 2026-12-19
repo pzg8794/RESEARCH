@@ -47,3 +47,24 @@ Complete [Part 1](https://ecampus.edutech.org/mod/lesson/view.php?id=22), then [
 - [ ] After seat-time verification, BOCES emails a blank certificate. Complete it and return it to [the Student Support Services Center](mailto:ssscenter@gvboces.org) for signature. The portal says the signed copy is then mailed to the registration address.
 
 **Status:** Both courses opened successfully. No coursework, quizzes, reflection, forum posts, or certificates were submitted or verified as completed during this review.
+
+## Lesson index and coverage
+
+Use this index to find the source lesson when reviewing. An outline or a verified link is not a substitute for the assigned video.
+
+| Course item | What these notes cover | What remains to capture |
+| --- | --- | --- |
+| [DASA self-assessment](https://gvboces.adobeconnect.com/selfassessment/) | All eight reflection areas and worksheet instructions | Personal responses stay with the learner |
+| [Topic 1 overview](https://ecampus.edutech.org/mod/lesson/view.php?id=1) | Objectives and three-lesson sequence | Lesson-by-lesson video notes |
+| [Topic 1, Lesson 1](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=2) | Opening slide, video instructions, and viewing guide | Full video takeaways |
+| [Topic 1, Lesson 2](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=7) | Link verified in the lesson menu | Lesson material and video takeaways |
+| [Topic 1, Lesson 3](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=11) | Link verified in the lesson menu | Lesson material and video takeaways |
+| [Topic 2](https://ecampus.edutech.org/mod/lesson/view.php?id=2) | Course outline: climate, culture, achievement, and behavior | Individual lessons and examples |
+| [Topic 3](https://ecampus.edutech.org/mod/lesson/view.php?id=3) | Course outline: indicators and early warning signs | Individual lessons and examples |
+| [Topic 4](https://ecampus.edutech.org/mod/lesson/view.php?id=4) | Course outline: educator reporting requirements | Individual lessons and examples |
+| [DASA final reflection](https://ecampus.edutech.org/mod/lesson/view.php?id=5) | Required activity in Part 1 | Personal response stays with the learner |
+| [DASA Part 2](https://ecampus.edutech.org/course/view.php?id=2) | Separate access after verified Part 1 completion; certificate after both parts | Part 2 syllabus and activities once access arrives |
+| [SAVE Part 1](https://ecampus.edutech.org/mod/lesson/view.php?id=22) and [Part 2](https://ecampus.edutech.org/mod/lesson/view.php?id=23) | Course-level objectives, viewing rules, quiz and certificate steps | Individual video takeaways |
+| [SAVE completion forum](https://ecampus.edutech.org/mod/forum/view.php?id=25) | Required completion notice after coursework | Post only after completing the work |
+
+Keep original lesson media in the provider portal. Record takeaways in your own words with the lesson title and, when available, the slide or timestamp; do not store credentials, quiz answers, or private certificates here.
