@@ -21,6 +21,21 @@ Start with the linked self-assessment on the [course page](https://ecampus.edute
 - [Lesson 1: The Dignity Act](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=2): the live page introduces the Act through an approximately five-minute overview video. Topic 1 asks learners to connect the law's purpose and who it protects with the terminology educators use when deciding how to intervene. Study prompt: after watching, explain how naming the behavior accurately could change your response to it.
 - Watch the whole video before opening the Lesson 1 Quiz. The menu lists two more lessons in this topic; their content and the video itself have not yet been reviewed in these notes.
 
+**Lesson 1 viewing guide.** The [video player](https://gvboces.adobeconnect.com/topic1lesson1html5/) opened to the title slide for the Dignity for All Students Act overview. The lesson introduction and course objectives give three things to listen for:
+
+1. **Purpose:** The Act links a supportive school environment to concrete prevention and response responsibilities. The course introduction emphasizes district policies and staff training as ways to put those responsibilities into practice.
+2. **Who is protected:** Note how the video explains who the Act protects. In practice, reflect on whether a classroom rule or response protects students consistently across differences.
+3. **Why terminology matters:** Learn how the course uses terms such as harassment, bullying, cyberbullying, and discrimination. As a classroom application, record what happened in observable terms and use the school's procedure rather than guessing at intent.
+
+These are takeaways from the course introduction and prompts for watching, not a transcript or a claim that the full video was reviewed.
+
+#### Self-assessment checkpoint
+
+- The provider's one-page worksheet is for reflection before Topic 1. The course directions say to print it and respond based on your current practice. No upload step was visible; keep the marked copy for your records.
+- Suggested boxes for Piter to confirm from placement work: **#3**, use materials that promote diversity; **#7**, encourage collaboration across differences and support student connectedness. These are suggestions, not recorded self-ratings.
+- Confirm for yourself before marking **#1** trust-building language, **#2** modeling respect, **#4** setting expectations with students and communicating them to families, **#5** building student and family relationships, **#6** addressing and escalating offensive behavior, and **#8** knowing the placement school's reporting procedures. Leave any item that doesn't describe your current practice unchecked as a reflection point.
+- After the worksheet, return to Topic 1, Lesson 1 and watch the full video before the quiz. No worksheet responses were entered or submitted.
+
 ## SAVE — 2 instructional hours
 
 
