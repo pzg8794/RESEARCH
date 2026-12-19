@@ -21,13 +21,19 @@ Start with the linked self-assessment on the [course page](https://ecampus.edute
 - [Lesson 1: The Dignity Act](https://ecampus.edutech.org/mod/lesson/view.php?id=1&pageid=2): the live page introduces the Act through an approximately five-minute overview video. Topic 1 asks learners to connect the law's purpose and who it protects with the terminology educators use when deciding how to intervene. Study prompt: after watching, explain how naming the behavior accurately could change your response to it.
 - Watch the whole video before opening the Lesson 1 Quiz. The menu lists two more lessons in this topic; their content and the video itself have not yet been reviewed in these notes.
 
-**Lesson 1 viewing guide.** The [video player](https://gvboces.adobeconnect.com/topic1lesson1html5/) opened to the title slide for the Dignity for All Students Act overview. The lesson introduction and course objectives give three things to listen for:
+#### My Lesson 1 notes — The Dignity Act
 
-1. **Purpose:** The Act links a supportive school environment to concrete prevention and response responsibilities. The course introduction emphasizes district policies and staff training as ways to put those responsibilities into practice.
-2. **Who is protected:** Note how the video explains who the Act protects. In practice, reflect on whether a classroom rule or response protects students consistently across differences.
-3. **Why terminology matters:** Learn how the course uses terms such as harassment, bullying, cyberbullying, and discrimination. As a classroom application, record what happened in observable terms and use the school's procedure rather than guessing at intent.
+Source: [Topic 1 introduction](https://ecampus.edutech.org/mod/lesson/view.php?id=1) and the course self-assessment. These notes do not cover the full [video](https://gvboces.adobeconnect.com/topic1lesson1html5/).
 
-These are takeaways from the course introduction and prompts for watching, not a transcript or a claim that the full video was reviewed.
+The question I want to carry into my classroom is simple: **Who gets to participate, and what might I miss if I only look at the finished work?**
+
+The Dignity Act connects prevention with intervention. District policies and staff training give educators a common way to recognize and respond to harassment and discrimination. My part starts before anyone reports an incident. The language I use, the behavior I model, and the way I respond to a joke all tell students what they can expect from me.
+
+I need to distinguish what I observed from what I inferred. “They were joking” is an interpretation. “Two students imitated their partner’s accent each time he tried to explain his code” describes behavior I can address and document. The terms bullying, cyberbullying, harassment, and discrimination matter because they shape which questions I ask and how I use the school's reporting procedures.
+
+**My classroom example — pair programming.** A pair can submit a working program even if one student never had a turn at the keyboard. I would look at who proposed the algorithm, who tested it, and whose ideas the group took seriously. I would ask each student privately about the experience before assuming that one preferred to watch. Rotating roles can improve participation, but changing seats alone would leave the mockery in the example above unaddressed.
+
+**What I want to check in my own practice:** Can students explain how to raise a concern privately? Do they have a say in our expectations for group work? Do I know who receives a report in my building and how to follow up with the student afterward?
 
 #### Self-assessment checkpoint
 
