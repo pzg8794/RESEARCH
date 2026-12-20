@@ -4,7 +4,7 @@ Last updated: 2026-12-20
 
 Documentation roles: use [Documentation Portfolio](https://pzg8794.github.io/Documentation-Portfolio/) (standalone Pages release d7138b0, public HTML and CSS verified). Match sample to task: MLADIS System #maintenance, MLADIS Portal #export, Quantum System #readme, Quantum Portal #guide, anonymized Web Application #qa. Omit LinkedIn wherever optional, including résumé headers. Keep research links separate.
 
-2026-12-20 latest — Eight confirmed submissions in this batch. Branch identity verification is separate. Alignerr PARKED by owner. Prioritize written samples and short forms without recorded screens. Name preference: Piter Garcia unless legal name is required. Earlier notes below are historical.
+2026-12-20 latest — Nine confirmed submissions in this batch. Branch identity verification is separate. Alignerr PARKED by owner. Prioritize written samples and short forms without recorded screens. Name preference: Piter Garcia unless legal name is required. Earlier notes below are historical.
 
 2026-12-20 follow-up: Smartsheet and Meridial forms started, not submitted. Alignerr signup requires agreement review. Additional leads to revisit (not applications): [Testlio](https://www.testlio.com/join-the-community), [Test IO](https://test.io/become-a-tester), [Alignerr testing](https://www.alignerr.com/jobs/22aaaf98-6f0a-4fe9-a1eb-1c9b1e7463b0), [Alignerr document review](https://www.alignerr.com/jobs/c61bad51-8d1b-416b-b970-34942ccedfbf). No guaranteed assignments or health coverage assumed.
 
@@ -24,13 +24,15 @@ Prioritize one benefits-eligible job paired with compatible asynchronous assignm
 ### Remote writing — December 20 status
 
 - [Piper technical writer](./work-packages/2026-12-20-piper-doc/README.md) — SUBMITTED, employer thank-you page verified. $50–75/h with benefits advertised, ET/CT hours.
-- [IT service manuals](./work-packages/2026-12-20-it-manuals/README.md) — Both Upwork proposals prepared, not sent: sign-in and zero-cost check pending. Manuals: worldwide, $15–20/h listed; fixed quote requested. Backup after [software guides](./work-packages/2026-12-20-software-guides/README.md).
-- [Argot developer guides](https://argot.dev/work-for-us) — paid, rolling email intake verified; not applied. Pitch a Python pagination troubleshooting guide using the public QA runbook. Confirm rate, location and timing before accepting work.
+- [IT service manuals](./work-packages/2026-12-20-it-manuals/README.md) — PARKED by owner: both Upwork proposals unsent; no spending or retry. Manuals: worldwide, $15–20/h listed; fixed quote requested. Backup after [software guides](./work-packages/2026-12-20-software-guides/README.md).
+- [Argot](./work-packages/2026-12-20-argot/README.md) — SUBMITTED via RIT email; Sent verified.
+- [The Write Direction](./work-packages/2026-12-20-write-direction/README.md) — remote, self-scheduled; résumé prepared.
+- [Octopush](./work-packages/2026-12-20-octopush/README.md) — remote part/full-time; résumé prepared, check experience fit.
 - Hold Synergistech CRT-612 until application channel verified. Skip Rose 511881: onsite near Indianapolis.
 
 ### Documentation leads — Dec 20, not submitted
 
-- [Technical Writer for Software Guides and Documentation](./work-packages/2026-12-20-software-guides/README.md) — $12–32/hr, worldwide, under 30 hours/week for 3–6 months.
+- [Technical Writer for Software Guides and Documentation](./work-packages/2026-12-20-software-guides/README.md) — PARKED (Upwork), $12–32/hr, worldwide, under 30 hours/week for 3–6 months.
 - [Market Research and SOP Writing Specialist](./work-packages/2026-12-20-sop-research/README.md) — Worldwide part-time, long-term.
 - [Apify contributor program](./work-packages/2026-12-20-apify-writing/README.md) — $500 per qualifying article ready for publication.
 - [Real Python tutorial writer](./work-packages/2026-12-20-rp-tutorial/README.md) — Remote, per-project paid pilot.

@@ -1,6 +1,6 @@
 # Technical Writer for Software Guides and Documentation
 
-**PREPARED — NOT SENT** — Upwork sign-in required to verify bidding and cost. No Connects used. Private PDF and source: Piter-Garcia-Software-Guides. Linked documentation portfolio and QA runbook; no LinkedIn. No separate Viber review verified.
+**PARKED — NOT SENT** — Owner paused Upwork after login failures. No retries. No Connects used. Private PDF and source: Piter-Garcia-Software-Guides. Linked documentation portfolio and QA runbook; no LinkedIn. No separate Viber review verified.
 
 Original screening note:
 
