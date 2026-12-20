@@ -4,6 +4,19 @@ Last updated: 2026-12-20
 
 ## Immediate Queue
 
+### Dec 20 — Documentation, QA and programming
+
+- [Branch — Technical Writer](./work-packages/2026-12-20-branch/README.md) — SUBMITTED. US remote, regular meetings; $110–120k. Medical, dental and vision listed; employee costs and plan terms unverified.
+- [Oddball — QA/Test Engineer](./work-packages/2026-12-20-oddball/README.md) — SUBMITTED. Remote US; $90–120k. Comprehensive benefits advertised; medical plan not specified.
+- [Alignerr — Code Review Specialist](./work-packages/2026-12-20-alignerr-review/README.md) — VERIFY. $40–120/h advertised; asynchronous freelance 10–40 h/wk. No guaranteed work or verified employee benefits.
+- [Smartsheet — Software Engineer I](./work-packages/2026-12-20-smartsheet/README.md) — VERIFY. US remote eligible; subsidized medical, vision, dental for full-time.
+- [Evio — Software Engineer (AWS / Python)](./work-packages/2026-12-20-evio/README.md) — HOLD. Remote US $100–130k. 100% employee medical, dental, vision premiums and 50% dependent premiums advertised.
+- [Meridial — Backend Engineering Specialist](./work-packages/2026-12-20-meridial/README.md) — HOLD. Remote US freelance $8–65/hr; no assured insurance or task volume.
+
+Prioritize one benefits-eligible job paired with compatible asynchronous assignments. Confirm outside-work rules, schedule, location and plan costs. Remote does not imply global authorization.
+
+### Writer programs
+
 **2026-12-20 — Submitted once, confirmation screens verified.** [SigNoz](./work-packages/2026-12-20-signoz/README.md) (check Dec 28) and [Draft.dev](./work-packages/2026-12-20-draft-dev/README.md) (check Jan 19). No paid assignment yet. Do not reapply. Honeybadger explicitly not seeking authors; DigitalOcean pause notice conflicts with older pay copy. Neither counted.
 
 **Documentation first — Dec 20–23.** Use the [SGTech Documentation Writer application](./work-packages/2026-08-26-rit-student-government-tech/README.md) as a 4–8 h/week scope benchmark, not a current vacancy. Seek paid README repairs, setup checks, screenshots, SOPs from recordings, FAQ edits and release notes. Prefer written briefs, no calls or core hours, bounded revisions and agreed payout. No listing below yet confirms both unrestricted geography and fully flexible hours.
