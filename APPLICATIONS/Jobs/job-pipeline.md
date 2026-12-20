@@ -2,6 +2,10 @@
 
 Last updated: 2026-12-20
 
+Documentation roles: lead with one role-matched sample from the standalone DataScience/Documentation-Portfolio (local preview only). Prefer the QA runbook for support, the maintenance SOP for operations, the README for developer docs or the user guide for product help. Keep advanced research separate. Recommended: omit optional LinkedIn for routine roles; provide an accurate profile where required.
+
+2026-12-20 follow-up: Smartsheet and Meridial forms started, not submitted. Alignerr signup requires agreement review. Additional leads to revisit (not applications): [Testlio](https://www.testlio.com/join-the-community), [Test IO](https://test.io/become-a-tester), [Alignerr testing](https://www.alignerr.com/jobs/22aaaf98-6f0a-4fe9-a1eb-1c9b1e7463b0), [Alignerr document review](https://www.alignerr.com/jobs/c61bad51-8d1b-416b-b970-34942ccedfbf). No guaranteed assignments or health coverage assumed.
+
 ## Immediate Queue
 
 ### Dec 20 — Documentation, QA and programming
@@ -10,7 +14,7 @@ Last updated: 2026-12-20
 - [Oddball — QA/Test Engineer](./work-packages/2026-12-20-oddball/README.md) — SUBMITTED. Remote US; $90–120k. Comprehensive benefits advertised; medical plan not specified.
 - [Alignerr — Code Review Specialist](./work-packages/2026-12-20-alignerr-review/README.md) — VERIFY. $40–120/h advertised; asynchronous freelance 10–40 h/wk. No guaranteed work or verified employee benefits.
 - [Smartsheet — Software Engineer I](./work-packages/2026-12-20-smartsheet/README.md) — VERIFY. US remote eligible; subsidized medical, vision, dental for full-time.
-- [Evio — Software Engineer (AWS / Python)](./work-packages/2026-12-20-evio/README.md) — HOLD. Remote US $100–130k. 100% employee medical, dental, vision premiums and 50% dependent premiums advertised.
+- [Evio — Software Engineer (AWS / Python)](./work-packages/2026-12-20-evio/README.md) — SUBMITTED. Remote US $100–130k. 100% employee medical, dental, vision premiums and 50% dependent premiums advertised.
 - [Meridial — Backend Engineering Specialist](./work-packages/2026-12-20-meridial/README.md) — HOLD. Remote US freelance $8–65/hr; no assured insurance or task volume.
 
 Prioritize one benefits-eligible job paired with compatible asynchronous assignments. Confirm outside-work rules, schedule, location and plan costs. Remote does not imply global authorization.
