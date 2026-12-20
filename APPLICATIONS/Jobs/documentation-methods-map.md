@@ -2,7 +2,19 @@
 
 Discovery baseline: [DataScience terms](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/README.md) · [Puzzle Plan](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Puzzle_Plan/README.md) · [Journals](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Journals/README.md) · [Evidence](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Evidence/README.md). These are source locators, not public portfolio destinations. Preserve separate professional systems and school records. No private portal, classroom record, client identifier or cross-site navigation in the public samples.
 
-## Publication check
+## Work sample release · 2026-12-20
+
+[Portfolio 9b7ff12](https://github.com/pzg8794/Documentation-Portfolio/commit/9b7ff12c9f482c937e2d2e102bc64ec1149817ec) · [15 samples](https://pzg8794.github.io/Documentation-Portfolio/?type=all#samples). Retains the methods index and all five project guides. Send one link that matches the role; the public pages do not link to the working systems.
+
+- Customer documentation: [filtered export](https://pzg8794.github.io/Documentation-Portfolio/mladis-portal.html#export), one illustrative ledger throughout (12 total, 9 open, 8 on the first page, 2 selected). Identify duplicates and omissions, not just count rows.
+- Procedures: [order closeout](https://pzg8794.github.io/Documentation-Portfolio/mladis-system.html#closeout) and [archive verification](https://pzg8794.github.io/Documentation-Portfolio/mladis-system.html#archive-check). Work completion is not payment.
+- Architecture: [booking rule](https://pzg8794.github.io/Documentation-Portfolio/#oop) uses the existing overlapping-dates truth table for two physical units and three listings. A read-only teaching example, not a production availability check. Entity jumps use normalized coordinates in the three existing ERDs. Recheck these if their layouts change.
+- Research: [routing comparison](https://pzg8794.github.io/Documentation-Portfolio/#quantum) uses the P165 Default / T / 1× / Adaptive / position 4 native record in the Quantum exhibit snapshot below, `data/latest-findings.json` (blob `d4e98108d514ee3141d53f3d4d010477bbae1355`). For N = 1,000, 5,000, 10,000 count route index 1 among the first N decisions, divide by N, and divide cumulative reward at N−1 by N. Counts for iCPursuit are 167 / 1,003 / 2,348; iCEpochGreedy 868 / 4,832 / 9,810. Three prefixes of one run, not three replicates. The comparison does not quantify unmet demand.
+- QA: [recovery report](https://pzg8794.github.io/Documentation-Portfolio/web-qa.html#access) records recovered-state contrast findings, not a claim of conformance. The public example is anonymized.
+
+Verification: all 13 changed public files matched the local release byte for byte. Signed-out Chromium at 1280 and 390 CSS pixels opened each of the 15 samples, switched filters, tested all four occupancy cases and three routing prefixes, and checked all 24 table centers against their SVG transforms. 420 link references checked, including repeated navigation, and five legacy résumé redirects exercised. Local layout checks at 320, 390, 768, 860, 1024, 1280 and 1440 pixels. No browser console warnings or errors observed. This was not a live booking test, screen-reader audit or application submission.
+
+## Publication check · prior release
 
 [Public release bb285ec](https://github.com/pzg8794/Documentation-Portfolio/commit/bb285eceae8d47f2ced282df79efe4a796536e04) · [Live methods index](https://pzg8794.github.io/Documentation-Portfolio/). GitHub Pages built the release. Signed-out Chromium at 1280 and 390 pixels: six deployed HTML files and methods.css matched local source; 394 href occurrences checked across the pages, including repeated navigation. Checked Pyramid → Prepare → Pyramid, quantum evaluation → mediation → return, diagram zoom dialog, and five legacy entry fragments. No browser console errors. This is a documentation revision, not a change to applications already sent.
 
