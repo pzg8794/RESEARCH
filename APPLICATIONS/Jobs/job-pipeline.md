@@ -31,6 +31,10 @@ Prioritize one benefits-eligible job paired with compatible asynchronous assignm
 - [Expert Support](./work-packages/2026-12-20-expert-support/README.md) — SENT, direct roster application verified; no assignment yet.
 - [Lighthouse](./work-packages/2026-12-20-lighthouse/README.md) — SUBMITTED — employer confirmation verified. Full-time, self-set hours.
 - [PEN Consultants](./work-packages/2026-12-20-pen-consultants/README.md) — PARKED by owner. No application or inquiry sent.
+- [TryQA](./work-packages/2026-12-20-tryqa/README.md) — paid QA tutorial outline sent; no assignment yet. Separate from prior application count.
+- [itPODS](https://itpods.com/?itpod_careers=technical-writer-contract) — backup only: six months, 30 h/week, time-zone alignment. Developer portal and docs migration. Not submitted.
+- Research search only, not submitted: [Helm.ai](https://jobs.ashbyhq.com/helm-ai/aa111a3f-6a13-4a1d-9932-7c259849f57e) US remote full-time neural-network experimentation; [Photonic](https://careers.photonic.com/en/postings/bee99845-f6e5-49e0-92d5-dbc2d1f28dda/applications/new) US remote senior quantum simulations; [Prime Intellect](https://www.primeintellect.ai/careers/7ef14297-51c3-45b1-abe4-890489a0bddb?view=application) remote AI evaluation, check direct agent evaluation experience. No self-set schedule verified. OpenAI fairness listing returned job not found.
+- Screened: ServerMania and Better Stack closed, Bird Eats Bug form restricted, Apify needs a completed theme-specific article. No payment or access requests.
 - [AppFlowy](./work-packages/2026-12-20-appflowy/README.md) — SENT, paid product documentation and editing; RIT Sent verified.
 - [Civo](./work-packages/2026-12-20-civo/README.md) — editing inquiry SENT, not a form submission; verify intake before starting.
 - Hold Synergistech CRT-612 until application channel verified. Skip Rose 511881: onsite near Indianapolis.
