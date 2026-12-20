@@ -4,6 +4,20 @@ Last updated: 2026-12-20
 
 ## Immediate Queue
 
+**Documentation first — Dec 20–23.** Use the [SGTech Documentation Writer application](./work-packages/2026-08-26-rit-student-government-tech/README.md) as a 4–8 h/week scope benchmark, not a current vacancy. Seek paid README repairs, setup checks, screenshots, SOPs from recordings, FAQ edits and release notes. Prefer written briefs, no calls or core hours, bounded revisions and agreed payout. No listing below yet confirms both unrestricted geography and fully flexible hours.
+
+| Posting | Assessment | Terms |
+| --- | --- | --- |
+| [Handshake AI — Technical Writers](https://joinhandshake.com/ai/opportunities/technical-writing-expert/) | [First schedule match](./work-packages/2026-12-20-hai-writing/README.md) | Async, no minimum; up to $100/h by project, no guaranteed placement |
+| [Grow Therapy — Specialist III, Knowledge Base](https://jobs.ashbyhq.com/grow-therapy/15f23301-56d0-47ce-9e49-7fb0bbaa8b8b) | [Closest duties; backup](./work-packages/2026-12-20-grow-kb/README.md) | Remote full-time $60–65k; hours and work countries unconfirmed |
+| [Real Python — Python + AI Content Specialist](https://realpython.com/jobs/ai-content-specialist/) | [Project backup](./work-packages/2026-12-20-rp-ai/README.md) | Paid trial and project rate undisclosed; monthly tutorials and weekly commitment |
+| [Wizard on Demand — Technical Content Writer](https://www.wizardondemand.com/careers/technical-content-writer) | [Hold](./work-packages/2026-12-20-wizard-doc/README.md) | Freelance, pay unknown; 3–5 years software experience |
+| [DataAnnotation — Generalist](https://www.dataannotation.tech/generalist) | [Adjacent backup](./work-packages/2026-12-20-da-review/README.md) | Short output reviews, ranking and rewriting, not documentation |
+
+Dec 21: check existing Handshake project access first. Dec 22–23 and weekly: search for small fixed deliverables before long-form writing. Sample offer: turn one recorded workflow into a tested step-by-step guide with annotated screenshots, troubleshooting and one revision. Confirm rate before preparing client-specific work.
+
+## Backup queue — support and tutoring (former targets superseded)
+
 US remote, not submitted. Dates are preparation targets (ET), not closing dates. Employer feeds checked Dec 20. Confirm NY hiring, schedule, earliest start and first payroll date; none promise immediate income.
 
 | Target | Employer / direct posting | Advertised USD | Evidence & next step |

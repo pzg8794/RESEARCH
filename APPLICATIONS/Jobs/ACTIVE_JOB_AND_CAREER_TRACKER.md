@@ -67,7 +67,7 @@ be Saved, with `SAVED` tracked separately from `SUBMITTED`.
 
 ## Immediate action queue
 
-[Current remote queue and eight employer work packages](./job-pipeline.md#immediate-queue). First: Sift, PerfectServe, Two Chairs. No applications dispatched in this refresh.
+[Documentation-first queue](./job-pipeline.md#immediate-queue). Five writing/review leads screened; prioritize small asynchronous SGTech-style tasks. Eight earlier roles remain backups. No applications dispatched in this refresh.
 
 - Dec 20: check existing Handshake AI account for paid assignments and resolution of the verification loop. Do not repeat onboarding. [Violet](./work-packages/2026-09-26-project-violet/README.md) and Ivy were interest only; no income assumed.
 - Dec 21: check prior replies before reviving Stride, RIT student work or writing consultant leads; verify continuing eligibility. Preserve submitted roles, saved drafts and recruiter history. No automatic reapplications.
