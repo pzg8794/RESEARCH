@@ -2,7 +2,9 @@
 
 Last updated: 2026-12-20
 
-Documentation roles: use [Documentation Portfolio](https://pzg8794.github.io/Documentation-Portfolio/) (standalone Pages release d7138b0, public HTML and CSS verified). Match sample to task: MLADIS System #maintenance, MLADIS Portal #export, Quantum System #readme, Quantum Portal #guide, anonymized Web Application #qa. Omit LinkedIn wherever optional, including résumé headers. Keep research links separate.
+Documentation roles: use [Documentation Portfolio](https://pzg8794.github.io/Documentation-Portfolio/) (standalone Pages release b0dd6e6; diagrams 10af8dc). Match sample to task: MLADIS System #maintenance, MLADIS Portal #export, Quantum System #readme, Quantum Portal #guide, anonymized Web Application #qa. Omit LinkedIn wherever optional, including résumé headers. Keep research links separate.
+
+Visual samples: maintenance design schema, guest relationship excerpt, experiment hierarchy, dashboard flow, and anonymized CRISP-DM review proposal. The developer and reader guides reuse the hosted RESEARCH-SOURCES.md inventory and checkpoint explanation as standalone excerpts. No links back to the research site. For documentation roles use the individual section anchors, not the research portal.
 
 2026-12-20 latest — Seventeen confirmed sends/submissions plus one Civo editing inquiry (including Expert Support roster) in this batch. Branch identity verification is separate. Alignerr PARKED by owner. Prioritize written samples and short forms without recorded screens. Name preference: Piter Garcia unless legal name is required. Earlier notes below are historical.
 
