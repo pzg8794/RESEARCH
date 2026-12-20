@@ -36,12 +36,14 @@ be Saved, with `SAVED` tracked separately from `SUBMITTED`.
 - [Argot](./work-packages/2026-12-20-argot/README.md) — SUBMITTED via RIT email; Sent verified.
 - [The Write Direction](./work-packages/2026-12-20-write-direction/README.md) — SUBMITTED — technical documentation only. Thank-you page verified.
 - [Octopush](./work-packages/2026-12-20-octopush/README.md) — SUBMITTED — RIT Sent verified with résumé and three links.
-- [Expert Support](https://expertsupport.com/careers/) — US technical documentation roster, remote flexibility; senior focus, no guaranteed assignment or self-set hours. Not applied.
+- [Expert Support](./work-packages/2026-12-20-expert-support/README.md) — SENT, direct roster application verified; no assignment yet.
+- [Lighthouse](./work-packages/2026-12-20-lighthouse/README.md) — PREPARED, direct form, self-set hours but full-time.
+- [PEN Consultants](./work-packages/2026-12-20-pen-consultants/README.md) — HOLD, freelance technical reporting with client deadlines and interview.
 - Hold Synergistech CRT-612 until application channel verified. Skip Rose 511881: onsite near Indianapolis.
 
 ## Confirmed completed actions
 
-Dec 20 batch: **11 confirmed submissions, Alignerr and two Upwork proposals parked**. Full current queue and historical states: [job pipeline](job-pipeline.md). Do not reapply to confirmed roles.
+Dec 20 batch: **12 confirmed sends/submissions including Expert Support roster, Alignerr and two Upwork proposals parked**. Full current queue and historical states: [job pipeline](job-pipeline.md). Do not reapply to confirmed roles.
 
 - Dec 20 — [Smartsheet](./work-packages/2026-12-20-smartsheet/README.md) and [Meridial](./work-packages/2026-12-20-meridial/README.md): Greenhouse receipts verified; check Dec 23. [Evio](./work-packages/2026-12-20-evio/README.md): Greenhouse receipt verified, check Dec 28.
 - [Alignerr](./work-packages/2026-12-20-alignerr-review/README.md): PARKED by owner. Profile complete; dashboard shows Continue, 0/1. Not submitted.
