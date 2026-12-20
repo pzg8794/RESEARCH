@@ -31,8 +31,9 @@ Source boundaries: MLADIS architecture decision 0001 is a domain design, not a d
 - [DelftStack](./work-packages/2026-12-20-delftstack/README.md) — SENT, Python how-to application. Clarify trial compensation before accepting.
 - [LinuxHint](./work-packages/2026-12-20-linuxhint/README.md) — SENT, Git and CSV troubleshooting pitch. Budget requested. Both PDFs verified in RIT Sent. Async schedule unconfirmed.
 - [Baeldung Linux](./work-packages/2026-12-20-baeldung/README.md) — SUBMITTED, confirmation verified. [Bugfender](./work-packages/2026-12-20-bugfender/README.md) — FILLED, future form absent, not submitted. Skip Keploy (view-dependent pay).
-- [StorageFlow](https://storage-flow.com/careers/technical-writer-customer-advocate) — new lead only. Remote 10–15 h/week, flexible, help docs plus occasional onboarding calls. Rate undisclosed. Use MLADIS operations guide.
-- [Agentplace](https://agentplace.io/careers/technical-writer) — new lead only. Remote flexible contract; published agent and guide test required. Confirm free access before any work. No paid plan.
+- [StorageFlow](./work-packages/2026-12-20-storageflow/README.md) — SENT Dec 20. RIT Sent and tailored PDF verified. Flexible 10–15 hours, occasional calls. Check Dec 28.
+- [Agentplace](https://agentplace.io/careers/technical-writer) — HOLD. [Pricing](https://agentplace.io/pricing): $9 trial auto-renews at $49/month. Must publish a Luna agent for a real business and write a screenshot guide. Ask hiring team about free no-card access before starting. No trial, outreach or application.
+- Flex screen Dec 20: [Handshake](https://joinhandshake.com/ai/opportunities/technical-writing-expert/) still advertises async documentation evaluation, no minimum; existing lead, not a guaranteed assignment. [HostDare](https://www.hostdare.com/docs/write-for-us/) discretionary pay and [Kubezilla](https://kubezilla.io/write-for-kubezilla/) no verified rate: hold. Deepnote and Cracken writer results absent from current employer job feeds.
 
 ### Dec 20 — Documentation, QA and programming
 
