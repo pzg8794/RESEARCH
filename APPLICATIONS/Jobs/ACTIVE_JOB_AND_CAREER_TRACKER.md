@@ -29,15 +29,16 @@ December 2026 and preparation to begin doctoral study in Fall 2027. Never call
 Piter a current Ph.D. student or candidate. Every Handshake job evaluated must
 be Saved, with `SAVED` tracked separately from `SUBMITTED`.
 
-### Remote writing shortlist — no recorded screen disclosed, not submitted
+### Remote writing — December 20 status
 
-- [Piper technical writer](./work-packages/2026-12-20-piper-doc/README.md) — $50–75/h with benefits advertised, ET/CT hours.
-- [IT service manuals](./work-packages/2026-12-20-it-manuals/README.md) — worldwide, $15–20/h listed; fixed quote requested. Backup after [software guides](./work-packages/2026-12-20-software-guides/README.md).
+- [Piper technical writer](./work-packages/2026-12-20-piper-doc/README.md) — SUBMITTED, employer thank-you page verified. $50–75/h with benefits advertised, ET/CT hours.
+- [IT service manuals](./work-packages/2026-12-20-it-manuals/README.md) — Both Upwork proposals prepared, not sent: sign-in and zero-cost check pending. Manuals: worldwide, $15–20/h listed; fixed quote requested. Backup after [software guides](./work-packages/2026-12-20-software-guides/README.md).
+- [Argot developer guides](https://argot.dev/work-for-us) — paid, rolling email intake verified; not applied. Pitch a Python pagination troubleshooting guide using the public QA runbook. Confirm rate, location and timing before accepting work.
 - Hold Synergistech CRT-612 until application channel verified. Skip Rose 511881: onsite near Indianapolis.
 
 ## Confirmed completed actions
 
-Dec 20 batch: **7 confirmed submissions, 1 parked application**. Full current queue and historical states: [job pipeline](job-pipeline.md). Do not reapply to confirmed roles.
+Dec 20 batch: **8 confirmed submissions, 1 parked application**. Full current queue and historical states: [job pipeline](job-pipeline.md). Do not reapply to confirmed roles.
 
 - Dec 20 — [Smartsheet](./work-packages/2026-12-20-smartsheet/README.md) and [Meridial](./work-packages/2026-12-20-meridial/README.md): Greenhouse receipts verified; check Dec 23. [Evio](./work-packages/2026-12-20-evio/README.md): Greenhouse receipt verified, check Dec 28.
 - [Alignerr](./work-packages/2026-12-20-alignerr-review/README.md): PARKED by owner. Profile complete; dashboard shows Continue, 0/1. Not submitted.

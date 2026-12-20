@@ -1,5 +1,9 @@
 # Technical Writer for IT Services User Manuals
 
+**PREPARED — NOT SENT** — Upwork sign-in required to verify bidding and cost. No Connects used. Private PDF and source: Piter-Garcia-IT-Manuals. Linked documentation portfolio and QA runbook; no LinkedIn. No separate Viber review verified.
+
+Original screening note:
+
 [Upwork listing](https://www.upwork.com/freelance-jobs/apply/Technical-Writer-for-Services-User-Manuals_~022124377649227636949/) · 2026-12-20 · LEAD ONLY, not Handshake. Worldwide, under 30 h/week, 1–3 months, $15–20/h listed. Public page visible; verify bidding availability, costs and fixed scope before quoting. No deadline, benefits or recorded screening verified. Needs prior writing, screenshots, consistent formatting and revisions. Use [MLADIS export guide](https://pzg8794.github.io/Documentation-Portfolio/#export).
 
 ## Draft pitch
