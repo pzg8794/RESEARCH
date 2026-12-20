@@ -29,12 +29,18 @@ December 2026 and preparation to begin doctoral study in Fall 2027. Never call
 Piter a current Ph.D. student or candidate. Every Handshake job evaluated must
 be Saved, with `SAVED` tracked separately from `SUBMITTED`.
 
+### Remote writing shortlist — no recorded screen disclosed, not submitted
+
+- [Piper technical writer](./work-packages/2026-12-20-piper-doc/README.md) — $50–75/h with benefits advertised, ET/CT hours.
+- [IT service manuals](./work-packages/2026-12-20-it-manuals/README.md) — worldwide, $15–20/h listed; fixed quote requested. Backup after [software guides](./work-packages/2026-12-20-software-guides/README.md).
+- Hold Synergistech CRT-612 until application channel verified. Skip Rose 511881: onsite near Indianapolis.
+
 ## Confirmed completed actions
 
-Dec 20 batch: **7 confirmed submissions, 1 interview pending**. Full current queue and historical states: [job pipeline](job-pipeline.md). Do not reapply to confirmed roles.
+Dec 20 batch: **7 confirmed submissions, 1 parked application**. Full current queue and historical states: [job pipeline](job-pipeline.md). Do not reapply to confirmed roles.
 
 - Dec 20 — [Smartsheet](./work-packages/2026-12-20-smartsheet/README.md) and [Meridial](./work-packages/2026-12-20-meridial/README.md): Greenhouse receipts verified; check Dec 23. [Evio](./work-packages/2026-12-20-evio/README.md): Greenhouse receipt verified, check Dec 28.
-- [Alignerr](./work-packages/2026-12-20-alignerr-review/README.md): profile complete; L3+ recorded interview with Zara pending (0/1). Not submitted.
+- [Alignerr](./work-packages/2026-12-20-alignerr-review/README.md): PARKED by owner. Profile complete; dashboard shows Continue, 0/1. Not submitted.
 
 - Dec 20 — [Branch](./work-packages/2026-12-20-branch/README.md) and [Oddball](./work-packages/2026-12-20-oddball/README.md): separate Greenhouse confirmations. Check Branch identity email now. Neither receipt is an offer.
 
