@@ -4,7 +4,7 @@ Last updated: 2026-12-20
 
 Documentation roles: use [Documentation Portfolio](https://pzg8794.github.io/Documentation-Portfolio/) (standalone Pages release d7138b0, public HTML and CSS verified). Match sample to task: MLADIS System #maintenance, MLADIS Portal #export, Quantum System #readme, Quantum Portal #guide, anonymized Web Application #qa. Omit LinkedIn wherever optional, including résumé headers. Keep research links separate.
 
-2026-12-20 latest — Nine confirmed submissions in this batch. Branch identity verification is separate. Alignerr PARKED by owner. Prioritize written samples and short forms without recorded screens. Name preference: Piter Garcia unless legal name is required. Earlier notes below are historical.
+2026-12-20 latest — Eleven confirmed submissions in this batch. Branch identity verification is separate. Alignerr PARKED by owner. Prioritize written samples and short forms without recorded screens. Name preference: Piter Garcia unless legal name is required. Earlier notes below are historical.
 
 2026-12-20 follow-up: Smartsheet and Meridial forms started, not submitted. Alignerr signup requires agreement review. Additional leads to revisit (not applications): [Testlio](https://www.testlio.com/join-the-community), [Test IO](https://test.io/become-a-tester), [Alignerr testing](https://www.alignerr.com/jobs/22aaaf98-6f0a-4fe9-a1eb-1c9b1e7463b0), [Alignerr document review](https://www.alignerr.com/jobs/c61bad51-8d1b-416b-b970-34942ccedfbf). No guaranteed assignments or health coverage assumed.
 
@@ -26,8 +26,9 @@ Prioritize one benefits-eligible job paired with compatible asynchronous assignm
 - [Piper technical writer](./work-packages/2026-12-20-piper-doc/README.md) — SUBMITTED, employer thank-you page verified. $50–75/h with benefits advertised, ET/CT hours.
 - [IT service manuals](./work-packages/2026-12-20-it-manuals/README.md) — PARKED by owner: both Upwork proposals unsent; no spending or retry. Manuals: worldwide, $15–20/h listed; fixed quote requested. Backup after [software guides](./work-packages/2026-12-20-software-guides/README.md).
 - [Argot](./work-packages/2026-12-20-argot/README.md) — SUBMITTED via RIT email; Sent verified.
-- [The Write Direction](./work-packages/2026-12-20-write-direction/README.md) — remote, self-scheduled; résumé prepared.
-- [Octopush](./work-packages/2026-12-20-octopush/README.md) — remote part/full-time; résumé prepared, check experience fit.
+- [The Write Direction](./work-packages/2026-12-20-write-direction/README.md) — SUBMITTED — technical documentation only. Thank-you page verified.
+- [Octopush](./work-packages/2026-12-20-octopush/README.md) — SUBMITTED — RIT Sent verified with résumé and three links.
+- [Expert Support](https://expertsupport.com/careers/) — US technical documentation roster, remote flexibility; senior focus, no guaranteed assignment or self-set hours. Not applied.
 - Hold Synergistech CRT-612 until application channel verified. Skip Rose 511881: onsite near Indianapolis.
 
 ### Documentation leads — Dec 20, not submitted
