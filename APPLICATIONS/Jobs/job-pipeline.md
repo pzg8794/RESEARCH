@@ -2,7 +2,9 @@
 
 Last updated: 2026-12-20
 
-Documentation roles: lead with one role-matched sample from the standalone DataScience/Documentation-Portfolio (local preview only). Prefer the QA runbook for support, the maintenance SOP for operations, the README for developer docs or the user guide for product help. Keep advanced research separate. Recommended: omit optional LinkedIn for routine roles; provide an accurate profile where required.
+Documentation roles: use [Documentation Portfolio](https://pzg8794.github.io/Documentation-Portfolio/) (standalone Pages release d7138b0, public HTML and CSS verified). Match sample to task: MLADIS System #maintenance, MLADIS Portal #export, Quantum System #readme, Quantum Portal #guide, anonymized Web Application #qa. Omit LinkedIn wherever optional, including résumé headers. Keep research links separate.
+
+2026-12-20 follow-up 2: Verified one-page -Docs PDFs with portfolio-only links. Smartsheet (#qa, #export) and Meridial (#readme, #maintenance) attachment names verified on live forms. Smartsheet optional LinkedIn cleared; Meridial requires it. Alignerr (#qa, #readme) ready locally; signup requires Terms, Privacy Policy and Release Agreement before upload. No new submissions. Preserve open drafts; attachment persistence after reload not established.
 
 2026-12-20 follow-up: Smartsheet and Meridial forms started, not submitted. Alignerr signup requires agreement review. Additional leads to revisit (not applications): [Testlio](https://www.testlio.com/join-the-community), [Test IO](https://test.io/become-a-tester), [Alignerr testing](https://www.alignerr.com/jobs/22aaaf98-6f0a-4fe9-a1eb-1c9b1e7463b0), [Alignerr document review](https://www.alignerr.com/jobs/c61bad51-8d1b-416b-b970-34942ccedfbf). No guaranteed assignments or health coverage assumed.
 
