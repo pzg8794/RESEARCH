@@ -26,6 +26,12 @@ Source boundaries: MLADIS architecture decision 0001 is a domain design, not a d
 
 ## Immediate Queue
 
+### Dec 20 — Additional project-based documentation
+
+- [DelftStack](./work-packages/2026-12-20-delftstack/README.md) — SENT, Python how-to application. Clarify trial compensation before accepting.
+- [LinuxHint](./work-packages/2026-12-20-linuxhint/README.md) — SENT, Git and CSV troubleshooting pitch. Budget requested. Both PDFs verified in RIT Sent. Async schedule unconfirmed.
+- [Baeldung Linux](https://www.baeldung.com/linux/contribution-guidelines) — lead only; paid tutorials, LinkedIn requested, verify contact before applying. [Bugfender](https://bugfender.com/blog/write-for-us/) — form only, not submitted. Skip Keploy for now (view-dependent pay).
+
 ### Dec 20 — Documentation, QA and programming
 
 - [Branch — Technical Writer](./work-packages/2026-12-20-branch/README.md) — SUBMITTED. US remote, regular meetings; $110–120k. Medical, dental and vision listed; employee costs and plan terms unverified.
