@@ -37,13 +37,13 @@ be Saved, with `SAVED` tracked separately from `SUBMITTED`.
 - [The Write Direction](./work-packages/2026-12-20-write-direction/README.md) — SUBMITTED — technical documentation only. Thank-you page verified.
 - [Octopush](./work-packages/2026-12-20-octopush/README.md) — SUBMITTED — RIT Sent verified with résumé and three links.
 - [Expert Support](./work-packages/2026-12-20-expert-support/README.md) — SENT, direct roster application verified; no assignment yet.
-- [Lighthouse](./work-packages/2026-12-20-lighthouse/README.md) — PREPARED, direct form, self-set hours but full-time.
-- [PEN Consultants](./work-packages/2026-12-20-pen-consultants/README.md) — HOLD, freelance technical reporting with client deadlines and interview.
+- [Lighthouse](./work-packages/2026-12-20-lighthouse/README.md) — SUBMITTED — employer confirmation verified. Full-time, self-set hours.
+- [PEN Consultants](./work-packages/2026-12-20-pen-consultants/README.md) — NOT SUBMITTED — original invitation missing; routing inquiry drafted only. Screened out Nabu Casa (Europe) and 360Learning (trilingual); no new verified US flexible match.
 - Hold Synergistech CRT-612 until application channel verified. Skip Rose 511881: onsite near Indianapolis.
 
 ## Confirmed completed actions
 
-Dec 20 batch: **12 confirmed sends/submissions including Expert Support roster, Alignerr and two Upwork proposals parked**. Full current queue and historical states: [job pipeline](job-pipeline.md). Do not reapply to confirmed roles.
+Dec 20 batch: **13 confirmed sends/submissions including Expert Support roster, Alignerr and two Upwork proposals parked**. Full current queue and historical states: [job pipeline](job-pipeline.md). Do not reapply to confirmed roles.
 
 - Dec 20 — [Smartsheet](./work-packages/2026-12-20-smartsheet/README.md) and [Meridial](./work-packages/2026-12-20-meridial/README.md): Greenhouse receipts verified; check Dec 23. [Evio](./work-packages/2026-12-20-evio/README.md): Greenhouse receipt verified, check Dec 28.
 - [Alignerr](./work-packages/2026-12-20-alignerr-review/README.md): PARKED by owner. Profile complete; dashboard shows Continue, 0/1. Not submitted.
