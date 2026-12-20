@@ -2,17 +2,23 @@
 
 Last updated: 2026-12-20
 
-Documentation roles: use [Documentation Portfolio](https://pzg8794.github.io/Documentation-Portfolio/) release 6ef14f4. Keep research links separate. Omit optional LinkedIn including résumé headers. Legacy fragment links redirect to project pages. Use direct links for new applications:
+Documentation roles: use [Documentation Portfolio](https://pzg8794.github.io/Documentation-Portfolio/) release d8d7c33. Keep research links separate. Omit optional LinkedIn including résumé headers. Legacy fragment links redirect to project pages. Use direct links for new applications:
 
-- [MLADIS System · SOP and archive recovery](https://pzg8794.github.io/Documentation-Portfolio/mladis-system.html)
-- [MLADIS Portal · CSV reconciliation](https://pzg8794.github.io/Documentation-Portfolio/mladis-portal.html)
+- [MLADIS System · platform architecture, domain contracts, three ERDs and archive recovery](https://pzg8794.github.io/Documentation-Portfolio/mladis-system.html)
+- [MLADIS Portal · calendar, staff entry, guest identity and CSV reconciliation](https://pzg8794.github.io/Documentation-Portfolio/mladis-portal.html)
 - [Quantum System · README and validation](https://pzg8794.github.io/Documentation-Portfolio/quantum-system.html)
 - [Quantum Portal · recorded user walkthrough](https://pzg8794.github.io/Documentation-Portfolio/quantum-portal.html)
 - [Anonymized web QA · keyboard and accessibility testing](https://pzg8794.github.io/Documentation-Portfolio/web-qa.html)
 
 Evidence for 60289e4: maintenance workspace QA (staff workflow, archive and verification); synthetic CSV example; saved P165 release validator and nativePrefix at 1k/5k/10k in the same matched position-4 trace; anonymized November 12 recovery timing and contrast comparison. Never infer route balance from the outcome CSV alone.
 
-Visual samples: maintenance design schema, guest relationship excerpt, experiment hierarchy, dashboard flow, and anonymized CRISP-DM review proposal. The developer and reader guides reuse the hosted RESEARCH-SOURCES.md inventory and checkpoint explanation as standalone excerpts. No links back to the research site. For documentation roles use the individual section anchors, not the research portal.
+Prior 6ef14f4 visual samples: maintenance design schema, guest relationship excerpt, experiment hierarchy, dashboard flow, and anonymized CRISP-DM review proposal. The developer and reader guides reuse the hosted RESEARCH-SOURCES.md inventory and checkpoint explanation as standalone excerpts. No links back to the research site. For documentation roles use the individual section anchors, not the research portal.
+
+Release d8d7c33: five navigable system maps, 29 chapter targets and 29 indexed figure placements. Use the project root for architecture; for a specific work sample link to #booking, #finance, #pyramid or #maintenance (system), #entry or #export (operations), #contract or #verify (experiments), #query or #guide (analysis), #access or #release (anonymized QA). No private links.
+
+Release check: signed-out desktop and phone-width Chromium opened all five maps, 29 nodes, diagram indexes and zoom/fit controls. All 34 changed files matched the deployed bytes. Print styles checked in emulation, not a physical print run.
+
+Source boundaries: MLADIS architecture decision 0001 is a domain design, not a deployment list. The transaction model describes a target; the selected relationship diagrams derive from model declarations. The operations guide uses staff entry, Calendar and directory QA. Quantum architecture uses the collection design and dashboard MVC contracts. Keep P100 playback regression separate from P165 histories. Web QA uses anonymized relationships, aggregate synthetic checks and review gates only.
 
 2026-12-20 latest — Seventeen confirmed sends/submissions plus one Civo editing inquiry (including Expert Support roster) in this batch. Branch identity verification is separate. Alignerr PARKED by owner. Prioritize written samples and short forms without recorded screens. Name preference: Piter Garcia unless legal name is required. Earlier notes below are historical.
 
