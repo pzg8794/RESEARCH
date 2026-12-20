@@ -4,7 +4,7 @@ Last updated: 2026-12-20
 
 Documentation roles: use [Documentation Portfolio](https://pzg8794.github.io/Documentation-Portfolio/) (standalone Pages release d7138b0, public HTML and CSS verified). Match sample to task: MLADIS System #maintenance, MLADIS Portal #export, Quantum System #readme, Quantum Portal #guide, anonymized Web Application #qa. Omit LinkedIn wherever optional, including résumé headers. Keep research links separate.
 
-2026-12-20 follow-up 2: Verified one-page -Docs PDFs with portfolio-only links. Smartsheet (#qa, #export) and Meridial (#readme, #maintenance) attachment names verified on live forms. Smartsheet optional LinkedIn cleared; Meridial requires it. Alignerr (#qa, #readme) ready locally; signup requires Terms, Privacy Policy and Release Agreement before upload. No new submissions. Preserve open drafts; attachment persistence after reload not established.
+2026-12-20 latest — Seven confirmed submissions in this batch. Branch identity verification is separate. Alignerr résumé uploaded; profile incomplete. Earlier notes below are historical.
 
 2026-12-20 follow-up: Smartsheet and Meridial forms started, not submitted. Alignerr signup requires agreement review. Additional leads to revisit (not applications): [Testlio](https://www.testlio.com/join-the-community), [Test IO](https://test.io/become-a-tester), [Alignerr testing](https://www.alignerr.com/jobs/22aaaf98-6f0a-4fe9-a1eb-1c9b1e7463b0), [Alignerr document review](https://www.alignerr.com/jobs/c61bad51-8d1b-416b-b970-34942ccedfbf). No guaranteed assignments or health coverage assumed.
 
@@ -14,12 +14,21 @@ Documentation roles: use [Documentation Portfolio](https://pzg8794.github.io/Doc
 
 - [Branch — Technical Writer](./work-packages/2026-12-20-branch/README.md) — SUBMITTED. US remote, regular meetings; $110–120k. Medical, dental and vision listed; employee costs and plan terms unverified.
 - [Oddball — QA/Test Engineer](./work-packages/2026-12-20-oddball/README.md) — SUBMITTED. Remote US; $90–120k. Comprehensive benefits advertised; medical plan not specified.
-- [Alignerr — Code Review Specialist](./work-packages/2026-12-20-alignerr-review/README.md) — VERIFY. $40–120/h advertised; asynchronous freelance 10–40 h/wk. No guaranteed work or verified employee benefits.
-- [Smartsheet — Software Engineer I](./work-packages/2026-12-20-smartsheet/README.md) — VERIFY. US remote eligible; subsidized medical, vision, dental for full-time.
+- [Alignerr — Code Review Specialist](./work-packages/2026-12-20-alignerr-review/README.md) — PROFILE IN PROGRESS. $40–120/h advertised; asynchronous freelance 10–40 h/wk. No guaranteed work or verified employee benefits.
+- [Smartsheet — Software Engineer I](./work-packages/2026-12-20-smartsheet/README.md) — SUBMITTED. US remote eligible; subsidized medical, vision, dental for full-time.
 - [Evio — Software Engineer (AWS / Python)](./work-packages/2026-12-20-evio/README.md) — SUBMITTED. Remote US $100–130k. 100% employee medical, dental, vision premiums and 50% dependent premiums advertised.
-- [Meridial — Backend Engineering Specialist](./work-packages/2026-12-20-meridial/README.md) — HOLD. Remote US freelance $8–65/hr; no assured insurance or task volume.
+- [Meridial — Backend Engineering Specialist](./work-packages/2026-12-20-meridial/README.md) — SUBMITTED. Remote US freelance $8–65/hr; no assured insurance or task volume.
 
 Prioritize one benefits-eligible job paired with compatible asynchronous assignments. Confirm outside-work rules, schedule, location and plan costs. Remote does not imply global authorization.
+
+### Documentation leads — Dec 20, not submitted
+
+- [Technical Writer for Software Guides and Documentation](./work-packages/2026-12-20-software-guides/README.md) — $12–32/hr, worldwide, under 30 hours/week for 3–6 months.
+- [Market Research and SOP Writing Specialist](./work-packages/2026-12-20-sop-research/README.md) — Worldwide part-time, long-term.
+- [Apify contributor program](./work-packages/2026-12-20-apify-writing/README.md) — $500 per qualifying article ready for publication.
+- [Real Python tutorial writer](./work-packages/2026-12-20-rp-tutorial/README.md) — Remote, per-project paid pilot.
+
+Screened out: Twilio Developer Voices closed to new applications; on-call documentation VA ($3–6.50/h) below target.
 
 ### Writer programs
 

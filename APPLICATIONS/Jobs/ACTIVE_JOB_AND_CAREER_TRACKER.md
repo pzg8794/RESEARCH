@@ -31,6 +31,11 @@ be Saved, with `SAVED` tracked separately from `SUBMITTED`.
 
 ## Confirmed completed actions
 
+Dec 20 batch: **7 confirmed submissions, 1 profile underway**. Full current queue and historical states: [job pipeline](job-pipeline.md). Do not reapply to confirmed roles.
+
+- Dec 20 — [Smartsheet](./work-packages/2026-12-20-smartsheet/README.md) and [Meridial](./work-packages/2026-12-20-meridial/README.md): Greenhouse receipts verified; check Dec 23. [Evio](./work-packages/2026-12-20-evio/README.md): Greenhouse receipt verified, check Dec 28.
+- [Alignerr](./work-packages/2026-12-20-alignerr-review/README.md): uploaded résumé and reached profile. Not an application receipt.
+
 - Dec 20 — [Branch](./work-packages/2026-12-20-branch/README.md) and [Oddball](./work-packages/2026-12-20-oddball/README.md): separate Greenhouse confirmations. Check Branch identity email now. Neither receipt is an offer.
 
 - Dec 20, 2026 — SUBMITTED / WAITING: [SigNoz technical writer](./work-packages/2026-12-20-signoz/README.md) and [Draft.dev writer network](./work-packages/2026-12-20-draft-dev/README.md). Employer forms, not Handshake. Both confirmed intake, neither offered work. See packages for follow-up dates.
