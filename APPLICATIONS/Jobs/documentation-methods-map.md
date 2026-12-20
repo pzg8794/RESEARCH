@@ -2,6 +2,14 @@
 
 Discovery baseline: [DataScience terms](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/README.md) · [Puzzle Plan](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Puzzle_Plan/README.md) · [Journals](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Journals/README.md) · [Evidence](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Evidence/README.md). These are source locators, not public portfolio destinations. Preserve separate professional systems and school records. No private portal, classroom record, client identifier or cross-site navigation in the public samples.
 
+## Technical writing portfolio · 2026-12-20
+
+[Portfolio f635e24](https://github.com/pzg8794/Documentation-Portfolio/commit/f635e2486f9dc90e4378933c8619b5087e627b37) · [Writing samples](https://pzg8794.github.io/Documentation-Portfolio/#samples) precede the [methods](https://pzg8794.github.io/Documentation-Portfolio/#methods). Replaced 24 question headings with tasks or named deliverables. The five project introductions now identify the audience and purpose of the guide. The 15 samples, existing diagram assets, anonymization and section IDs are preserved.
+
+Use the closest sample for each posting: [user guide · CSV export](https://pzg8794.github.io/Documentation-Portfolio/mladis-portal.html#export), [work order closeout SOP](https://pzg8794.github.io/Documentation-Portfolio/mladis-system.html#closeout), [developer README · release validation](https://pzg8794.github.io/Documentation-Portfolio/quantum-system.html#readme), [keyboard recovery runbook](https://pzg8794.github.io/Documentation-Portfolio/web-qa.html#qa), [inventory ERD](https://pzg8794.github.io/Documentation-Portfolio/mladis-system.html#fig-erd-inventory) or [troubleshooting · blank panels](https://pzg8794.github.io/Documentation-Portfolio/quantum-portal.html#query). Keep the methods index available for engineering depth.
+
+Verification: published HTML and methods stylesheet matched the local commit. All 339 internal fragment references resolved. Checked headings at 1420, 1024, 860, 390 and 320 px; exercised sample filtering, CSV, booking and README navigation at 1420 and 390 px. Verified five category URLs and all five legacy redirects. No browser warnings or errors.
+
 ## Documentation engineering · 2026-12-20
 
 [Portfolio d1d6c3f](https://github.com/pzg8794/Documentation-Portfolio/commit/d1d6c3f0b4a6327103c8837a7cf74cacaefe2132) · [Follow a change](https://pzg8794.github.io/Documentation-Portfolio/#process). Three cases reuse the existing diagrams and source guides. Each connects the requirement, design decision, acceptance procedure, release decision and maintenance record. Public pages contain no client identifiers, confidential source links or links to the operational portals.
