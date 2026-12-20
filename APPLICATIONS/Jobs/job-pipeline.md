@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-20
 
-Documentation roles: use [Documentation Portfolio](https://pzg8794.github.io/Documentation-Portfolio/) release d8d7c33. Keep research links separate. Omit optional LinkedIn including résumé headers. Legacy fragment links redirect to project pages. Use direct links for new applications:
+Documentation roles: use [Documentation Portfolio](https://pzg8794.github.io/Documentation-Portfolio/) release bb285ec (methods first; project maps retained from d8d7c33). Keep research links separate. Omit optional LinkedIn including résumé headers. Legacy fragment links redirect to project pages. [Internal source map](documentation-methods-map.md). Select the closest method: [Pyramid](https://pzg8794.github.io/Documentation-Portfolio/#pyramid), [CRISP-DM](https://pzg8794.github.io/Documentation-Portfolio/#crisp-dm), [OOP](https://pzg8794.github.io/Documentation-Portfolio/#oop), [MVC](https://pzg8794.github.io/Documentation-Portfolio/#mvc), [SDLC](https://pzg8794.github.io/Documentation-Portfolio/#sdlc), [quantum evaluation](https://pzg8794.github.io/Documentation-Portfolio/#quantum), [Puzzle Plan](https://pzg8794.github.io/Documentation-Portfolio/#puzzle-plan). Use the direct guides when a role requests a specific deliverable:
 
 - [MLADIS System · platform architecture, domain contracts, three ERDs and archive recovery](https://pzg8794.github.io/Documentation-Portfolio/mladis-system.html)
 - [MLADIS Portal · calendar, staff entry, guest identity and CSV reconciliation](https://pzg8794.github.io/Documentation-Portfolio/mladis-portal.html)

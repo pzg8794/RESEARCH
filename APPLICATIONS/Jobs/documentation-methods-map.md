@@ -1,0 +1,79 @@
+# Technical documentation: method-to-evidence map
+
+Discovery baseline: [DataScience terms](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/README.md) · [Puzzle Plan](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Puzzle_Plan/README.md) · [Journals](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Journals/README.md) · [Evidence](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Evidence/README.md). These are source locators, not public portfolio destinations. Preserve separate professional systems and school records. No private portal, classroom record, client identifier or cross-site navigation in the public samples.
+
+## Publication check
+
+[Public release bb285ec](https://github.com/pzg8794/Documentation-Portfolio/commit/bb285eceae8d47f2ced282df79efe4a796536e04) · [Live methods index](https://pzg8794.github.io/Documentation-Portfolio/). GitHub Pages built the release. Signed-out Chromium at 1280 and 390 pixels: six deployed HTML files and methods.css matched local source; 394 href occurrences checked across the pages, including repeated navigation. Checked Pyramid → Prepare → Pyramid, quantum evaluation → mediation → return, diagram zoom dialog, and five legacy entry fragments. No browser console errors. This is a documentation revision, not a change to applications already sent.
+
+## How to select an example
+
+| Strategy | Primary source | What the example supports / limit |
+|---|---|---|
+| Puzzle Plan | DataScience six-piece strategy; ED452B revised unit; CS & Inclusion P5 and OT3 A.1 | Same design, distinct questions about access and reasoning. Not measured classroom impact. |
+| Pyramid | MLADIS Historical Data Pyramid and ADR 0001; FairAgent contracts | Versioned evidence, reusable signals and action gates. Design scope is not a feature-completion claim. |
+| CRISP-DM | EDE498B journal; Research Command Center docs/diagrams/DATA_FLOW.md and PIPELINE_HIERARCHY.md | Data coverage, preparation, release. Anonymous web review is a plan. |
+| OOP / MVC | MLADIS docs/engineering/oop-mvc-contract.md; Booking, Finance & Portal diagrams; dashboard MVC | Separate object responsibilities from storage and display. |
+| SDLC | Anonymized interaction contracts, component regression reports, recovery scan | Simulated browser responses do not establish authenticated integration or assistive technology acceptance. |
+| Evaluation | GA paper study design; DSCI602 capstone; Quantum-Research-Exhibit RESEARCH-SOURCES.md and MEDIATION-SOURCES.md; CSCI739 results and verification | Framework vs. capstone; matched conditions, M1–3 replay, M4 retrospective assignment vs native history, kernel estimation. No claims about unobserved service. |
+| Decision thresholds | SaNDAI public seminar demo README and management walkthrough | Synthetic strategy example only; no recruitment results. |
+
+## Source snapshots for the guide
+
+These local Git commits identify the tracked source files read for this edition. They do not imply synchronization of entire source repositories.
+
+- MLADIS `fb5cb6113437cc78ab127d1d34da034e646e50b1` · `docs/data-store/pyramid-data-lifecycle.md`, `docs/engineering/oop-mvc-contract.md`
+- Research Command Center `fe020f1b668975099d49e7876baa0231604f944d` · `docs/diagrams/DATA_FLOW.md`, `docs/diagrams/PIPELINE_HIERARCHY.md`
+- Quantum exhibit `104c4a9fe522766510de6f1102dc557b344e7329` · `MEDIATION-SOURCES.md`, `RESEARCH-SOURCES.md`
+- Seminar demo `0d1060b1693ce7bcc76d7a8c6a28e4e24363000d` · `README.md`, `START-HERE.md`
+
+Consulted project threads individually. Method guidance came from MLADIS (stage responsibilities), GA main paper (matched policy evaluation), DSCI602 (framework vs capstone), CSCI739 (prediction task), UofR portfolios (reuse), web QA (simulated component boundary) and seminar organization (synthetic decision example). The separate GA operations response was not a scientific source.
+
+## Registry coverage
+
+42 materials entries (41 distinct school/course keys, EDF436 in two terms). RIT Semester3 has no numbered course in this list; [supporting material](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester3/RIT_Courses/README.md) stays separate. UofR Semester6 is the fifth actual term. These are index-level checks, not verification of every underlying artifact. Context entries do not justify publication or authorship claims.
+
+| School / stored term | Owning materials | Evidence lead or limit |
+|---|---|---|
+| RIT 1 | [DSCI633](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester1/RIT_Courses/DSCI633/Materials/README.md) | formatter provenance |
+| RIT 1 | [ISTE608](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester1/RIT_Courses/ISTE608/Materials/README.md) | homework records |
+| RIT 1 | [SWEN601](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester1/RIT_Courses/SWEN601/Materials/README.md) | graph / chessboard |
+| RIT 2 | [BIO630](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester2/RIT_Courses/BIO630/Materials/README.md) | BIOL630 · archive label only |
+| RIT 2 | [DSCI640](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester2/RIT_Courses/DSCI640/Materials/README.md) | network edges / OOP |
+| RIT 2 | [DSCI644](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester2/RIT_Courses/DSCI644/Materials/README.md) | collection and preparation |
+| RIT 2 | [WHWS14](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester2/RIT_Courses/WHWS14/Materials/README.md) | context |
+| RIT 3 | [ISTE780](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester3/RIT_Courses/ISTE780/Materials/README.md) | clinical project · separate from routing |
+| RIT 4 | [IDAI700](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester4/RIT_Courses/IDAI700/Materials/README.md) | ethics · retain citation hold |
+| RIT 4 | [WSHN700](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester4/RIT_Courses/WSHN700/Materials/README.md) | authorship records |
+| RIT 5 | [BIOL550](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester5/RIT_Courses/BIOL550/Materials/README.md) | BIOL650 · paper lineage |
+| RIT 5 | [DSCI601](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester5/RIT_Courses/DSCI601/Materials/README.md) | capstone bridge · separate proposal |
+| RIT 5 | [NUTR215](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester5/RIT_Courses/NUTR215/Materials/README.md) | dropped · exclude |
+| RIT 6 | [CSCI739](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester6/RIT_Courses/CSCI739/Materials/README.md) | audit · fixed-route kernel study |
+| RIT 6 | [DSCI602](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester6/RIT_Courses/DSCI602/Materials/README.md) | capstone · fairness and mediation |
+| UofR 1 | [ED405](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester1/UofR_Courses/ED405/Materials/README.md) | notes |
+| UofR 1 | [ED447](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester1/UofR_Courses/ED447/Materials/README.md) | notes |
+| UofR 1 | [ED451](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester1/UofR_Courses/ED451/Materials/README.md) | context |
+| UofR 1 | [EDE476](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester1/UofR_Courses/EDE476/Materials/README.md) | planning and narration |
+| UofR 1 | [EDE498A](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester1/UofR_Courses/EDE498A/Materials/README.md) | context |
+| UofR 2 | [ED400](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester2/UofR_Courses/ED400/Materials/README.md) | proficiency map |
+| UofR 2 | [ED415](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester2/UofR_Courses/ED415/Materials/README.md) | context |
+| UofR 2 | [ED452A](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester2/UofR_Courses/ED452A/Materials/README.md) | context |
+| UofR 2 | [EDE484A](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester2/UofR_Courses/EDE484A/Materials/README.md) | context |
+| UofR 2 | [EDE498B](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester2/UofR_Courses/EDE498B/Materials/README.md) | CRISP in Practice · missing values |
+| UofR 2 | [EDF410E](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester2/UofR_Courses/EDF410E/Materials/README.md) | context |
+| UofR 2 | [EDU437](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester2/UofR_Courses/EDU437/Materials/README.md) | context |
+| UofR 3 | [ED400A](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester3/UofR_Courses/ED400A/Materials/README.md) | course index |
+| UofR 3 | [ED452B](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester3/UofR_Courses/ED452B/Materials/README.md) | assessment design · revised unit |
+| UofR 3 | [EDE498C](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester3/UofR_Courses/EDE498C/Materials/README.md) | earlier unit draft |
+| UofR 3 | [EDF419A](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester3/UofR_Courses/EDF419A/Materials/README.md) | context |
+| UofR 3 | [EDF436](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester3/UofR_Courses/EDF436/Materials/README.md) | fieldwork records |
+| UofR 3 | [EDF447](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester3/UofR_Courses/EDF447/Materials/README.md) | context |
+| UofR 3 | [EDU442](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester3/UofR_Courses/EDU442/Materials/README.md) | AI professional development |
+| UofR 4 | [ED452C](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester4/UofR_Courses/ED452C/Materials/README.md) | course index |
+| UofR 4 | [EDE448](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester4/UofR_Courses/EDE448/Materials/README.md) | communication and behavior support |
+| UofR 4 | [EDU486](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester4/UofR_Courses/EDU486/Materials/README.md) | camp documentation |
+| UofR 4 | [EDU498](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester4/UofR_Courses/EDU498/Materials/README.md) | manuscript index |
+| UofR 6 | [EDE465CS](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester6/UofR_Courses/EDE465CS/Materials/README.md) | CS portfolio |
+| UofR 6 | [EDE465IN](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester6/UofR_Courses/EDE465IN/Materials/README.md) | Inclusion portfolio |
+| UofR 6 | [EDE477](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester6/UofR_Courses/EDE477/Materials/README.md) | reflection journal |
+| UofR 6 | [EDF436](https://github.com/pzg8794/DataScience/blob/2c65e640d94bbb3b823726488dc3a0a6b8bef488/Semesters/Semester6/UofR_Courses/EDF436/Materials/README.md) | fieldwork continuation |
