@@ -31,6 +31,8 @@ be Saved, with `SAVED` tracked separately from `SUBMITTED`.
 
 ## Confirmed completed actions
 
+- Dec 20, 2026 — SUBMITTED / WAITING: [SigNoz technical writer](./work-packages/2026-12-20-signoz/README.md) and [Draft.dev writer network](./work-packages/2026-12-20-draft-dev/README.md). Employer forms, not Handshake. Both confirmed intake, neither offered work. See packages for follow-up dates.
+
 | Item | Status | Evidence / next checkpoint |
 |---|---|---|
 | NeuroHire Healthcare Data Scientist | **SAVED AND APPLICATION SUBMITTED** | Submitted through Handshake Aug. 18 with the verified healthcare-focused resume; Handshake displayed `Application submitted!`. [Work package](./work-packages/2026-08-18-handshake-missed-tabs/README.md) |
@@ -67,7 +69,7 @@ be Saved, with `SAVED` tracked separately from `SUBMITTED`.
 
 ## Immediate action queue
 
-[Documentation-first queue](./job-pipeline.md#immediate-queue). Five writing/review leads screened; prioritize small asynchronous SGTech-style tasks. Eight earlier roles remain backups. No applications dispatched in this refresh.
+[Documentation-first queue](./job-pipeline.md#immediate-queue). Two submitted plus five earlier leads screened. Keep searching for small paid asynchronous SGTech-style tasks. Eight support/tutoring roles remain backups.
 
 - Dec 20: check existing Handshake AI account for paid assignments and resolution of the verification loop. Do not repeat onboarding. [Violet](./work-packages/2026-09-26-project-violet/README.md) and Ivy were interest only; no income assumed.
 - Dec 21: check prior replies before reviving Stride, RIT student work or writing consultant leads; verify continuing eligibility. Preserve submitted roles, saved drafts and recruiter history. No automatic reapplications.

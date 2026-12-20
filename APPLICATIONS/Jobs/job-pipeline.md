@@ -4,6 +4,8 @@ Last updated: 2026-12-20
 
 ## Immediate Queue
 
+**2026-12-20 — Submitted once, confirmation screens verified.** [SigNoz](./work-packages/2026-12-20-signoz/README.md) (check Dec 28) and [Draft.dev](./work-packages/2026-12-20-draft-dev/README.md) (check Jan 19). No paid assignment yet. Do not reapply. Honeybadger explicitly not seeking authors; DigitalOcean pause notice conflicts with older pay copy. Neither counted.
+
 **Documentation first — Dec 20–23.** Use the [SGTech Documentation Writer application](./work-packages/2026-08-26-rit-student-government-tech/README.md) as a 4–8 h/week scope benchmark, not a current vacancy. Seek paid README repairs, setup checks, screenshots, SOPs from recordings, FAQ edits and release notes. Prefer written briefs, no calls or core hours, bounded revisions and agreed payout. No listing below yet confirms both unrestricted geography and fully flexible hours.
 
 | Posting | Assessment | Terms |
