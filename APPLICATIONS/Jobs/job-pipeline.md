@@ -30,7 +30,9 @@ Source boundaries: MLADIS architecture decision 0001 is a domain design, not a d
 
 - [DelftStack](./work-packages/2026-12-20-delftstack/README.md) — SENT, Python how-to application. Clarify trial compensation before accepting.
 - [LinuxHint](./work-packages/2026-12-20-linuxhint/README.md) — SENT, Git and CSV troubleshooting pitch. Budget requested. Both PDFs verified in RIT Sent. Async schedule unconfirmed.
-- [Baeldung Linux](https://www.baeldung.com/linux/contribution-guidelines) — lead only; paid tutorials, LinkedIn requested, verify contact before applying. [Bugfender](https://bugfender.com/blog/write-for-us/) — form only, not submitted. Skip Keploy for now (view-dependent pay).
+- [Baeldung Linux](./work-packages/2026-12-20-baeldung/README.md) — SUBMITTED, confirmation verified. [Bugfender](./work-packages/2026-12-20-bugfender/README.md) — FILLED, future form absent, not submitted. Skip Keploy (view-dependent pay).
+- [StorageFlow](https://storage-flow.com/careers/technical-writer-customer-advocate) — new lead only. Remote 10–15 h/week, flexible, help docs plus occasional onboarding calls. Rate undisclosed. Use MLADIS operations guide.
+- [Agentplace](https://agentplace.io/careers/technical-writer) — new lead only. Remote flexible contract; published agent and guide test required. Confirm free access before any work. No paid plan.
 
 ### Dec 20 — Documentation, QA and programming
 
