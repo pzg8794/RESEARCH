@@ -1,8 +1,27 @@
 # Job Pipeline
 
-Last updated: 2026-08-04
+Last updated: 2026-12-20
 
 ## Immediate Queue
+
+US remote, not submitted. Dates are preparation targets (ET), not closing dates. Employer feeds checked Dec 20. Confirm NY hiring, schedule, earliest start and first payroll date; none promise immediate income.
+
+| Target | Employer / direct posting | Advertised USD | Evidence & next step |
+| --- | --- | --- | --- |
+| Dec 20 | [Sift – Customer Support Specialist](https://jobs.ashbyhq.com/sift/e2d59988-60e4-45ba-8f60-ca9b7ddb8208) | $50–80k; full-time, shift TBD | [Prepare](./work-packages/2026-12-20-sift/README.md) |
+| Dec 20 | [PerfectServe – Support Specialist – Tier 1](https://job-boards.greenhouse.io/perfectserve/jobs/6293522004) | $19/h + differentials; full-time | [Prepare](./work-packages/2026-12-20-perfectserve/README.md) |
+| Dec 21 | [Two Chairs – Care Coordinator](https://job-boards.greenhouse.io/twochairs/jobs/8953800002) | $47,005–55,300 expected offer; full-time | [Prepare](./work-packages/2026-12-20-two-chairs/README.md) |
+| Dec 21 | [Think Academy – 1-on-1 Math Tutor (U.S. Online)](https://job-boards.greenhouse.io/thinkacademyus/jobs/7989386003) | $25/h; part-time, student bookings only | [Supplemental](./work-packages/2026-12-20-think-academy/README.md) |
+| Dec 22 | [Array – User Support Specialist](https://job-boards.greenhouse.io/array/jobs/6144488004) | $55k+; full-time, shift TBD | [Verify fit](./work-packages/2026-12-20-array/README.md) |
+| Dec 22 | [OnBoard – Customer Support Specialist I](https://job-boards.greenhouse.io/onboardmeetings/jobs/6280807004) | Pay undisclosed; weekdays plus on-call | [Verify fit](./work-packages/2026-12-20-onboard/README.md) |
+| Dec 23 | [OpenRouter – Scaled Support Specialist](https://jobs.ashbyhq.com/openrouter/89ff6b47-ba08-4418-b24b-c136dbf2ef82) | $115–140k; full-time, shift TBD | [Verify fit](./work-packages/2026-12-20-openrouter/README.md) |
+| Hold | [Sirona Medical – Application Support Specialist – Weekend Nights](https://job-boards.greenhouse.io/sironamedical/jobs/4757920005) | $30–36/h; full-time nights | [Hold](./work-packages/2026-12-20-sirona/README.md) |
+
+Dec 23: check receipts, replace dead links and add fresh support or education roles. Dec 27 and weekly thereafter: review employer pages, move submitted roles to the tracker, follow employer timelines and replenish to five viable unsent roles. No automatic outreach.
+
+## Historical immediate queue — August 4 (21 rows, inactive)
+
+Do not apply from this snapshot. Recovery Audit, Tech Rise and Health Data Max already submitted; Solü and LearningMate deadlines passed. Six Jobot pages still resolve by title, not proof of hiring. Match recruiter threads and receipts first. Handshake AI status superseded by the [tracker](./ACTIVE_JOB_AND_CAREER_TRACKER.md). Other entries require fresh evidence, not assumed closed.
 
 | Priority | Employer / opportunity | Work model and compensation | Fit | Status | Next action |
 | --- | --- | --- | --- | --- | --- |
@@ -46,7 +65,7 @@ Last updated: 2026-08-04
 | Together for Youth - Education Specialist Senior | Job unavailable | Marked not interested on 2026-07-23 |
 | Brains & Motion Education - Summer Camp Instructor, Lemon Grove, CA | Job unavailable and location incompatible before December | Marked not interested on 2026-07-23 |
 
-## Follow-Up Dates
+## Historical follow-up dates — not current tasks
 
 - 2026-08-03: Recovery Audit Solutions received the 10-hour/week, August 15,
   and Monday/Wednesday/Friday availability note. Do not duplicate it.

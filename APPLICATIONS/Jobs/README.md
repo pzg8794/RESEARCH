@@ -1,5 +1,7 @@
 # Job Search Operations
 
+**December 20, 2026:** Start with the [current remote income queue](./job-pipeline.md#immediate-queue) and [tracker](./ACTIVE_JOB_AND_CAREER_TRACKER.md#immediate-action-queue). Older dated lists are historical, not current application instructions.
+
 This directory is the public-safe control center for employment opportunities,
 applications, recruiter conversations, and follow-up work.
 

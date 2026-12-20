@@ -1,6 +1,6 @@
 # Active Job and Career Tracker
 
-Last reconciled: 2026-08-26
+Remote queue refreshed: 2026-12-20. Historical actions last reconciled August 26.
 
 ## Operating rule
 
@@ -66,6 +66,14 @@ be Saved, with `SAVED` tracked separately from `SUBMITTED`.
 | WRP Application 101 | **REGISTRATION APPROVED AUG. 26** | Registered for Sep. 9, 2026, 3:00–4:30 PM ET. This is a training-session registration only; the separate WRP/federal application remains unsubmitted. [WRP work package](./work-packages/2026-08-17-wrp-follow-up/README.md) |
 
 ## Immediate action queue
+
+[Current remote queue and eight employer work packages](./job-pipeline.md#immediate-queue). First: Sift, PerfectServe, Two Chairs. No applications dispatched in this refresh.
+
+- Dec 20: check existing Handshake AI account for paid assignments and resolution of the verification loop. Do not repeat onboarding. [Violet](./work-packages/2026-09-26-project-violet/README.md) and Ivy were interest only; no income assumed.
+- Dec 21: check prior replies before reviving Stride, RIT student work or writing consultant leads; verify continuing eligibility. Preserve submitted roles, saved drafts and recruiter history. No automatic reapplications.
+- The 24 legacy action rows below are parked, not all expired. Non-job obligations retain their separate records.
+
+## Historical action queue — August 26
 
 | Priority | Item | Current evidence status | Next action |
 |---|---|---|---|
