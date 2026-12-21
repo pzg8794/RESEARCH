@@ -32,7 +32,9 @@ Source boundaries: MLADIS architecture decision 0001 is a domain design, not a d
 - [LinuxHint](./work-packages/2026-12-20-linuxhint/README.md) — SENT, Git and CSV troubleshooting pitch. Budget requested. Both PDFs verified in RIT Sent. Async schedule unconfirmed.
 - [Baeldung Linux](./work-packages/2026-12-20-baeldung/README.md) — SUBMITTED, confirmation verified. [Bugfender](./work-packages/2026-12-20-bugfender/README.md) — FILLED, future form absent, not submitted. Skip Keploy (view-dependent pay).
 - [StorageFlow](./work-packages/2026-12-20-storageflow/README.md) — SENT Dec 20. RIT Sent and tailored PDF verified. Flexible 10–15 hours, occasional calls. Check Dec 28.
-- [Agentplace](https://agentplace.io/careers/technical-writer) — HOLD. [Pricing](https://agentplace.io/pricing): $9 trial auto-renews at $49/month. Must publish a Luna agent for a real business and write a screenshot guide. Ask hiring team about free no-card access before starting. No trial, outreach or application.
+- [Agentplace](https://agentplace.io/careers/technical-writer) — 2026-12-20 free no-card Luna assessment access requested; RIT Sent verified. Await reply; no trial or application. [Pricing](https://agentplace.io/pricing): $9 trial renews at $49/month.
+- [DATAL Projects](https://datalprojects.com/careers/technical-writer-open-application) — Priority new lead, Dec 20. Contractor form opens. Worldwide, own schedule, free, 4–6 hour paid trial if selected. PHP 3,000–40,000/project; no guaranteed work. Offer MLADIS handoff and Quantum README for software documentation only. Not applied.
+- [Civo](https://www.civo.com/write-for-us) — Secondary pitch lead, technical how-to guides, PayPal option after publication. Confirm timeline and free environment before work. Not pitched.
 - Flex screen Dec 20: [Handshake](https://joinhandshake.com/ai/opportunities/technical-writing-expert/) still advertises async documentation evaluation, no minimum; existing lead, not a guaranteed assignment. [HostDare](https://www.hostdare.com/docs/write-for-us/) discretionary pay and [Kubezilla](https://kubezilla.io/write-for-kubezilla/) no verified rate: hold. Deepnote and Cracken writer results absent from current employer job feeds.
 
 ### Dec 20 — Documentation, QA and programming
@@ -81,7 +83,7 @@ Screened out: Twilio Developer Voices closed to new applications; on-call docume
 
 | Posting | Assessment | Terms |
 | --- | --- | --- |
-| [Handshake AI — Technical Writers](https://joinhandshake.com/ai/opportunities/technical-writing-expert/) | [First schedule match](./work-packages/2026-12-20-hai-writing/README.md) | Async, no minimum; up to $100/h by project, no guaranteed placement |
+| [Handshake AI — Technical Writers](https://joinhandshake.com/ai/opportunities/technical-writing-expert/) | [Authorized; browser unavailable, not submitted](./work-packages/2026-12-20-hai-writing/README.md) | Async, no minimum; up to $100/h by project, no guaranteed placement |
 | [Grow Therapy — Specialist III, Knowledge Base](https://jobs.ashbyhq.com/grow-therapy/15f23301-56d0-47ce-9e49-7fb0bbaa8b8b) | [Closest duties; backup](./work-packages/2026-12-20-grow-kb/README.md) | Remote full-time $60–65k; hours and work countries unconfirmed |
 | [Real Python — Python + AI Content Specialist](https://realpython.com/jobs/ai-content-specialist/) | [Project backup](./work-packages/2026-12-20-rp-ai/README.md) | Paid trial and project rate undisclosed; monthly tutorials and weekly commitment |
 | [Wizard on Demand — Technical Content Writer](https://www.wizardondemand.com/careers/technical-content-writer) | [Hold](./work-packages/2026-12-20-wizard-doc/README.md) | Freelance, pay unknown; 3–5 years software experience |
