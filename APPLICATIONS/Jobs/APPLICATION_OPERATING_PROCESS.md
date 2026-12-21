@@ -118,6 +118,20 @@ source. Do not silently choose the more favorable version.
 
 ## Role-specific emphasis
 
+### Industry-first positioning (owner direction, 2026-12-20)
+
+For software, data and documentation roles, tailor the scope of work, not the
+applicant's seniority. Lead the résumé and first outreach (including access
+inquiries) with relevant paid engineering experience and concrete evidence.
+For example, pair VEDADATA production data checks or VIOME ML preparation
+with the MLADIS workflow, API test or developer guide relevant to the brief.
+Keep graduate research and education as supporting evidence. Preserve actual
+titles, dates and current enrollment; never invent senior titles or metrics.
+Use the documentation portfolio first; add the public research exhibit when
+relevant or requested. Check the first screen and the email independently:
+can a reader see professional experience without opening a link? Do not infer
+an employer's reasoning from an academic address or change accounts by default.
+
 ### Education and curriculum
 
 Lead with K-12 computer-science preparation, K-5 placement, middle-school
