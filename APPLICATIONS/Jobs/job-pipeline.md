@@ -1,6 +1,13 @@
 # Job Pipeline
 
-Last updated: 2026-12-20
+Dec 23, 2026 — Direct remote applications, no fees. Check replies Dec 30:
+- [DeepSight — Research Engineer](./work-packages/2026-12-23-deepsight/README.md) — SENT, verified in RIT Sent; no acknowledgment yet.
+- [Halo — Lead Technical Writer](./work-packages/2026-12-23-halo/README.md) — SENT, verified in RIT Sent; no acknowledgment yet.
+- [Meridial — Python Coding Specialist - Freelance AI Trainer Project](./work-packages/2026-12-23-python/README.md) — SUBMITTED, Greenhouse confirmed.
+
+Last updated: 2026-12-23
+
+Dec 23 — Logical Clocks, Technical Writer – Remote: SUBMITTED, receipt verified on employer form (“Thanks for submitting your application.”). Supersedes Dec 20. Résumé, cover letter and portfolio with three writing samples. No fee. Compensation and hours unconfirmed. Do not reapply.
 
 Dec 20 — Zero-cost documentation follow-up:
 

@@ -1,6 +1,13 @@
 # Active Job and Career Tracker
 
+Dec 23, 2026 — Direct remote applications, no fees. Check replies Dec 30:
+- [DeepSight — Research Engineer](./work-packages/2026-12-23-deepsight/README.md) — SENT, verified in RIT Sent; no acknowledgment yet.
+- [Halo — Lead Technical Writer](./work-packages/2026-12-23-halo/README.md) — SENT, verified in RIT Sent; no acknowledgment yet.
+- [Meridial — Python Coding Specialist - Freelance AI Trainer Project](./work-packages/2026-12-23-python/README.md) — SUBMITTED, Greenhouse confirmed.
+
 Remote queue refreshed: 2026-12-20. Historical actions last reconciled August 26.
+
+2026-12-23 — [Logical Clocks — Technical Writer, Remote](https://www.logicalclocks.com/job-positions/technical-writer-remote): SUBMITTED; employer form confirmed receipt. See job-pipeline.md. Await reply; no duplicate.
 
 ## Operating rule
 
