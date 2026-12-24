@@ -1,5 +1,10 @@
 # Job Pipeline
 
+Dec 23, 2026 — Round 3, fully remote only. SENT via RIT with verified attachments, no fees. Check Dec 30. Supersedes CRT-612 channel hold; availability unconfirmed.
+- [Mokarran Industries — Part-time Python Developer](./work-packages/2026-12-23-mokarran/README.md) — contingent on funding, mid-2027.
+- [Springshare — AI/ML Developer](./work-packages/2026-12-23-springshare/README.md)
+- [Synergistech — Contract Technical Writer](./work-packages/2026-12-23-crt612/README.md)
+
 Dec 23, 2026 — Round 2, no fees. SENT via RIT, each matching PDF verified. Check Dec 30 for replies; not employer confirmations.
 - [Computational Co — Research Engineer](./work-packages/2026-12-23-computational/README.md)
 - [Data Surge — Full Stack Engineer](./work-packages/2026-12-23-datasurge/README.md)
