@@ -1,5 +1,10 @@
 # Job Pipeline
 
+Dec 23, 2026 — Round 2, no fees. SENT via RIT, each matching PDF verified. Check Dec 30 for replies; not employer confirmations.
+- [Computational Co — Research Engineer](./work-packages/2026-12-23-computational/README.md)
+- [Data Surge — Full Stack Engineer](./work-packages/2026-12-23-datasurge/README.md)
+- [Paramint — Technical Writer](./work-packages/2026-12-23-paramint/README.md)
+
 Dec 23, 2026 — Direct remote applications, no fees. Check replies Dec 30:
 - [DeepSight — Research Engineer](./work-packages/2026-12-23-deepsight/README.md) — SENT, verified in RIT Sent; no acknowledgment yet.
 - [Halo — Lead Technical Writer](./work-packages/2026-12-23-halo/README.md) — SENT, verified in RIT Sent; no acknowledgment yet.
