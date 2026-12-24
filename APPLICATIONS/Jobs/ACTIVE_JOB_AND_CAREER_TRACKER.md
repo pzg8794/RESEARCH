@@ -1,5 +1,13 @@
 # Active Job and Career Tracker
 
+Dec 23, 2026 — Round 4. RIT Sent verified once per attached résumé; no employer acceptance or immediate start confirmed. Remote only, no fees requested. Independent Viber review unavailable.
+- [Don't Use This Code — Technical Lead — scientific research tooling](./work-packages/2026-12-23-dutc/README.md) — research support and instruction.
+- [DocsDocs Technologies — Software Engineer (AI / Automation)](./work-packages/2026-12-23-docsdocs/README.md)
+- [CVAT — Technical Writer](./work-packages/2026-12-23-cvat/README.md)
+- Delivery failures supersede Sent: Nuro, DeepSight, Civo, AppFlowy. Do not resend to failed addresses.
+- Meridial: Dec 21 location restriction predates Python application; Dec 23 next steps flagged by RIT. Verify directly before providing information.
+- Private calendar checks 10am ET Dec 24 (exceptions), 28 (Dec 20 cohort), 30 (Dec 23 cohort).
+
 Dec 23, 2026 — Round 3, fully remote only. SENT via RIT with verified attachments, no fees. Check Dec 30. Supersedes CRT-612 channel hold; availability unconfirmed.
 - [Mokarran Industries — Part-time Python Developer](./work-packages/2026-12-23-mokarran/README.md) — contingent on funding, mid-2027.
 - [Springshare — AI/ML Developer](./work-packages/2026-12-23-springshare/README.md)

@@ -1,5 +1,7 @@
 # Meridial — Backend Engineering Specialist
 
+2026-12-23 update: Dec 21 location restriction; confirm eligibility directly.
+
 2026-12-20 · [Employer source](https://job-boards.eu.greenhouse.io/agency/jobs/4661538101) · SUBMITTED. Not Handshake. No firm start or cutoff verified.
 
 Remote US freelance $8–65/hr; no assured insurance or task volume.

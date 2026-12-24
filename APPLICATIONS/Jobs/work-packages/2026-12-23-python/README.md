@@ -1,5 +1,7 @@
 # Meridial — Python Coding Specialist - Freelance AI Trainer Project
 
+2026-12-23 update: RIT flagged Dec 23 next steps. Earlier location restriction not a decision on this role. Verify directly.
+
 2026-12-23 • [Employer posting](https://job-boards.greenhouse.io/agency/jobs/4633525101) • Direct, outside Handshake. No application fee, start date or deadline shown. 
 
 Meridial, remote US contract, advertised $8–65/hour; no guaranteed hours or benefits. Existing equipment required. Python production validation (VEDADATA), 135 synthetic petitions with page-two failure (RIT), ML preparation (VIOME). Distinct from backend 4661538101. No rate accepted.
