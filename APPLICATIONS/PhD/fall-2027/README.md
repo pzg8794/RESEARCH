@@ -1,5 +1,7 @@
 # Fall 2027 US PhD Application Dashboard
 
+**December 26 — Additional recommendation requests verified.** [NYU CDS](programs/nyu-data-science.md) and [CMU HCII](programs/cmu-hcii.md) each show three submitted recommendations and one additional request sent December 26. No exclusions or reminders. Await the fourth letter at each school; neither receipt nor consideration is confirmed for the additional letters. Check the live rosters before any follow-up.
+
 **December 17 — Standing [recommender packet rule](../CV_PROCESS_RULES.md#recommender-packets).** Private v3 review set: 23 program–writer combinations across RIT CIS, Rochester CS, CMU HCII, NYU CDS, MIT SES, UW Information Science and Warner. Each includes the program CV, research interests, unsigned template and personal note. UW retains its historical CV; refresh before new outreach. Planning, reserve and existing-request statuses are distinct. No invitations or letters dispatched by this preparation pass.
 
 **December 17 — CMU HCII and NYU CDS recommendation support.** Verified a single reply in Sent with both program-specific CVs and distinct research summaries. The earlier template was for Warner only. This is not a portal receipt. Keep existing requests active; check receipt and late-letter eligibility before any additional invitation.

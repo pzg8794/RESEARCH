@@ -1,5 +1,7 @@
 # NYU Center for Data Science PhD
 
+**December 26, 2026 — Recommendation check.** The reopened GSAS list showed the three earlier letters submitted and one new fourth entry marked “Sent to recommender on December 26.” The additional letter is pending. Do not repeat the invitation. Earlier entries below describe their original dates.
+
 Checked: 2026-12-05 official fee notice and verified admissions follow-up; requirements retain their earlier verification date.
 
 Portfolio role: high-fit reach

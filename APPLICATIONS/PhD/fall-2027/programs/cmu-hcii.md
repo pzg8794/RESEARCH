@@ -1,5 +1,7 @@
 # Carnegie Mellon Human-Computer Interaction PhD
 
+**December 26, 2026 — Recommendation check.** The reopened HCI PhD checklist showed three received letters and a fourth marked Awaiting, sent December 26. The recommendations table independently showed Requested = Yes and Submitted blank. No second request was sent after the initial display error.
+
 **December 9 submission confirmed:** The applicant completed the signature, and the portal showed the Fall 2027 HCI PhD application with a December 9 submission date. The SCS Graduate Admissions confirmation email arrived at 6:12 a.m. ET. Initial status: **Awaiting Payment**, with the participant-program waiver not yet posted. No second submission and no payment. Recheck the waiver in Application Management after the approximately 15-minute processing window. The original receipt reference and portal evidence are retained privately.
 
 **December 9 owner-approved supplement set:** [Packet and verification record](../../application-materials/2026-12-09-cmu-hcii-packet-status.md). Application Materials now contains the RIT ASL M.S. project poster, the ISTE780 Phase 4 coursework report, and the existing quantum-routing capstone poster. Saved and reopened all three entries and verified the new PDF previews. BIO614 and the standalone Quantum & AI report remain in the private portfolio, not in the CMU upload set. The CV, statement, and public exhibit link are unchanged. Review still lists only the applicant signature; no signature, payment, or submission.
