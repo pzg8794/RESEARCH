@@ -29,6 +29,20 @@ Every artifact uses this structure:
 
 ---
 
+## Preprint preparation — 2026-12-26
+
+- Link / Filename: Private review archive; no public paper links.
+- Type: Two independent manuscript packages.
+- Category: RNA v8 (q-bio.BM); CSCI739 v4 (quant-ph).
+- Status: Private — prepared for author review, neither submitted nor published.
+- Public/Private: Tracker only. Manuscripts, source bundles and reviews stay private.
+- Summary: Separate arXiv previews planned for December 28. Recommended for each: arXiv.org perpetual, non-exclusive license 1.0, subject to author confirmation.
+- Why this matters for PhD applications: Distinguishes research in preparation from published work.
+- Related code: Reproducibility scripts in the private packages.
+- Related papers: CSCI739 is separate from the capstone and GA manuscripts.
+- GitHub target path: MASTER_RESEARCH_INDEX.md (status only).
+- Next action: Check registration, review each preview and stop before submission.
+
 ## 0. Applications Portfolio Infrastructure
 
 ---
