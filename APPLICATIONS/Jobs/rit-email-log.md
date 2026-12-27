@@ -1,6 +1,10 @@
 # RIT Career Email Log
 
-Last updated: 2026-12-16
+Last updated: 2026-12-27
+
+## December 27 — Graduate funding coordination
+
+RIT responded December 17. Followed up with RIT and contacted Rochester separately on December 27. Both messages verified in the respective Sent folders. Await both offices’ guidance; no funding change or payment authorized. Details remain in private Drive and university mail.
 
 ## December 16 — Graduate funding follow-up
 
