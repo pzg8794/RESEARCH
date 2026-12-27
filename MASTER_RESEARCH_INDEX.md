@@ -32,9 +32,9 @@ Every artifact uses this structure:
 ## Preprint preparation — 2026-12-27
 
 - Link / Filename: Private review archive; no public paper links.
-- Type: Three separate manuscript packages.
-- Category: RNA v8 (q-bio.BM); CSCI739 v4 (quant-ph); DSCI633 v4 (stat.AP recommended).
-- Status: Private — prepared for author review, none submitted or published. DSCI633 rights and attribution review recorded privately; confirm no conflicting agreements before release.
+- Type: Four separate manuscript packages.
+- Category: RNA v8 (q-bio.BM); CSCI739 v4 (quant-ph); DSCI633 v4 (stat.AP recommended); ISTE780 v4 illustrated (stat.ME recommended).
+- Status: Private — prepared for author review, none submitted or published. DSCI633 and ISTE780 rights reviews recorded privately; confirm no conflicting agreements before release. Use the illustrated ISTE780 edition only for preview; it is a separate methods study from RNA v8.
 - Public/Private: Tracker only. Manuscripts, source bundles and reviews stay private.
 - Summary: Separate arXiv previews planned for December 28. Recommended for each: arXiv.org perpetual, non-exclusive license 1.0, subject to author confirmation.
 - Why this matters for PhD applications: Distinguishes research in preparation from published work.
