@@ -32,9 +32,9 @@ Every artifact uses this structure:
 ## Preprint preparation — 2026-12-27
 
 - Link / Filename: Private review archive; no public paper links.
-- Type: Four separate manuscript packages.
-- Category: RNA v9 reviewed (q-bio.BM); CSCI739 v5 reviewed (quant-ph); DSCI633 v5 reviewed (stat.AP recommended); ISTE780 v6 visual (stat.ME recommended).
-- Status: Private — prepared for author review, none submitted or published. DSCI633 and ISTE780 rights reviews recorded privately; confirm no conflicting agreements before release. Independent numerical review reproduced all three Figure 8 panels. Use the reviewed visual editions for the other three previews. Checked RNA influence, quantum screening costs and clinical queue overlap. ISTE780 remains separate from RNA.
+- Type: Five separate manuscript packages.
+- Category: RNA v9 reviewed (q-bio.BM); CSCI739 v5 reviewed (quant-ph); DSCI633 v5 reviewed (stat.AP recommended); ISTE780 v6 visual (stat.ME recommended); DSCI601 clinical v3 (cs.CY recommended).
+- Status: Private — author review only; none submitted or published. Rights checks for DSCI633, ISTE780 and DSCI601 recorded privately; confirm agreement and venue terms before release. Retain the reviewed visual editions and the independent ISTE780 Figure 8 checks. ISTE780 remains separate from RNA. DSCI601 v3 is an independent fixed-capacity screening study; distinguish it from the bandit proposal, GA work and any future clinical capstone extension. Document overlap and contributions before reuse.
 - Public/Private: Tracker only. Manuscripts, source bundles and reviews stay private.
 - Summary: Separate arXiv previews planned for December 28. Recommended for each: arXiv.org perpetual, non-exclusive license 1.0, subject to author confirmation.
 - Why this matters for PhD applications: Distinguishes research in preparation from published work.
