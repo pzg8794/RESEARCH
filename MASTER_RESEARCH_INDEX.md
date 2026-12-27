@@ -701,6 +701,13 @@ Every artifact uses this structure:
 
 ## 4. Computer Graphics
 
+### ASL-2015 v12 — retrospective sign recognition audit
+- **Category:** Computer vision / educational accessibility
+- **Status:** Private, not submitted. December 28 review only.
+- **Summary:** Historical prototype reconstruction and separate signer-held-out representation analysis.
+- **Next action:** Resolve archival media permissions before any release. Keep paper, sources and evidence private.
+
+
 ---
 
 ### Computer Graphics I (PDF)
