@@ -169,6 +169,11 @@ Every artifact uses this structure:
 
 ## 1. Artificial Intelligence / AI + Education
 
+### SOPHIE v9 — independent text scoring audit
+- **Status:** Private author review, December 28. Not submitted.
+- **Scope:** Language evaluation and speaker-disjoint validation; not a deployed platform assessment.
+- **Next action:** Confirm source terms and author rights before release. Keep manuscript, portal and supporting materials private.
+
 ---
 
 ### AI as a Partner – Project Lesson
