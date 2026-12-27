@@ -33,9 +33,9 @@ Every artifact uses this structure:
 
 - Link / Filename: Private review archive; no public paper links.
 - Type: Nine separate manuscript packages.
-- Category: RNA v13 (q-bio.BM); CSCI739 Fidelity v9 (quant-ph); DSCI633 v9 (stat.AP); ISTE780 v10 (stat.ME); DSCI601 clinical v7 (cs.CY); EQUITAS v8 (stat.ME); Big Data Medical Diagnosis v8 (stat.AP); ASL-2015 v12 (cs.CV); AI Audits v12 (cs.CY). Recommendations only.
-- Status: Private previews only. Reviewed eight redesigned appendices and corrected pagination across 52 pages. Verified fresh archive builds against PDF text, selected calculations and 17 owner-only Drive copies by SHA-256. December 28 review reminder updated and verified. ASL-2015 v12 unchanged and on hold.
-- Next: Author review of revised papers, including DSCI633 turnover denominators and EQUITAS verification bounds. AI Audits excludes previously flagged case; retain v9 hold. Confirm rights, attribution, disclosure, sponsor, overlap and venue requirements. No publication or submission.
+- Category: RNA v14 (q-bio.BM); CSCI739 Fidelity v10 (quant-ph); DSCI633 v10 (stat.AP); ISTE780 v11 (stat.ME); DSCI601 clinical v8 (cs.CY); EQUITAS v9 (stat.ME); Big Data Medical Diagnosis v9 (stat.AP); ASL-2015 v12 (cs.CV); AI Audits v13 (cs.CY). Recommendations only.
+- Status: Private previews only. Eight fresh builds matched PDF text. Reviewed 59 pages, 24 appendix sections, 561 numeric matrix cells and 29 clinical intervals. Targeted reproduction only, not a full refit or independent acceptance. Verified 17 owner-only Drive files by SHA-256 and December 28 review reminder. ASL-2015 v12 unchanged and on hold.
+- Next: Author review of print legibility, provenance and permissions. Preserve previous exclusions and holds. Confirm rights, attribution, disclosure, sponsor, overlap and venue requirements. No publication or submission.
 - Public/Private: Tracker only. Manuscripts, source bundles and reviews stay private.
 - Summary: Separate arXiv previews planned for December 28. Recommended for each: arXiv.org perpetual, non-exclusive license 1.0, subject to author confirmation.
 - Why this matters for PhD applications: Distinguishes research in preparation from published work.
