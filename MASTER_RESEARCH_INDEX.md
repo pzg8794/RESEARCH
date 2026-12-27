@@ -33,8 +33,8 @@ Every artifact uses this structure:
 
 - Link / Filename: Private review archive; no public paper links.
 - Type: Five separate manuscript packages.
-- Category: RNA v9 reviewed (q-bio.BM); CSCI739 v5 reviewed (quant-ph); DSCI633 v5 reviewed (stat.AP recommended); ISTE780 v6 visual (stat.ME recommended); DSCI601 clinical v3 (cs.CY recommended).
-- Status: Private — author review only; none submitted or published. Rights checks for DSCI633, ISTE780 and DSCI601 recorded privately; confirm agreement and venue terms before release. Retain the reviewed visual editions and the independent ISTE780 Figure 8 checks. ISTE780 remains separate from RNA. DSCI601 v3 is an independent fixed-capacity screening study; distinguish it from the bandit proposal, GA work and any future clinical capstone extension. Document overlap and contributions before reuse.
+- Category: RNA v10 (q-bio.BM); CSCI739 Fidelity v6 (quant-ph); DSCI633 v6 (stat.AP); ISTE780 v7 (stat.ME); DSCI601 clinical v4 (cs.CY). Recommendations only.
+- Status: Private author review only; no submissions. Five clean-package builds checked; each includes anc/EVIDENCE.txt. RNA provenance, fidelity decision costs, patient/encounter accounting, fold audit provenance and signed versus absolute gaps clarified. ISTE780 composition is now Fig. 7. Retain earlier rights checks and confirm agreements, disclosure and venue terms before release. Keep ISTE780 separate from RNA, and the single-batch DSCI601 study separate from shared bandit/GA work and any future sequential clinical capstone.
 - Public/Private: Tracker only. Manuscripts, source bundles and reviews stay private.
 - Summary: Separate arXiv previews planned for December 28. Recommended for each: arXiv.org perpetual, non-exclusive license 1.0, subject to author confirmation.
 - Why this matters for PhD applications: Distinguishes research in preparation from published work.
