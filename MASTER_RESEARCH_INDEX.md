@@ -32,8 +32,9 @@ Every artifact uses this structure:
 ## Preprint preparation — 2026-12-27
 
 - Link / Filename: Private review archive; no public paper links.
-- Type: Nine separate manuscript packages.
-- Category: RNA v14 (q-bio.BM); CSCI739 Fidelity v10 (quant-ph); DSCI633 v10 (stat.AP); ISTE780 v11 (stat.ME); DSCI601 clinical v8 (cs.CY); EQUITAS v9 (stat.ME); Big Data Medical Diagnosis v9 (stat.AP); ASL-2015 v12 (cs.CV); AI Audits v13 (cs.CY). Recommendations only.
+- Type: Ten separate manuscript packages.
+- Category: RNA v14 (q-bio.BM); CSCI739 Fidelity v10 (quant-ph); DSCI633 v10 (stat.AP); ISTE780 v11 (stat.ME); DSCI601 clinical v8 (cs.CY); EQUITAS v9 (stat.ME); Big Data Medical Diagnosis v9 (stat.AP); ASL-2015 v12 (cs.CV); AI Audits v13 (cs.CY); ASL v8 (cs.CV, optional cs.HC). Recommendations only.
+- ASL v8: Private review only; release on hold. ASL Citizen pilot reproduced; PopSign aggregates rechecked, not refitted. Confirm Kinect source terms, software rights and related-study overlap with ASL-2015. Separate accessibility portal preview; no deployment. December 28 reminder updated to ten.
 - Status: Private previews only. Eight fresh builds matched PDF text. Reviewed 59 pages, 24 appendix sections, 561 numeric matrix cells and 29 clinical intervals. Targeted reproduction only, not a full refit or independent acceptance. Verified 17 owner-only Drive files by SHA-256 and December 28 review reminder. ASL-2015 v12 unchanged and on hold.
 - Next: Author review of print legibility, provenance and permissions. Preserve previous exclusions and holds. Confirm rights, attribution, disclosure, sponsor, overlap and venue requirements. No publication or submission.
 - Public/Private: Tracker only. Manuscripts, source bundles and reviews stay private.
