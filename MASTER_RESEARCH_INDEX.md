@@ -32,9 +32,9 @@ Every artifact uses this structure:
 ## Preprint preparation — 2026-12-27
 
 - Link / Filename: Private review archive; no public paper links.
-- Type: Five separate manuscript packages.
-- Category: RNA v10 (q-bio.BM); CSCI739 Fidelity v6 (quant-ph); DSCI633 v6 (stat.AP); ISTE780 v7 (stat.ME); DSCI601 clinical v4 (cs.CY). Recommendations only.
-- Status: Private author review only; no submissions. Five clean-package builds checked; each includes anc/EVIDENCE.txt. RNA provenance, fidelity decision costs, patient/encounter accounting, fold audit provenance and signed versus absolute gaps clarified. ISTE780 composition is now Fig. 7. Retain earlier rights checks and confirm agreements, disclosure and venue terms before release. Keep ISTE780 separate from RNA, and the single-batch DSCI601 study separate from shared bandit/GA work and any future sequential clinical capstone.
+- Type: Six separate manuscript packages.
+- Category: RNA v10 (q-bio.BM); CSCI739 Fidelity v6 (quant-ph); DSCI633 v6 (stat.AP); ISTE780 v7 (stat.ME); DSCI601 clinical v4 (cs.CY); EQUITAS v5 (stat.ME). Recommendations only.
+- Status: Private author review only; no submissions. Six clean-package builds checked. First five include anc/EVIDENCE.txt; EQUITAS v5 includes anc/README.txt and anc/final_check.py. Its finite-inventory proof and monitoring calculations were checked; confirm student IP, funding and code rights before release. December 28 reminder updated for six private previews. RNA provenance, fidelity decision costs, patient/encounter accounting, fold audit provenance and signed versus absolute gaps clarified. ISTE780 composition is now Fig. 7. Retain earlier rights checks and confirm agreements, disclosure and venue terms before release. Keep ISTE780 separate from RNA, and the single-batch DSCI601 study separate from shared bandit/GA work and any future sequential clinical capstone.
 - Public/Private: Tracker only. Manuscripts, source bundles and reviews stay private.
 - Summary: Separate arXiv previews planned for December 28. Recommended for each: arXiv.org perpetual, non-exclusive license 1.0, subject to author confirmation.
 - Why this matters for PhD applications: Distinguishes research in preparation from published work.
