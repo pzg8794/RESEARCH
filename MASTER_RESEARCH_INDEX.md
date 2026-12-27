@@ -33,9 +33,9 @@ Every artifact uses this structure:
 
 - Link / Filename: Private review archive; no public paper links.
 - Type: Nine separate manuscript packages.
-- Category: RNA v11 (q-bio.BM); CSCI739 Fidelity v7 (quant-ph); DSCI633 v7 (stat.AP); ISTE780 v8 (stat.ME); DSCI601 clinical v5 (cs.CY); EQUITAS v6 (stat.ME); Big Data Medical Diagnosis v6 (stat.AP); ASL-2015 v12 (cs.CV); AI Audits v10 (cs.CY). Recommendations only.
-- Status: Private previews only. Eight revised archives rebuilt; PDF text matched, rendered appendices inspected and selected results checked. All nine now include appendices. ASL-2015 v12 unchanged. December 28 review reminder verified. Eight PDFs, eight ZIPs and review verified owner-only with matching SHA-256 on Drive.
-- Next: revise appendix presentation, ISTE780 rounding, clinical signed estimate, Fidelity conditions and ancillary version labels. AI Audits v10 excludes the previously flagged case; retain v9 hold and verify remaining reuse terms. Prior rights, disclosure, attribution, sponsor and venue checks remain in force. No publication or submission.
+- Category: RNA v13 (q-bio.BM); CSCI739 Fidelity v9 (quant-ph); DSCI633 v9 (stat.AP); ISTE780 v10 (stat.ME); DSCI601 clinical v7 (cs.CY); EQUITAS v8 (stat.ME); Big Data Medical Diagnosis v8 (stat.AP); ASL-2015 v12 (cs.CV); AI Audits v12 (cs.CY). Recommendations only.
+- Status: Private previews only. Reviewed eight redesigned appendices and corrected pagination across 52 pages. Verified fresh archive builds against PDF text, selected calculations and 17 owner-only Drive copies by SHA-256. December 28 review reminder updated and verified. ASL-2015 v12 unchanged and on hold.
+- Next: Author review of revised papers, including DSCI633 turnover denominators and EQUITAS verification bounds. AI Audits excludes previously flagged case; retain v9 hold. Confirm rights, attribution, disclosure, sponsor, overlap and venue requirements. No publication or submission.
 - Public/Private: Tracker only. Manuscripts, source bundles and reviews stay private.
 - Summary: Separate arXiv previews planned for December 28. Recommended for each: arXiv.org perpetual, non-exclusive license 1.0, subject to author confirmation.
 - Why this matters for PhD applications: Distinguishes research in preparation from published work.
