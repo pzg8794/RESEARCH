@@ -2,6 +2,12 @@
 
 This file applies to the entire `RESEARCH/` tree.
 
+## Required naming for research and PhD projects
+
+Use the same searchable project name in Overleaf, GitHub and Drive. Use `RESEARCH-<topic>` for manuscripts (not `Preprint-`) and `RESEARCH-PhD-<YYYY-MM-DD>-<program>-<version>` for application work. The evergreen exception is `RESEARCH-PhD-Master-CV-and-Resume`. Keep dates, version numbers, authorship, privacy, and HOLD markers. Do not infer publication or submission from names.
+
+Before creating anything, search all three services and check stable IDs and current source records. Reuse existing projects. For historical packages, preserve the original path and create or update the matching private Drive link entry in RESEARCH-Project-Directory. Do not create public mirrors of application materials. Never reuse an old GitHub slug after a rename; update remotes and maintained links. Verify repository ID, commit, access, Drive target and Overleaf project after changes. Check native GitHub integration before syncing; never overwrite divergent edits. Log exceptions and clean up task-owned scratch files.
+
 ## Account Access And Thread Handoff
 
 Before reporting that an account, mailbox, calendar, Drive file, portal, or
