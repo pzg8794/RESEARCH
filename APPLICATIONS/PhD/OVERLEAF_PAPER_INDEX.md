@@ -1,6 +1,10 @@
 # Overleaf Paper and Journal Index
 
-Updated: 2026-05-30
+Application catalogue: 2026-05-30
+
+## Private author editions — 2026-12-28
+
+The 18 current preprint sources have separate private Overleaf projects linked to private GitHub repositories. Use the private release-review source register for version pins. ISTE780, EDE498B and Informed Consent use corrected review packages. Older course and application links below remain historical sources, not preprint masters. No submission or release clearance implied.
 
 This is the canonical repo-side index for manuscript-style Overleaf projects that can feed PhD application packets. It is intentionally narrower than `MASTER_RESEARCH_INDEX.md`: it only tracks Overleaf projects, their public-safe derivatives, and whether they are ready for application use.
 
