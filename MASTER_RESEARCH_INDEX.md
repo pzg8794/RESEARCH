@@ -535,6 +535,11 @@ Every artifact uses this structure:
 
 ## 3. Bioinformatics / Computational Biology / Data Science
 
+### BIO614 v8 — RNA benchmark weighting audit
+- **Status:** Private author review, December 28. Not submitted.
+- **Scope:** Fixed-weight control and coordinate coverage sensitivity. Distinct from the course proposal.
+- **Next action:** Check agreements and related manuscripts before release. Keep all packages private.
+
 ---
 
 ### BIO630 / BIO614 – Final Project Proposal
