@@ -1,5 +1,7 @@
 # RIT Computing and Information Sciences PhD
 
+**December 30, 2026 — supersedes earlier recommendation status:** RIT confirmed three invitations sent. Letter receipt is pending. Review now lists only Certification. Application not submitted. See the dated dispatch record in private Drive.
+
 **December 7:** The [latest GitHub Pages evidence link](../2026-12-07-GITHUB-EXHIBIT-LINK.md) is in the `v6-github-exhibit` Format B CV. The statement and admissions portal are unchanged.
 
 **December 5, final v6 review:** The result that changes direction across allocators motivates the proposed controlled comparison. [Final review record](../2026-12-05-FINAL-V6-REVIEW.md). This is a preparation milestone, not a new portal verification.
