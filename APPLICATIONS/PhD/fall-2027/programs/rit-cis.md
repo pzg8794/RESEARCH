@@ -1,5 +1,7 @@
 # RIT Computing and Information Sciences PhD
 
+**December 30, 2026 — RIT upload verification:** Reopened CV v17 (3 pages, 19-study banner) and revised Statement of Purpose for Research (2 pages, 128 reservations opening). Removed CV v7 and December 9 statement from the portal. Rechecked Uploads: catalogue and quantum kernel sample retained. Review: Certification only; not submitted.
+
 **December 30, 2026 — supersedes earlier recommendation status:** RIT confirmed three invitations sent. Letter receipt is pending. Review now lists only Certification. Application not submitted. See the dated dispatch record in private Drive.
 
 **December 7:** The [latest GitHub Pages evidence link](../2026-12-07-GITHUB-EXHIBIT-LINK.md) is in the `v6-github-exhibit` Format B CV. The statement and admissions portal are unchanged.
