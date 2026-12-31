@@ -1,6 +1,6 @@
 # Remote roles · December 31, 2026
 
-**SUBMITTED — 8 verified, Dec 31, 2026 (ET).** Each employer displayed a confirmation immediately after submission. No fees, no new accounts, and no claim of interviews or employment. No external reviewer sign-off. No duplicate submission to the earlier Oddball QA role. The individual receipt routes and submitted files are in the private job package, not in this public tracker.
+**SUBMITTED — 11 verified, Dec 31, 2026 (ET).** Each employer displayed a confirmation immediately after submission. No fees, no new accounts, and no claim of interviews or employment. No external reviewer sign-off. No duplicate submission to the earlier Oddball QA role. The individual receipt routes and submitted files are in the private job package, not in this public tracker.
 
 | Employer and role | Résumé | Live application confirmation |
 |---|---|---|
@@ -12,13 +12,16 @@
 | [Splice · Data Engineer II](https://job-boards.greenhouse.io/splice/jobs/8707299002) | Data | Thank you so much for taking the time to apply at Splice! |
 | [CodePath · Senior Data Engineer](https://job-boards.greenhouse.io/codepath/jobs/5307382007) | Data | Thank you for applying. |
 | [Tebra · Senior Machine Learning Engineer](https://job-boards.greenhouse.io/tebra/jobs/4764529005) | Research | Thank you for applying to Tebra! |
+| [Wikimedia Foundation · Data Scientist II, Community Growth](https://job-boards.greenhouse.io/wikimedia/jobs/8506527) | Analytics | Thank you for applying! |
+| [The Princeton Review · AP Tutor, Computer Science](https://job-boards.greenhouse.io/theprincetonreview/jobs/4538635009) | Teaching | Thank you for your interest in The Princeton Review! |
+| [The Princeton Review · AP Tutor, Statistics](https://job-boards.greenhouse.io/theprincetonreview/jobs/4538613009) | Teaching | Thank you for your interest in The Princeton Review! |
 
 **Next check: January 4, 2027.** Check RIT email and the employer portals for scheduling, assessment links or delivery problems. No unsolicited repeat applications. Direct applications, not Handshake saves.
 
 ## Not submitted
 
-- **Pending applicant declarations (4):** Wikimedia Community Growth (contract terms, background-check acknowledgment and truth certification); both Princeton Review AP roles (audition recording, work location, checks and release); CBT Nuggets (accuracy, background-check notice, privacy and references).
-- **Unconfirmed (1):** Lyra Health — verification challenge after submission attempt. Check for a receipt before retrying. Not counted.
+- **CBT Nuggets — unconfirmed:** required responses completed, pending verification at Lever. Not counted.
+- **Lyra Health — unconfirmed:** required responses completed, pending verification at Lever. Not counted.
 - **Account required (1):** Evolent — Workday account and terms; photo ID disclosed as a later hiring step.
 - **Qualification holds (5):** second Oddball position (direct claims work); Tebra Data Engineer (mandatory production stack selection); Precision AQ (degree fit, employer history and restrictions); FedWriters (specified writing/Acrobat experience, accessibility and clearance); Springboard Lecturer (Fortune 1000 teaching and schedule).
 - **Two pools, not offers:** Handshake AI requires login to the existing account. No repeat onboarding.
