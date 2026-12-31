@@ -1,5 +1,7 @@
 # Active Job and Career Tracker
 
+Dec 31, 2026 — [Remote applications · Round 2](./work-packages/2026-12-31-remote-round-2/README.md) · SUBMITTED: 7 — System, Databento, MinIO, Descript, Pipe Technologies, Verantos and Springboard (Applied AI TA). Syllo awaits verification; not counted. No applicant fees. Check Springboard instructions and replies Jan 4. Combined with Round 1: 20 distinct confirmations.
+
 Dec 31, 2026 — [Remote job applications and portal confirmations](./work-packages/2026-12-31-remote-resumes/README.md) · SUBMITTED: 13 — Oddball, Think Academy, Nutrient, Springboard, Lone Wolf, Splice, CodePath, Tebra, Wikimedia, CBT Nuggets, Lyra Health and The Princeton Review (AP Computer Science and AP Statistics separately). No applicant fees. Check for qualifying-exam instructions and replies Jan 4. Private application records kept separate.
 
 Dec 23, 2026 — Round 4. RIT Sent verified once per attached résumé; no employer acceptance or immediate start confirmed. Remote only, no fees requested. Independent Viber review unavailable.
