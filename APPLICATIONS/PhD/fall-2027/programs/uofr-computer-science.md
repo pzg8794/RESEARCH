@@ -1,12 +1,14 @@
 # University of Rochester Computer Science PhD
 
+**December 31, 2026 — Draft, not submitted.** All three recommendation requests showed “Sent to recommender” after reopening. Review lists only the missing application signature. Letter receipt and fee clearance are separate from Review. The [v8 packet record](../../application-materials/2026-12-31-ROCHESTER-CS-V8-PACKET-STATUS.md) covers the CV, statement and 19-study catalogue. [Graduate admissions guidance](https://www.rochester.edu/college/gradstudies/admissions/faq.html) advises asking the department before adding a fourth letter; none requested. No application signature, submission or payment.
+
 **December 7:** The [latest GitHub Pages evidence link](../2026-12-07-GITHUB-EXHIBIT-LINK.md) is in the `v6-github-exhibit` Format B CV. The statement and admissions portal are unchanged.
 
 **December 5, final v6 review:** An attributed course reflection on representation grounds a separate research question; it does not replace or clear the held writing sample. [Final review record](../2026-12-05-FINAL-V6-REVIEW.md). This is a preparation milestone, not a new portal verification.
 
 **December 5, independent v5 review:** A validation example motivates testing observation choices under limited historical coverage. [Portfolio review record](../2026-12-05-ASTRA-V5-INDEPENDENT-REVIEW.md). New private review materials; live status below has not been reverified in this pass.
 
-## Current December 5 collaborative v4 checkpoint
+## December 5 collaborative v4 checkpoint
 
 Current candidate **656 words / two pages**; two actual-text Viber passes and supported corrections incorporated. [Editable reconciled v4](https://www.overleaf.com/project/6b1487d31e51535178de6bcd); [restricted source/PDF/comparison package](https://drive.google.com/file/d/1mNNo8-_Vb6DZmDEa1QzCHkqehALhul1A/view). CV unchanged; all earlier sources preserved. [Portfolio revision receipt](../2026-12-05-V4-COLLABORATIVE-REVISION-CHECKPOINT.md).
 
@@ -14,7 +16,7 @@ The challenging implementation example is fully drafted from existing evidence; 
 
 Checked December 5, 2026. Strong local fit; preparation cycle only.
 
-## Current verified package
+## Earlier verified package (v3)
 Original Viber archive retained (9/9 source entries). Current private **review v3**: SOP **609 words/two pages**, Format B photo CV **three pages**. Compiled/rendered/visually inspected; all canonical academic/writing entries retained. Viber independently returned KEEP with narrow precision/private-method refinements. Challenging-project paragraph explicitly preserves applicant contribution. Matched-experiment and existing-demand-measurement precision incorporated without invented implementation details.
 
 [Restricted workspace](https://drive.google.com/drive/folders/1bsYGEsBY-Mo-Ej-ugmNNsqfppCSEYzKg); local `PRIVATE-APPLICATIONS/fall-2027/uofr-computer-science/2026-12-05-soleh-review-v3/`. Drive current checksum/parent/owner-only metadata match; [editable Overleaf](https://www.overleaf.com/project/6b13e86cf4373863ee1b411c) compiled/export all11 entries pass, owner-only access. V2 preserved.
@@ -26,5 +28,5 @@ Original Viber archive retained (9/9 source entries). Current private **review v
 - Private plan: value of acquiring evidence under fixed budgets; separate utility, uncertainty quality, acquisition cost and defined access outcomes. Existing capstone is preparation, not demonstrated clinical service equity.
 - Desell/Krutz/Borys strategy retained; actual commitments/invitations/letters remain live-verification gates. Funding is program-level support in good standing, not personal offer.
 
-## Remaining status
+## Earlier status before the December 31 verification
 **Ready for Piter's document review; not submission-ready.** Current Chrome tab shows login, not authenticated saved draft. Do not duplicate existing Fall 2027 application. Reopen/read current fields/uploads/letters/fee and exact optional document slots. Piter may select one supported implementation example for final challenging-project refinement; no new fact invented. No submission/payment/invitation/certification. Statistics paused.
