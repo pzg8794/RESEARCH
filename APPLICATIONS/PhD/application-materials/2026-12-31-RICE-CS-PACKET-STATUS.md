@@ -1,7 +1,7 @@
-# Rice Computer Science PhD · Fall 2027 · draft
+# Rice Computer Science PhD · Fall 2027 · submitted
 
-**December 31, 2026.** The portal listed all three requests as sent. This confirms dispatch, not delivery or submission of the letters.
+**December 31, 2026.** The applicant submitted the application. The post-submission portal and application proof confirm submission. Rice recorded an application fee waiver. No payment made.
 
-Application Review no longer lists a recommendation error. The application signature is the only remaining required item. A separate personal-background warning is not a submission error. No application signature, submission or payment.
+The checklist marked all four transcript entries, the CV, statement of purpose and three additional materials received. One recommendation was received and two were awaiting submission. Submission and review completeness are separate.
 
-Check the live roster before following up. Do not resend requests. Keep the application on hold for applicant review and explicit submission approval. The detailed receipt is in the private Rice application folder.
+**Next:** Recheck the two pending letters before any follow-up. Do not resubmit or duplicate the invitations. The original proof and dated portal record belong in the private application archive only.
