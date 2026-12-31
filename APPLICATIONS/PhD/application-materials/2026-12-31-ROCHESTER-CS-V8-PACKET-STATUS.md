@@ -18,7 +18,7 @@ The statement and CV were checked against the portal previews before signing. Th
 ## Follow-up
 
 - Four recommendations requested and follow-up emails verified; all four letters awaiting at last check. Three required. Do not send duplicate requests.
-- Fee awaiting. No payment, no confirmed waiver. [Department instructions](https://www.cs.rochester.edu/graduate/how-to-apply.html) specify January 5, 2027 for materials and fee and describe limited partial waivers after submission.
+- **December 31 — waiver form requested.** Replied to CS admissions after submission and verified the reply in Sent and the original thread. Asked about a full waiver, with partial assistance as a fallback. Awaiting the form; no form submitted, waiver approved or payment made. [Department instructions](https://www.cs.rochester.edu/graduate/how-to-apply.html) specify January 5, 2027 for materials and fee and describe limited partial waivers after submission.
 - Private admissions materials only. The restricted Drive folder holds the receipt and six verified files. No private identifiers, message bodies or manuscript links in this record.
 
 ## Historical v8 draft check · superseded

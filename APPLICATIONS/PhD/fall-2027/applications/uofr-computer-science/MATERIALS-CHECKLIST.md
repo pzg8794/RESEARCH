@@ -10,6 +10,6 @@
 | Supplemental papers | Two anonymous routing studies and the kernel study, separately received |
 | Institutional documents | Four rows marked received |
 | Recommendations | Four requests sent, awaiting letters; three required |
-| Fee | Awaiting resolution; no payment made or waiver confirmed |
+| Fee | Requested the CS waiver form and asked about full relief on Dec 31. Sent verified; no waiver decision or payment. |
 
 [Application status](https://apply.grad.rochester.edu/status) · [Department requirements](https://www.cs.rochester.edu/graduate/how-to-apply.html)

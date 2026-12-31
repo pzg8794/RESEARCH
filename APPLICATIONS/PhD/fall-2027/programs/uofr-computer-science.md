@@ -1,6 +1,6 @@
 # University of Rochester Computer Science PhD
 
-**December 31, 2026 — Submitted, not yet complete for review.** Portal and email verified. The [submission record](../../application-materials/2026-12-31-ROCHESTER-CS-V8-PACKET-STATUS.md) supersedes earlier draft checkpoints. The fee and recommendations remain outstanding; check the existing application, do not resubmit.
+**December 31, 2026 — Submitted, not yet complete for review.** Portal and email verified. The [submission record](../../application-materials/2026-12-31-ROCHESTER-CS-V8-PACKET-STATUS.md) supersedes earlier draft checkpoints. The CS waiver form was requested by email. Fee and recommendations remain outstanding; do not resubmit.
 
 ## Earlier preparation notes · superseded
 
@@ -27,7 +27,7 @@ Original Viber archive retained (9/9 source entries). Current private **review v
 
 ## Requirements and research fit
 - [Official CS application instructions](https://www.cs.rochester.edu/graduate/how-to-apply.html): all materials and **$70 fee due January 5, 2027**; SOP/research preparation/areas/faculty/why Rochester, transcripts, **three letters**. Unofficial review transcripts accepted; **GRE optional/encouraged**. CV/sample slots must be read in actual portal.
-- Limited **partial PhD fee waivers**: complete application then contact department under published process. Do not substitute MS full-waiver route. No waiver awarded/requested here.
+- Limited **partial PhD fee waivers**: complete application then contact department under published process. Do not substitute MS full-waiver route. See the December 31 update above for the subsequent request for the form.
 - Primary Nargesian: PLUTUS (SIGMOD Companion 2024 demo), cost-aware data acquisition/model debugging. Complementary Hoque: Beyond Accuracy (AIiH 2025), uncertainty evaluation/deferral; complementary Bai: child-centered AI co-design. No routing guarantee/clinical validity/advising availability inferred from those papers.
 - Private plan: value of acquiring evidence under fixed budgets; separate utility, uncertainty quality, acquisition cost and defined access outcomes. Existing capstone is preparation, not demonstrated clinical service equity.
 - Desell/Krutz/Borys strategy retained; actual commitments/invitations/letters remain live-verification gates. Funding is program-level support in good standing, not personal offer.
