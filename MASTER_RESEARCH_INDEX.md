@@ -52,6 +52,8 @@ Every artifact uses this structure:
 
 ## 0. Applications Portfolio Infrastructure
 
+**Professional preparation · December 31, 2026.** [DASA and SAVE workshop record](APPLICATIONS/Jobs/work-packages/2026-08-29-dasa-save-registration/README.md) — completion confirmed by the provider. Workshop evidence is separate from licensure, degree conferral and assessed portfolio exhibits.
+
 ---
 
 ### Public Repository Showcase Plan (PhD Applications)

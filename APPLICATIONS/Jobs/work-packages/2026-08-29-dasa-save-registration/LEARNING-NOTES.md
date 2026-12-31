@@ -1,5 +1,9 @@
 # DASA Part 1 and SAVE — study guide and completion checklist
 
+**December 31, 2026 · Both workshops completed.** [BOCES completion and follow-up](README.md) supersedes the earlier checklist below. Retain the lesson notes as a study record; individual playback and quiz events are not inferred from the certificates.
+
+## Original course instructions and study notes
+
 **Due January 13, 2027** for DASA Part 1 and SAVE, according to the December 16 BOCES access email. These notes summarize the authenticated course outlines and objectives, not the full videos or assessment content.
 
 ## DASA Part 1 — 3 instructional hours

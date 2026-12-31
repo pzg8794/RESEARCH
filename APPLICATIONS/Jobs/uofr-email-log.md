@@ -1,5 +1,9 @@
 # University of Rochester Job and Career Email Log
 
+## December 31, 2026 · Mandatory workshops
+
+BOCES sent separate completion certificates on December 30 and reported transmission to NYSED. Sent-folder and attachment checks verified both December 31 forwards to Warner. No acknowledgment of those forwards was found at this check. The recommendation request was submitted; state posting, institutional recommendation and degree conferral remain unverified. [Workshop record](work-packages/2026-08-29-dasa-save-registration/README.md).
+
 ## Refresh Status - 2026-08-05
 
 - Aetna reported no active 2026-2027 plan even though the University

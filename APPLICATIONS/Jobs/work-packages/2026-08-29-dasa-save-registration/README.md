@@ -1,4 +1,17 @@
-# DASA and SAVE Registration — Secure Handoff
+# DASA and SAVE — workshop record
+
+## December 31, 2026 — completion and follow-up
+
+- [x] DASA completed. Genesee Valley BOCES issued the original certificate dated December 30.
+- [x] SAVE completed. Genesee Valley BOCES issued the original certificate dated December 30.
+- [x] BOCES reported transmitting both records to NYSED. Both original PDFs were forwarded separately to Warner on December 31. Private archival copies matched the source attachments by size and SHA-256.
+- [x] Institutional recommendation request form submitted, per applicant confirmation. This is not the recommendation itself.
+- [ ] Check Warner’s acknowledgment and independently confirm both NYSED TEACH workshop entries. Follow the provider’s instructions if either is absent after two weeks (January 13, 2027).
+- [ ] Verify official degree conferral and the university’s institutional recommendation separately.
+
+[Course notes](LEARNING-NOTES.md) · [University email log](../../uofr-email-log.md) · [Action queue](../../school-email-action-queue.md)
+
+The original messages, certificate files, integrity values and private links stay in the restricted academic records. Earlier instructions below document previous stages, not outstanding registration or course work.
 
 ## December 16, 2026 — corrected registration submitted
 
