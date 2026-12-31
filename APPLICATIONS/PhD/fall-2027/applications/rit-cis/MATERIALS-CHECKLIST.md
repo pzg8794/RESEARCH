@@ -1,13 +1,15 @@
 # Materials Checklist — RIT CIS PhD
 
+December 30, 2026 · [Verified submission](../../../application-materials/2026-12-30-rit-cis-packet-status.md). Receipt does not establish a complete file.
+
 | Item | Status | Next action |
 | --- | --- | --- |
-| Live Fall 2027 draft | IN PROGRESS | preserve; not submitted |
-| Current private contact data | RED | verify address and phone from secure source |
-| Academic CV | WORKING | rebuild with Piter Garcia and December 2026 completion dates |
-| Research SOP | FIRST DRAFT | review technical narrative; complete faculty/evidence work before upload |
-| Optional writing sample | SHORTLIST | compare verified QuantumMAB and responsible-AI samples |
-| Transcripts | PRIVATE / NOT UPLOADED | verify current files and institution/name display |
-| GRE | RED | locate valid score or determine test/waiver path |
-| Two recommendations | STRATEGY ONLY | select later; no portal entry/contact |
-| Fee | NOT PAID | current-student/alumni waiver described in live instructions |
+| Fall 2027 application | SUBMITTED | Confirmed by portal and Graduate Admissions email; do not resubmit |
+| Certification | CONFIRMED | Approved surname saved and verified before signing |
+| Academic CV | RECEIVED | v17, three pages; December 30 checklist entry |
+| Research SOP | RECEIVED | Revised two-page version; December 30 checklist entry |
+| Optional writing samples | FOUR ENTRIES | Separate catalogue and three research samples; preserve access restrictions |
+| Transcripts | RECEIVED | Three institutions; watch for requests for updated records |
+| Self-reported GRE | AWAITING | Waiver requested December 30; verify written decision |
+| Two recommendations required | AWAITING | Three invitations sent; no letters marked received at submission |
+| Fee | NONE | No payment or fee waiver needed |

@@ -1,5 +1,7 @@
 # Fall 2027 US PhD Application Dashboard
 
+**December 30 — [RIT CIS submitted](../application-materials/2026-12-30-rit-cis-packet-status.md).** Portal submission date and email receipt verified. No application fee. GRE waiver requested, not granted; three recommendations awaiting at submission.
+
 **December 26 — Additional recommendation requests verified.** [NYU CDS](programs/nyu-data-science.md) and [CMU HCII](programs/cmu-hcii.md) each show three submitted recommendations and one additional request sent December 26. No exclusions or reminders. Await the fourth letter at each school; neither receipt nor consideration is confirmed for the additional letters. Check the live rosters before any follow-up.
 
 **December 17 — Standing [recommender packet rule](../CV_PROCESS_RULES.md#recommender-packets).** Private v3 review set: 23 program–writer combinations across RIT CIS, Rochester CS, CMU HCII, NYU CDS, MIT SES, UW Information Science and Warner. Each includes the program CV, research interests, unsigned template and personal note. UW retains its historical CV; refresh before new outreach. Planning, reserve and existing-request statuses are distinct. No invitations or letters dispatched by this preparation pass.
@@ -90,7 +92,7 @@ not additional active applications.
 
 | Priority | Program | Portfolio role | Official deadline | Funding summary | Verification | Application status | Immediate next action |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [RIT Computing and Information Sciences PhD](./applications/rit-cis/README.md) | Anchor / strong fit | Priority: Dec 31; rolling afterward | Typical full tuition plus RA stipend or TA salary | Live portal explicitly offers CIS PhD, Fall 2027 | **IN PROGRESS — draft created; not submitted** | Verify current address/phone and GRE plan; build a three-faculty shortlist |
+| 1 | [RIT Computing and Information Sciences PhD](./applications/rit-cis/README.md) | Anchor / strong fit | Standard: Dec 31; rolling afterward | Assistantship consideration requested | Portal and email receipt verified | **SUBMITTED Dec 30 — credentials pending** | Verify GRE decision and recommendation receipts |
 | 2 | [University of Rochester Computer Science PhD](./applications/uofr-computer-science/README.md) | Strong local fit | Jan 5, 2027 | Full tuition, stipend, and health insurance for PhD students in good standing | Live authenticated Fall 2027 form captured | **IN PROGRESS — draft created; not submitted** | Resolve transfer-credit choice; build academic-history and statement packets |
 | PAUSED | [University of Rochester Statistics PhD](./programs/uofr-statistics.md) | Deprioritized by Piter | Priority: Dec 1; final: Dec 15 | Full tuition scholarship, health insurance, and competitive stipend | Explicit entering Spring/Fall 2027 page | PAUSED | No writing or portal work unless Piter reactivates it |
 | 4 | [NYU Center for Data Science PhD](./programs/nyu-data-science.md) | High-fit reach | **Dec 3, 2026** | Tuition and stipend guaranteed for up to five years | December 5 official fee-notice reconciliation and sent inquiry | **FORM TRANSMITTED; FEE-GATED** — waiver requested; no current approval or payment | Await admissions' waiver/cutoff/remaining-requirements answer; [follow-up](../application-materials/2026-12-05-nyu-fee-follow-up-private.md) |
@@ -103,7 +105,7 @@ not additional active applications.
 ## Application rules that cannot be missed
 
 1. NYU GSAS permits only one application per term. Do not submit both NYU CDS and NYU Courant Computer Science. CDS is the current primary; Courant is an alternate only.
-2. RIT currently lists the GRE as required. No verified score report has been located in the application archive.
+2. RIT lists the GRE as required. A waiver was requested December 30; use the submitted application's checklist and written admissions guidance. Do not assume an exemption.
 3. University of Rochester Data Science and Healthcare Data Science and AI are master's programs, not PhD applications. The active Rochester PhD routes are Computer Science and Statistics.
 4. CMU's Fall 2027 cycle and December 9, 2026, 3 PM EST deadline are verified by the current central SCS page. The older HCII heading is a stale label, not an unresolved deadline contradiction. See the current CMU checkpoint for other open requirements.
 5. Do not ask recommenders to submit anything until the portal is open, the program is confirmed, and the recommender receives a complete school-specific packet.

@@ -85,7 +85,7 @@ No recommender request should be sent from this plan alone. First confirm the pr
 
 - [ ] Academic CV using Piter Garcia and December 2026 completion dates.
 - [ ] Exact transcript and degree-title audit for all four institutions/program records.
-- [ ] GRE audit for RIT: locate a valid report or schedule the test.
+- [ ] RIT GRE: obtain a written decision on the December 30 waiver request and verify the submitted application's checklist.
 - [ ] Common two-page research statement centered on the current research agenda, not a biography.
 - [ ] One-page personal and academic journey base emphasizing the real health and neurodivergence drivers.
 - [ ] Faculty-fit matrix with official faculty pages and a two-sentence rationale for every name.

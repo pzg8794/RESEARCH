@@ -1,5 +1,9 @@
 # RIT Computing and Information Sciences PhD
 
+**December 30, 2026 — SUBMITTED.** RIT's Application Profile and Graduate Admissions acknowledgment both confirm submission. No fee. GRE waiver requested and sent message verified; no approval yet. All three recommendation letters still awaited. [Submission record](../../application-materials/2026-12-30-rit-cis-packet-status.md) · [Live status](https://join.rit.edu/apply/status).
+
+## Prior preparation history (superseded by the submission record)
+
 **December 30, 2026 — RIT upload verification:** Reopened CV v17 (3 pages, 19-study banner) and revised Statement of Purpose for Research (2 pages, 128 reservations opening). Removed CV v7 and December 9 statement from the portal. Rechecked Uploads: catalogue and quantum kernel sample retained. Review: Certification only; not submitted.
 
 **December 30, 2026 — supersedes earlier recommendation status:** RIT confirmed three invitations sent. Letter receipt is pending. Review now lists only Certification. Application not submitted. See the dated dispatch record in private Drive.
@@ -30,5 +34,5 @@ Viber original preserved (9/9 source entries). Current private **review v3**: re
 - Current quantum capstone preferred optional technical sample, subject to final version/authorship/disclosure. GA anonymous manuscript not automatically releasable.
 - Desell/Krutz possible technical references; Borys backup. Existing invitation/letter state and commitments not freshly verified; none dispatched this cycle.
 
-## Remaining status
+## Historical pre-submission status (December 5)
 **Ready for Piter's document review; not submission-ready.** Existing Chrome account tab currently shows login, not missing draft. Preserve existing application; no duplicate. Reconcile live saved fields/uploads/required items and locate existing valid GRE score or written exception before suggesting a new test. Current sample and actual funding/letter state remain gates. No submission/payment/invitation/certification.

@@ -1,28 +1,21 @@
 # RIT Computing and Information Sciences PhD — Fall 2027
 
-Last verified: 2026-09-09
+Last verified: 2026-12-30
 
-Status: **IN PROGRESS — AUTHENTICATED FALL 2027 DRAFT CREATED — NOT SUBMITTED**
+Status: **SUBMITTED — portal and email receipt verified.** [Submission record](../../../application-materials/2026-12-30-rit-cis-packet-status.md).
 
 - Portfolio role: anchor / strong fit.
 - Saved application: graduate, on-campus, full-time, Computing and Information
   Sciences PhD, Fall 2027.
-- Priority deadline: December 31; rolling review afterward.
+- Standard deadline: December 31; rolling review afterward.
 - Internal target: December 17, 2026.
 - Official source: [RIT CIS PhD](https://www.rit.edu/study/computing-and-information-sciences-phd)
 - Common evidence: [COMMON_DOSSIER.md](../../COMMON_DOSSIER.md)
 
-The live application requires a CV/resume, research statement of purpose, and
-two professional recommendations. A scholarly writing sample is optional. No
-file, recommendation, fee, or submission was completed in this pass.
+## Next steps
 
-## Next 30–60 minute sessions
-
-1. Verify private address/phone and the GRE plan without placing either in Git.
-2. Build a three-faculty evidence matrix from current official RIT pages.
-3. Review the source-grounded first draft against verified QuantumMAB,
-   EQUITAS, MLADIS, and data-science evidence; replace the provisional faculty
-   paragraph only after current paper-level review.
+1. Obtain written guidance on the pending GRE waiver request and admission/funding consideration.
+2. Verify letter receipts on the [submitted application](https://join.rit.edu/apply/status). All three were awaiting at submission; two are required. Do not resubmit.
 
 ## Workspace
 
