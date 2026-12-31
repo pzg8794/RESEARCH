@@ -1,6 +1,8 @@
 # Portal Fields — Rochester Computer Science PhD
 
-Status: **AUTHENTICATED FALL 2027 FORM CAPTURED; DRAFT IN PROGRESS; NOT SUBMITTED**
+**December 31, 2026 — Submitted, not yet complete for review.** Portal and email verified. The [submission record](../../../application-materials/2026-12-31-ROCHESTER-CS-V8-PACKET-STATUS.md) supersedes earlier draft checkpoints. The fee and recommendations remain outstanding; check the existing application, do not resubmit.
+
+## Historical portal inventory · September 2026 only
 
 The existing Rochester applicant account was recovered and the authenticated
 2027 application was opened on 2026-09-09. The saved program selections are:
@@ -38,7 +40,7 @@ Live sections:
 - Transfer Credits asks whether Piter requests graduate-level transfer credit.
   This is intentionally unanswered pending an applicant decision.
 
-## Remaining capture / applicant decisions
+## Earlier draft tasks · superseded, not current actions
 
 - Personal page was reconciled on 2026-09-09 against secure records for the
   current mailing address, phone, birth country, citizenship, native language,

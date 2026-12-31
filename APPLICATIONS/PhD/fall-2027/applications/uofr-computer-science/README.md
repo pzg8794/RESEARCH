@@ -1,22 +1,11 @@
 # University of Rochester Computer Science PhD — Fall 2027
 
-Last verified: 2026-09-09
+**December 31, 2026 — Submitted, not yet complete for review.** Portal and email verified. The [submission record](../../../application-materials/2026-12-31-ROCHESTER-CS-V8-PACKET-STATUS.md) supersedes earlier draft checkpoints. The fee and recommendations remain outstanding; check the existing application, do not resubmit.
 
-Status: **IN PROGRESS — AUTHENTICATED FALL 2027 DRAFT CREATED — NOT SUBMITTED**
-
-- Official PhD deadline: January 5, 2027.
-- Internal ready-for-review target: December 18, 2026.
-- Application fee: $70.
-- Official instructions: [Computer Science graduate applications](https://cs.rochester.edu/graduate/how-to-apply.html)
-- Portal: [Rochester Graduate Admissions](https://apply.grad.rochester.edu/apply/)
-- Existing brief: [programs/uofr-computer-science.md](../../programs/uofr-computer-science.md)
-- Common evidence: [COMMON_DOSSIER.md](../../COMMON_DOSSIER.md)
-
-The authenticated application now records Computer Science, PhD, full-time,
-Fall 2027, with “Multiple Areas” selected. The provisional faculty-interest
-order saved in the draft is Fatemeh Nargesian, Ehsan Hoque, and Zhen Bai. No
-recommendation was entered, no file was uploaded, no fee was paid, and the
-application was not submitted.
+- Full-time, Multiple Areas. Faculty interests: Fatemeh Nargesian, Ehsan Hoque and Zhen Bai.
+- Statement v11, CV v9, catalogue v8 and three standalone samples verified in the [portal](https://apply.grad.rochester.edu/status).
+- [CS requirements](https://www.cs.rochester.edu/graduate/how-to-apply.html): three recommendations and fee resolution by January 5, 2027.
+- [Program brief](../../programs/uofr-computer-science.md) · [Common evidence](../../COMMON_DOSSIER.md)
 
 The live statement prompt requires both (1) background, Rochester goals,
 faculty fit, and applicant contribution, and (2) the most challenging

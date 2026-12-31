@@ -1,5 +1,9 @@
 # University of Rochester Computer Science PhD
 
+**December 31, 2026 — Submitted, not yet complete for review.** Portal and email verified. The [submission record](../../application-materials/2026-12-31-ROCHESTER-CS-V8-PACKET-STATUS.md) supersedes earlier draft checkpoints. The fee and recommendations remain outstanding; check the existing application, do not resubmit.
+
+## Earlier preparation notes · superseded
+
 **December 31, 2026 — Draft, not submitted.** All four recommendation requests showed “Sent to recommender” after reopening. Review lists only the missing application signature. Letter receipt and fee clearance are separate from Review. The [v8 packet record](../../application-materials/2026-12-31-ROCHESTER-CS-V8-PACKET-STATUS.md) covers the CV, statement and 19-study catalogue. The portal accepted the fourth request; departmental consideration of an extra letter is unconfirmed. No application signature, submission or payment.
 
 **December 7:** The [latest GitHub Pages evidence link](../2026-12-07-GITHUB-EXHIBIT-LINK.md) is in the `v6-github-exhibit` Format B CV. The statement and admissions portal are unchanged.

@@ -1,20 +1,15 @@
 # Materials Checklist — Rochester Computer Science PhD
 
-| Material | State | Next action |
-| --- | --- | --- |
-| Secure Fall 2027 application | IN PROGRESS | Draft created; program/term/faculty-interest selectors saved; not submitted |
-| Portal-field inventory | RED | Capture after login without submitting/paying |
-| Statement | FIRST DRAFT | Review against the live two-part prompt; verify any format/length rule before upload |
-| Academic CV | RED | Correct name and Dec. 2026 dates; verify entries |
-| Unofficial transcripts | WORKING | Obtain current secure institutional PDFs |
-| Three recommendations | PLANNING ONLY | Evaluate Desell/Krutz plus method-appropriate third; no invitations |
-| Faculty fit | WORKING | Read current work and verify advising availability |
-| GRE | OPEN DECISION | Optional but encouraged; verify whether a valid score exists |
-| English waiver | WORKING | Verify three-year U.S. postsecondary record and portal treatment |
-| Fee/waiver | NOT ACTIONED | Do not submit/pay; consider partial waiver only at final stage |
+**December 31, 2026 — Submitted, not yet complete for review.** Portal and email verified. The [submission record](../../../application-materials/2026-12-31-ROCHESTER-CS-V8-PACKET-STATUS.md) supersedes earlier draft checkpoints. The fee and recommendations remain outstanding; check the existing application, do not resubmit.
 
-## Recommendation strategy
+| Material | December 31 checkpoint |
+| --- | --- |
+| Application | Submitted once; Graduate Studies receipt verified |
+| Statement and CV | Two-page v11 and three-page v9, respectively |
+| Other Documents | One-page catalogue with 19 studies |
+| Supplemental papers | Two anonymous routing studies and the kernel study, separately received |
+| Institutional documents | Four rows marked received |
+| Recommendations | Four requests sent, awaiting letters; three required |
+| Fee | Awaiting resolution; no payment made or waiver confirmed |
 
-- Two likely technical anchors: Travis Desell for ML/thesis work and Daniel Krutz for software/systems rigor.
-- Third recommender should add direct research-method evidence; Zen Borys is useful if accessibility/education is a meaningful evaluation lane, while a verified quantum collaborator may better reinforce technical depth.
-- Piter must approve the final set after the statement's center is chosen.
+[Application status](https://apply.grad.rochester.edu/status) · [Department requirements](https://www.cs.rochester.edu/graduate/how-to-apply.html)
