@@ -1,5 +1,7 @@
 # Fall 2027 US PhD Application Dashboard
 
+**December 31 — [Rice CS draft](../application-materials/2026-12-31-RICE-CS-PACKET-STATUS.md).** Three requests sent; letters not yet confirmed. Review cleared the recommendation error. Application signature remains outstanding. Not submitted.
+
 **December 31 — [Rochester CS submitted](../application-materials/2026-12-31-ROCHESTER-CS-V8-PACKET-STATUS.md).** The portal and confirmation email verify electronic submission. Six document entries are recorded, including the three private research samples. CS waiver form requested; no decision yet. Four letters awaiting, three required. Do not resubmit.
 
 **December 30 — [RIT CIS submitted](../application-materials/2026-12-30-rit-cis-packet-status.md).** Portal submission date and email receipt verified. No application fee. GRE waiver requested, not granted; three recommendations awaiting at submission.
