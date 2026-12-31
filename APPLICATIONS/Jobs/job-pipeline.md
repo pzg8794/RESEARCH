@@ -1,5 +1,7 @@
 # Job Pipeline
 
+Dec 31, 2026 — [Remote job applications and portal confirmations](./work-packages/2026-12-31-remote-resumes/README.md) · SUBMITTED: 8 — Oddball (Data Engineer), Think Academy, Nutrient, Springboard (Analytics SME), Lone Wolf, Splice, CodePath and Tebra (Senior ML). Four declarations pending; Lyra unconfirmed. No applicant fees. Next check Jan 4. Private résumés and application details are outside this repository.
+
 Dec 23, 2026 — Round 4. RIT Sent verified once per attached résumé; no employer acceptance or immediate start confirmed. Remote only, no fees requested. Independent Viber review unavailable.
 - [Don't Use This Code — Technical Lead — scientific research tooling](./work-packages/2026-12-23-dutc/README.md) — research support and instruction.
 - [DocsDocs Technologies — Software Engineer (AI / Automation)](./work-packages/2026-12-23-docsdocs/README.md)
