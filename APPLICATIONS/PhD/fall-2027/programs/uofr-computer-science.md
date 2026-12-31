@@ -1,6 +1,6 @@
 # University of Rochester Computer Science PhD
 
-**December 31, 2026 — Draft, not submitted.** All three recommendation requests showed “Sent to recommender” after reopening. Review lists only the missing application signature. Letter receipt and fee clearance are separate from Review. The [v8 packet record](../../application-materials/2026-12-31-ROCHESTER-CS-V8-PACKET-STATUS.md) covers the CV, statement and 19-study catalogue. [Graduate admissions guidance](https://www.rochester.edu/college/gradstudies/admissions/faq.html) advises asking the department before adding a fourth letter; none requested. No application signature, submission or payment.
+**December 31, 2026 — Draft, not submitted.** All four recommendation requests showed “Sent to recommender” after reopening. Review lists only the missing application signature. Letter receipt and fee clearance are separate from Review. The [v8 packet record](../../application-materials/2026-12-31-ROCHESTER-CS-V8-PACKET-STATUS.md) covers the CV, statement and 19-study catalogue. The portal accepted the fourth request; departmental consideration of an extra letter is unconfirmed. No application signature, submission or payment.
 
 **December 7:** The [latest GitHub Pages evidence link](../2026-12-07-GITHUB-EXHIBIT-LINK.md) is in the `v6-github-exhibit` Format B CV. The statement and admissions portal are unchanged.
 
