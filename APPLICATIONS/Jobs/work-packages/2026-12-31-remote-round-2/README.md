@@ -1,8 +1,8 @@
 # Remote applications · December 31, 2026 · Round 2
 
-**SUBMITTED: 7** with seven distinct Greenhouse confirmations. [First round: 13](../2026-12-31-remote-resumes/README.md). No applicant fees, purchases or new accounts. All seven postings support remote work in the US; no required on-site schedule identified. No confirmed start dates, deadlines or offers. Dollar amounts are posted USD ranges, not guaranteed earnings. Hours unspecified unless noted.
+**SUBMITTED: 8** — seven Greenhouse confirmation pages and one Greenhouse email receipt (Syllo). [First round: 13](../2026-12-31-remote-resumes/README.md). No applicant fees, purchases or new accounts. All eight postings support remote work in the US; no required on-site schedule identified. No confirmed start dates, deadlines or offers. Dollar amounts are posted USD ranges, not guaranteed earnings. Hours unspecified unless noted.
 
-| Opening | Location and pay | Experience and fit | Portal confirmation |
+| Opening | Location and pay | Experience and fit | Confirmation |
 |---|---|---|---|
 | [System · Senior Research Engineer, AI Evaluation](https://job-boards.greenhouse.io/system/jobs/6262754004) | US remote supported; $180k–240k | Paired clinical cases, response quality tests and reproducible Python benchmarks. RAG and production LLM infrastructure are stretch areas. | Your application has been received. |
 | [Databento · Content Engineer](https://job-boards.greenhouse.io/databento/jobs/8494246) | US remote; $150k–225k | Technical writing and marketing, documentation, demos and benchmarks. Python pagination test, data diagrams and developer guide; applied from a software perspective, not as a trader. | Your application was received and will be reviewed by a real human ASAP. |
@@ -11,12 +11,12 @@
 | [Pipe Technologies · Data Engineer](https://job-boards.greenhouse.io/pipetechnologies/jobs/4531128009) | North America remote; $150k–180k US | SQL, Python, API failure tests and MLADIS billing states. Warehouse-specific stack is a stretch. | Your application has been received. |
 | [Verantos · Senior Data Engineer](https://job-boards.greenhouse.io/verantos/jobs/6005324004) | US remote; $150k–220k | Healthcare pipelines, data quality and encounter versus patient denominators. Seniority and production Snowflake/dbt are stretch areas. | Your application has been received. |
 | [Springboard · Technical Teaching Assistant – Applied AI for Professionals](https://job-boards.greenhouse.io/springboardmentors/jobs/6284346004) | US remote; $45–50/hr; per-cohort contract | AI literacy lessons, response evaluation and STEM tutoring. 4–5 hours/week subject to confirmation of dates (eight weekly 5–6 pm ET sessions). No claim of Fortune 1000 training. Distinct from the analytics SME role. | Your application has been received. Please check your email for a detailed overview of next steps. |
+| [Syllo · Backend Software Engineer](https://job-boards.greenhouse.io/syllo/jobs/4405602009) | US remote; $160k–230k | Python, Django, relational modeling and API failure tests. | Greenhouse email receipt verified Dec 31 at 10:47 PM ET. |
 
 ## Next actions
 
-- **Pending verification, not submitted:** [Syllo · Backend Software Engineer](https://job-boards.greenhouse.io/syllo/jobs/4405602009), US remote, $160k–230k. Python, Django, relational modeling and API failure tests. Finish employer verification on the existing form; do not submit a duplicate.
 - **Prepared, not submitted:** [Think Academy · High School Math Tutor](https://job-boards.greenhouse.io/thinkacademyus/jobs/8238045003), US remote, ASAP, under 20 hrs/week, $20–25/hr. Confirm teaching hours and demo availability. Separate posting from the general math role.
 - **Not submitted:** [Tailscale · Technical Writer](https://job-boards.greenhouse.io/tailscale/jobs/4764781005) needs product history and policy acknowledgment. Check whether team travel is optional. Excluded roles requiring hybrid attendance, mandatory trips, unverified licenses or applicant-only writing.
-- **January 4, 2027:** Check for Springboard next steps, interviews, assessments and replies from all seven. Confirm work location, schedule, pay, start and first pay date before any commitment. No paid assessments or equipment purchases.
+- **January 4, 2027:** Check for Springboard next steps, interviews, assessments and replies from all eight. Confirm work location, schedule, pay, start and first pay date before any commitment. No paid assessments or equipment purchases.
 
 Direct employer applications, not Handshake saves. No independent reviewer sign-off. Submitted PDFs, editable sources and receipt routes remain private. [Developer examples](https://pzg8794.github.io/Documentation-Portfolio/#samples) · [Teaching portfolio](https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/) · [Research catalogue](https://pzg8794.github.io/quantum-research-exhibit/catalogue.html) · [Application process](../../APPLICATION_OPERATING_PROCESS.md)
