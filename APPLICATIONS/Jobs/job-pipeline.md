@@ -1,5 +1,7 @@
 # Job Pipeline
 
+Dec 31, 2026 — [Remote applications · Round 3](./work-packages/2026-12-31-remote-round-3/README.md) · SUBMITTED: 7 — Prolific, Machinify, Roadie, Databento, Meridial (two separate projects), Freenome. Prepared only: Think Academy, Precision AQ. No applicant fees. Check for follow-up Jan 4. Combined confirmations: 28.
+
 Dec 31, 2026 — [Remote applications · Round 2](./work-packages/2026-12-31-remote-round-2/README.md) · SUBMITTED: 8 — System, Databento, MinIO, Descript, Pipe Technologies, Verantos, Springboard (Applied AI TA) and Syllo (Backend Software Engineer). No applicant fees. Check Springboard instructions and replies Jan 4. Combined with Round 1: 21 distinct confirmations.
 
 Dec 31, 2026 — [Remote job applications and portal confirmations](./work-packages/2026-12-31-remote-resumes/README.md) · SUBMITTED: 13 — Oddball, Think Academy, Nutrient, Springboard, Lone Wolf, Splice, CodePath, Tebra, Wikimedia, CBT Nuggets, Lyra Health and The Princeton Review (AP Computer Science and AP Statistics separately). No applicant fees. Check for qualifying-exam instructions and replies Jan 4. Private application records kept separate.
