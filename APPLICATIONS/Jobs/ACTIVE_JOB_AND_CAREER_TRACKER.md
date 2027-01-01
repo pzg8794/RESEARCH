@@ -1,5 +1,7 @@
 # Active Job and Career Tracker
 
+Jan 1, 2027 — [Remote applications · Round 6](./work-packages/2027-01-01-remote-round-6/README.md) · SUBMITTED: 11 — Think Academy (two ASAP roles), Princeton Review, Syllo, Black Canyon Consulting, Arcadia, Included Health, Oddball, Mitratech and Meridial (two projects). No applicant fees. Combined confirmations: 58. Check exam, demo and assessment emails now; review replies Jan 4 and Jan 8.
+
 Jan 1, 2027 — [Remote applications · Round 5](./work-packages/2027-01-01-remote-round-5/README.md) · SUBMITTED: 9 — Think Academy (ASAP middle school), Northbeam (two roles), Reddit, HSAG, PointClickCare, Omada, AIR and Tailscale. No applicant fees. Combined confirmations: 47. Check replies Jan 4. itPODS prepared only; no writer option.
 
 Dec 31, 2026 — [Remote applications · Round 4](./work-packages/2026-12-31-remote-round-4/README.md) · SUBMITTED: 8 — Think Academy (ASAP high school math), Pipe, Extend, Evio, Blueprint, CodePath, Form Health, Recidiviz. No applicant fees. Check replies Jan 4 and Recidiviz Jan 7. Combined confirmations: 38.
