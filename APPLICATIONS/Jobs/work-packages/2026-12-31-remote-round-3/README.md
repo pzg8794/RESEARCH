@@ -1,6 +1,6 @@
 # Remote applications · December 31, 2026 · Round 3
 
-**SUBMITTED: 7** — verified on the respective Greenhouse confirmation pages. [First round: 13](../2026-12-31-remote-resumes/README.md) · [Second round: 8](../2026-12-31-remote-round-2/README.md) · **28 distinct applications**, including project work. No applicant fees, purchases or new accounts. Each posting allows fully remote work from the US. Posted rates in USD are not guarantees of work or earnings. No employer has confirmed an immediate start.
+**SUBMITTED: 9** — verified on the respective Greenhouse confirmation pages. [First round: 13](../2026-12-31-remote-resumes/README.md) · [Second round: 8](../2026-12-31-remote-round-2/README.md) · **30 distinct applications**, including project work. No applicant fees, purchases or new accounts. Each posting allows fully remote work from the US. Posted rates in USD are not guarantees of work or earnings. No employer has confirmed an immediate start.
 
 | Opening | Location and pay | Experience and fit | Confirmation |
 |---|---|---|---|
@@ -11,11 +11,8 @@
 | [Meridial · Data Science Specialist - AI Trainer Project- Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4589022101) | Remote US contract; $6–65/hr range, rate and hours unconfirmed. | Data science evaluation: model failures, reproducible experiments and critical interpretation of clinical benchmarks. | Your application has been submitted. |
 | [Meridial · Tutoring Specialist - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4796064101) | Remote contract; $6–65/hr range, rate and hours unconfirmed. | Tutoring and educational technology: evaluating model explanations, debugging, and inclusive instruction. Not a live teaching post. | Your application has been submitted. |
 | [Freenome · Computational Biologist](https://job-boards.greenhouse.io/freenome/jobs/8920182002) | Fully remote option, US; $131,325–189,525 base. | Computer science M.S., VIOME RNA-seq tools and RIT collaborative NGS study. R and Python analysis, reproducibility, statistical validation. Not presented as late-stage IVD development. | Your application has been received. Our recruiters will review your resume and contact you if there is a fit. |
-
-## Prepared, not submitted
-
-- [Think Academy · Full-Time Remote Math Teacher](https://job-boards.greenhouse.io/thinkacademyus/jobs/7668579003) — Remote US W-2, 30–40 h/week. $35–45 per teaching hour; $16–20 per admin hour. STEM tutoring, classroom teaching, math explanations, formative feedback. Requires recurring class windows including at least one weekend day; 1 year requested. Separate from 7989386003. Confirm recurring teaching windows before submission.
-- [Precision AQ · Associate Research Scientist, Real World Evidence](https://job-boards.greenhouse.io/precisionaq/jobs/6128944004) — Fully remote US; $66k–94k. RWE, healthcare data preparation, Python, SQL, R and clinical sensitivity analysis. Health-services master’s requested; M.S. in Computer Science presented accurately as a related background, not a health degree. Confirm legal address and required verification/release declaration before submission.
+| [Think Academy · Full-Time Remote Math Teacher](https://job-boards.greenhouse.io/thinkacademyus/jobs/7668579003) | Remote US W-2, 30–40 h/week. $35–45 per teaching hour; $16–20 per admin hour. | STEM tutoring, classroom teaching, math explanations, formative feedback. Requires recurring class windows including at least one weekend day; 1 year requested. Separate from 7989386003. | Your application has been successfully submitted. |
+| [Precision AQ · Associate Research Scientist, Real World Evidence](https://job-boards.greenhouse.io/precisionaq/jobs/6128944004) | Fully remote US; $66k–94k. | RWE, healthcare data preparation, Python, SQL, R and clinical sensitivity analysis. Health-services master’s requested; M.S. in Computer Science presented accurately as a related background, not a health degree. | Your application has been received. If there is a fit, someone will be getting back to you. |
 
 ## Next actions
 
