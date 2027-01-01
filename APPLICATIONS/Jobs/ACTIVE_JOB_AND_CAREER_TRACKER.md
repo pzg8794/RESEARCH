@@ -1,5 +1,7 @@
 # Active Job and Career Tracker
 
+Dec 31, 2026 — [Remote applications · Round 4](./work-packages/2026-12-31-remote-round-4/README.md) · SUBMITTED: 8 — Think Academy (ASAP high school math), Pipe, Extend, Evio, Blueprint, CodePath, Form Health, Recidiviz. No applicant fees. Check replies Jan 4 and Recidiviz Jan 7. Combined confirmations: 38.
+
 Dec 31, 2026 — [Remote applications · Round 3](./work-packages/2026-12-31-remote-round-3/README.md) · SUBMITTED: 9 — Prolific, Machinify, Roadie, Databento, Meridial (two separate projects), Freenome, Think Academy, Precision AQ. No applicant fees. Check for follow-up Jan 4. Combined confirmations: 30.
 
 Dec 31, 2026 — [Remote applications · Round 2](./work-packages/2026-12-31-remote-round-2/README.md) · SUBMITTED: 8 — System, Databento, MinIO, Descript, Pipe Technologies, Verantos, Springboard (Applied AI TA) and Syllo (Backend Software Engineer). No applicant fees. Check Springboard instructions and replies Jan 4. Combined with Round 1: 21 distinct confirmations.
